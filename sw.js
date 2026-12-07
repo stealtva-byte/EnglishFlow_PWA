@@ -1,9 +1,15 @@
-const CACHE_NAME = "englishflow-v27";
+const CACHE_PREFIX = "englishflow-v";
+const CACHE_VERSION = 31;
+const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
+const QA_SCOPE = "";
+if (QA_SCOPE && new URL(self.registration.scope).pathname !== QA_SCOPE) {
+  throw new Error("EnglishFlow QA worker must use its own scope");
+}
 const ASSETS = [
   "./",
   "./index.html",
-  "./style.css?v=20",
-  "./app.js?v=26",
+  "./style.css?v=31",
+  "./app.js?v=31",
   "./config.js?v=20",
   "./manifest.json",
   "./data/words.json",
@@ -13,6 +19,7 @@ const ASSETS = [
   "./data/sentences.json",
   "./data/pairs.json",
   "./data/blanks.json",
+  "./licenses/CMUdict.txt",
   "./icons/icon.svg",
   "./icons/englishflow-logo.png",
   "./icons/icon-192.png",
@@ -31,20 +38,28 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key)))),
+      .then((keys) => Promise.all(keys
+        .filter((key) => key.startsWith(CACHE_PREFIX) && /^\d+$/.test(key.slice(CACHE_PREFIX.length)) && key !== CACHE_NAME)
+        .map((key) => caches.delete(key))))
+      .then(() => self.clients.claim()),
   );
-  self.clients.claim();
 });
 
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET") return;
+  const request = event.request;
+  const url = new URL(request.url);
+  if (request.method !== "GET" || url.origin !== self.location.origin ||
+      !url.pathname.startsWith(new URL(self.registration.scope).pathname)) return;
+  const cache = caches.open(CACHE_NAME);
+  const network = fetch(request);
+  event.waitUntil(network.then((response) => {
+    if (!response.ok) return;
+    const copy = response.clone();
+    return cache.then((store) => store.put(request, copy));
+  }).catch(() => {}));
   event.respondWith(
-    fetch(event.request)
-      .then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-        return response;
-      })
-      .catch(() => caches.match(event.request)),
+    network.catch(async () => (await (await cache).match(request))
+        || (request.mode === "navigate" ? await (await cache).match("./index.html") : undefined)
+        || Response.error()),
   );
 });

@@ -14,7 +14,7 @@
     <link rel="shortcut icon" href="favicon.ico?v=22" type="image/png" />
     <link rel="icon" href="icons/favicon-32.png?v=22" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=21" />
-    <link rel="stylesheet" href="style.css?v=20" />
+    <link rel="stylesheet" href="style.css?v=31" />
   </head>
   <body>
     <div class="splash-screen" id="splashScreen" aria-hidden="true">
@@ -66,7 +66,7 @@
         </nav>
 
         <div class="sidebar-footer">
-          <p>Путь к 1000 словам</p>
+          <p>Путь к 1500 словам</p>
           <span>Короткие занятия каждый день</span>
         </div>
       </aside>
@@ -147,7 +147,7 @@
               <div class="hero-metric">
                 <span>Освоено слов</span>
                 <strong id="heroKnown">0</strong>
-                <small>из 1000 цели</small>
+                <small>из 1500 цели</small>
               </div>
             </div>
           </section>
@@ -232,6 +232,7 @@
               <div class="translation-box" id="translationBox">
                 <p>Перевод скрыт</p>
                 <strong id="translationText">Нажми «Показать перевод»</strong>
+                <p id="wordExample" hidden></p>
               </div>
 
               <div class="card-actions">
@@ -381,7 +382,7 @@
             <article class="pairs-card">
               <span class="game-number">04</span>
               <h3>Тап-пары</h3>
-              <p>Нажми картинку, потом английское слово. Верная пара подсветится зелёным.</p>
+              <p>Найди английское слово для каждой подсказки.</p>
               <div class="pairs-board">
                 <div class="pair-images" id="pairImages"></div>
                 <div class="pair-words" id="pairWords"></div>
@@ -578,6 +579,6 @@
     </div>
 
     <script src="config.js?v=20"></script>
-    <script src="app.js?v=26"></script>
+    <script src="app.js?v=31"></script>
   </body>
 </html>

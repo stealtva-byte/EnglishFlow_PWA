@@ -1,0 +1,56 @@
+conversation | We had a short conversation about school.
+reply | Please reply to my message.
+explain | Can you explain this rule to me?
+describe | Can you describe what you saw?
+mean | What do you mean by that?
+agree | I agree with you.
+offer | They offered to carry our bags.
+refuse | He refused to answer.
+spell | Can you spell your name for me?
+never mind | Never mind, I found my keys.
+me neither | “I don't like it.” “Me neither.”
+borrow | Can I borrow your pen?
+lend | Could you lend me your pen?
+above | The lamp hangs above the table.
+among | I found the letter among my old papers.
+although | Although it was cold, we went for a walk.
+unless | We won't go unless it stops raining.
+already | I've already had lunch.
+still | Are you still at home?
+fever | She has a fever and needs to rest.
+appointment | I have an appointment with the dentist.
+drawer | The spare key is in the top drawer.
+peel | Peel the potatoes before you boil them.
+slice | Would you like a slice of toast?
+cousin | My cousin lives in Canada.
+proud | I'm proud of my son's progress.
+get dressed | I get dressed before breakfast.
+run out of | We ran out of milk yesterday.
+aisle | Could you move your bag out of the aisle?
+fare | How much is the bus fare?
+deadline | The deadline is Friday at noon.
+report | I sent the report this morning.
+hand in | Please hand in your homework on Monday.
+depend on | The price depends on the date.
+point out | She pointed out a mistake in the report.
+figure out | We need to figure out how to get there.
+turn out | It turned out to be cheaper than we thought.
+recognize | I recognized your voice right away.
+remind | Remind me to call the hotel.
+review | Let's review yesterday's lesson.
+attachment | I can't open the attachment.
+leak | The pipe under the sink is leaking.
+tenant | The tenant paid the rent yesterday.
+refund | I asked the shop for a refund.
+withdraw | Can I withdraw cash here?
+afford | We can't afford a bigger apartment.
+split the bill | Shall we split the bill?
+direct flight | Is there a direct flight from here?
+pull over | Please pull over somewhere safe.
+shade | Let's sit in the shade.
+fitting room | The fitting room is next to the counter.
+backup | Make a backup before you delete the files.
+referee | The referee stopped the match.
+put off | Can we put off the meeting until Tuesday?
+shallow | The water is shallow near the shore.
+look after | Can you look after my dog this weekend?

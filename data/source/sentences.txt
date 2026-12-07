@@ -1,0 +1,40 @@
+2 | Our flight leaves at six | Наш рейс вылетает в шесть | Путешествия
+2 | Please show me your passport | Покажите мне ваш паспорт, пожалуйста | Путешествия
+2 | The hotel is near the station | Отель находится рядом со станцией | Путешествия
+2 | I want to try on this jacket | Я хочу примерить эту куртку | Покупки
+2 | Where is the nearest pharmacy | Где ближайшая аптека | Город | ?
+2 | Can I pay by card | Могу я оплатить картой | Покупки | ?
+2 | There are two seats left | Осталось два места | Путешествия
+2 | The gate closes at nine | Ворота закрываются в девять | Город
+3 | Could you spell your name | Не могли бы вы назвать своё имя по буквам | Общение | ?
+3 | I agree with you | Я с тобой согласен | Общение
+3 | We meet between the library and the bank | Мы встречаемся между библиотекой и банком | Место и направление
+3 | I usually take the bus to work | Я обычно езжу на работу на автобусе | Время и частота
+3 | Our appointment is tomorrow morning | Мы записаны на завтра, на утро | Здоровье
+3 | Could you lend me your umbrella | Ты не мог бы одолжить мне свой зонт | Одежда | ?
+3 | Pour the milk into the bowl | Налей молоко в миску | Приготовление еды
+3 | She keeps her keys in the drawer | Она хранит ключи в выдвижном ящике | Дом
+3 | He was nervous before the exam | Он нервничал перед экзаменом | Учёба
+3 | Please connect the charger to the phone | Подключи зарядное устройство к телефону, пожалуйста | Телефон и интернет
+3 | I left my bag in the waiting area | Я оставил сумку в зоне ожидания | В поездке
+3 | The path goes through the forest | Тропинка проходит через лес | Окружающий мир
+3 | We ran out of clean towels | У нас закончились чистые полотенца | Распорядок
+3 | My cousin plays in a band | Мой двоюродный брат играет в музыкальной группе | Свободное время
+3 | You can find the meaning in the dictionary | Значение можно найти в словаре | Учёба
+3 | Why did you cancel the trip | Почему ты отменил поездку | В поездке | ?
+4 | Could you forward the attachment to me | Не могли бы вы переслать мне вложение | Почта и связь | ?
+4 | Let me know when the report is ready | Дай мне знать, когда отчёт будет готов | Работа и встречи
+4 | We need to fix the leak before Friday | Нам нужно устранить протечку до пятницы | Дом и ремонт
+4 | Can we split the bill | Можем мы разделить счёт | В ресторане | ?
+4 | I would prefer an aisle seat | Я бы предпочёл место у прохода | Поездки
+4 | The headphones are still under warranty | Наушники ещё на гарантии | Повседневные услуги
+4 | The shelves are made of oak | Полки сделаны из дуба | На природе
+4 | Could you put off the meeting until Monday | Не могли бы вы отложить встречу до понедельника | Время и планы | ?
+4 | Sign out before you close the browser | Выйди из аккаунта, прежде чем закрыть браузер | Цифровые привычки
+4 | The goalkeeper caught the ball | Вратарь поймал мяч | Спорт
+4 | The audience enjoyed the performance | Зрителям понравилось выступление | Искусство и музыка
+4 | Turn left at the next intersection | Поверни налево на следующем перекрёстке | Поездки
+4 | Please check the tire pressure | Проверьте давление в шинах, пожалуйста | Автомобили
+4 | You can return it with the receipt | Это можно вернуть по чеку | Повседневные услуги
+4 | We watched the sunrise from the hill | Мы смотрели на восход солнца с холма | На природе
+4 | They take turns looking after the dog | Они по очереди присматривают за собакой | Люди и взаимодействие

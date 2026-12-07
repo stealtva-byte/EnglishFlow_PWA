@@ -1,0 +1,288 @@
+# word | variant | CMUdict phones | reason
+# word | phrase | 1-based primary component; token=CMUdict phones if ambiguous | reason
+# word | ipa | /broad IPA/ | reason | independent URL
+reply | variant | R IH0 P L AY1 | Unstressed short initial vowel.
+accept | variant | AH0 K S EH1 P T | Reduced first syllable in the verb.
+refuse | variant | R IH0 F Y UW1 Z | Verb meaning decline, not the noun meaning waste.
+cost | variant | K AA1 S T | General American low-back rounded/unrounded variation; choose the unrounded form.
+drop | variant | D R AA1 P | Unrounded low-back vowel.
+below | variant | B IH0 L OW1 | Short unstressed first vowel.
+beside | variant | B IH0 S AY1 D | Short unstressed first vowel.
+between | variant | B IH0 T W IY1 N | Short unstressed first vowel.
+around | variant | ER0 AW1 N D | Careful form retains final d.
+towards | variant | T AH0 W AO1 R D Z | Two-syllable citation form.
+inside | variant | IH2 N S AY1 D | Adverb meaning within, with final primary stress.
+outside | ipa | /ˌaʊtˈsaɪd/ | Adverb meaning outdoors; resolve the two CMU primary marks. | https://dictionary.cambridge.org/pronunciation/english/outside
+downstairs | ipa | /ˌdaʊnˈstɛɹz/ | Adverb with final primary stress; normalize the US vowel and rhotic notation. | https://dictionary.cambridge.org/pronunciation/english/downstairs
+opposite | variant | AA1 P AH0 Z AH0 T | Careful form with a medial schwa.
+what | variant | W AH1 T | Modern General American wh/w merger.
+where | variant | W EH1 R | Modern General American wh/w merger.
+when | variant | W EH1 N | wh/w merger with the mid front vowel.
+why | variant | W AY1 | Modern General American wh/w merger.
+which | variant | W IH1 CH | Modern General American wh/w merger.
+because | variant | B IH0 K AH1 Z | Full stressed American STRUT variant.
+while | variant | W AY1 L | Modern General American wh/w merger.
+if | variant | IH1 F | Unreduced form for standalone practice.
+or | variant | AO1 R | Unreduced form for standalone practice.
+always | variant | AO1 L W EY2 Z | Retain the full second-syllable diphthong.
+often | variant | AO1 F AH0 N | Common US variant with silent t.
+usually | variant | Y UW1 ZH AH0 L IY0 | Common three-syllable American variant.
+sometimes | variant | S AH1 M T AY2 M Z | Citation form with first-syllable main stress.
+already | variant | AO0 L R EH1 D IY0 | Careful form retains l.
+recently | variant | R IY1 S AH0 N T L IY0 | Careful form retains t.
+before | variant | B IH0 F AO1 R | Short unstressed first vowel.
+during | variant | D UH1 R IH0 NG | US form without a yod.
+several | variant | S EH1 V ER0 AH0 L | Careful three-syllable variant.
+cough | variant | K AO1 F | US THOUGHT variant.
+dentist | variant | D EH1 N T IH0 S T | Careful form retains t and the short second vowel.
+emergency | variant | IH0 M ER1 JH AH0 N S IY0 | Standard main stress on the second syllable.
+blanket | variant | B L AE1 NG K AH0 T | Reduced second vowel.
+carrot | variant | K EH1 R AH0 T | General American pre-r vowel merger.
+flour | variant | F L AW1 ER0 | Uncontracted two-syllable pronunciation.
+sour | variant | S AW1 ER0 | Uncontracted two-syllable pronunciation.
+sandwich | variant | S AE1 N D W IH0 CH | Unreduced medial cluster.
+aunt | variant | AE1 N T | Widespread American TRAP variant.
+adult | variant | AH0 D AH1 L T | General American final-stressed variant.
+friendship | variant | F R EH1 N D SH IH0 P | Careful form retains d.
+excited | variant | IH0 K S AY1 T IH0 D | Short vowel in the -ed ending.
+surprised | variant | S ER0 P R AY1 Z D | Rhotic unstressed first syllable.
+calm | variant | K AA1 M | Common US pronunciation with silent l.
+upset | variant | AH0 P S EH1 T | Adjective meaning distressed, not the noun for a surprise result.
+disappointed | variant | D IH2 S AH0 P OY1 N T IH0 D | Careful form retains t before the -ed ending.
+relaxed | variant | R IH0 L AE1 K S T | Short unstressed first vowel.
+subject | variant | S AH1 B JH IH0 K T | Noun meaning school subject, not the verb.
+translation | variant | T R AE0 N Z L EY1 SH AH0 N | US voiced s variant.
+concert | variant | K AA1 N S ER0 T | Noun meaning music performance, not the verb.
+camera | variant | K AE1 M ER0 AH0 | Uncontracted three-syllable citation form.
+umbrella | variant | AH0 M B R EH1 L AH0 | Normal primary stress on the second syllable.
+update | variant | AH1 P D EY2 T | Noun meaning an update, not the verb.
+schedule | variant | S K EH1 JH UW0 L | American sk initial and full final vowel.
+aisle | variant | AY1 L | Common monosyllabic form.
+enough | variant | IH0 N AH1 F | Short unstressed first vowel.
+really | variant | R IY1 L IY0 | Widely used US FLEECE variant.
+different | variant | D IH1 F ER0 AH0 N T | Careful three-syllable form.
+perfect | ipa | /ˈpɝfɛkt/ | Adjective meaning ideal; avoid the CMU verb reading and anomalous secondary mark. | https://dictionary.cambridge.org/pronunciation/english/perfect
+report | variant | R IH0 P AO1 R T | Short unstressed first vowel in the noun.
+document | variant | D AA1 K Y AH0 M EH0 N T | Reduced medial vowel in the noun.
+contract | variant | K AA1 N T R AE2 K T | Initial-stressed noun meaning agreement.
+option | variant | AA1 P SH AH0 N | Widely used US unrounded vowel.
+result | variant | R IH0 Z AH1 L T | Short unstressed first vowel.
+disadvantage | variant | D IH2 S AH0 D V AE1 N T IH0 JH | Careful form retains t.
+advice | variant | AH0 D V AY1 S | Reduced first vowel and final s for the noun.
+detail | variant | D IY1 T EY0 L | Initial-stressed American noun variant.
+prefer | variant | P R IH0 F ER1 | Short unstressed first vowel.
+notice | variant | N OW1 T IH0 S | Short vowel in second syllable.
+focus | variant | F OW1 K AH0 S | Reduced second syllable.
+progress | variant | P R AA1 G R EH2 S | Initial-stressed noun, not the verb.
+revise | variant | R IH0 V AY1 Z | Short unstressed first vowel.
+pronunciation | variant | P R AH0 N AH2 N S IY0 EY1 SH AH0 N | Reduced first vowel; do not model the spelling after pronounce.
+accent | variant | AE1 K S EH2 N T | Initial-stressed noun meaning manner of speaking.
+paragraph | variant | P EH1 R AH0 G R AE2 F | General American pre-r vowel merger.
+package | variant | P AE1 K IH0 JH | Short vowel in the unstressed -age ending.
+recipient | variant | R IH0 S IH1 P IY0 AH0 N T | Short unstressed first vowel.
+flatmate | ipa | /ˈflætmeɪt/ | CMUdict lacks this compound; use the verified US reading even though the word is mainly British. | https://dictionary.cambridge.org/pronunciation/english/flatmate
+deposit | variant | D IH0 P AA1 Z AH0 T | Noun meaning a security deposit.
+service | variant | S ER1 V IH0 S | Short reduced vowel in the last syllable.
+reserve | variant | R IH0 Z ER1 V | Short unstressed first vowel.
+refund | variant | R IY1 F AH2 N D | Initial-stressed noun meaning money returned.
+replace | variant | R IY2 P L EY1 S | Clear citation form, rather than a reduced first syllable.
+withdraw | variant | W IH0 TH D R AO1 | Voiceless th variant.
+transfer | variant | T R AE0 N S F ER1 | Final-stressed verb meaning move funds.
+profit | variant | P R AA1 F IH0 T | Short vowel in the last syllable.
+refill | variant | R IY0 F IH1 L | Final-stressed verb meaning fill again.
+whisk | variant | W IH1 S K | Modern General American wh/w merger.
+packet | variant | P AE1 K IH0 T | Short vowel in final unstressed syllable.
+destination | variant | D EH2 S T AH0 N EY1 SH AH0 N | Reduced second syllable.
+roadwork | ipa | /ˈɹoʊdwɝk/ | American form of roadworks; not present as a headword in the pinned CMUdict. | https://dictionary.cambridge.org/pronunciation/english/roadwork
+mechanic | variant | M AH0 K AE1 N IH0 K | Reduced unstressed first vowel.
+reverse | variant | R IH0 V ER1 S | Short unstressed first vowel.
+landscape | variant | L AE1 N D S K EY2 P | Careful compound keeps d.
+outdoors | ipa | /ˌaʊtˈdɔɹz/ | Adverb with final primary stress; resolve the two CMU primary marks. | https://dictionary.cambridge.org/pronunciation/english/outdoors
+temperature | variant | T EH1 M P R AH0 CH ER0 | Common three-syllable American form.
+fog | variant | F AO1 G | US THOUGHT variant.
+humid | variant | HH Y UW1 M IH0 D | US variant retaining h and short unstressed vowel.
+slippery | variant | S L IH1 P ER0 IY0 | Careful three-syllable form.
+cotton | variant | K AA1 T AH0 N | Common US unrounded vowel.
+whistle | variant | W IH1 S AH0 L | Modern General American wh/w merger.
+audience | variant | AO1 D IY0 AH0 N S | US THOUGHT variant.
+rehearsal | variant | R IH0 HH ER1 S AH0 L | Short unstressed first vowel.
+piano | variant | P IY0 AE1 N OW0 | Full final diphthong.
+weekend | variant | W IY1 K EH2 N D | Keep vowel of end in the compound.
+length | variant | L EH1 NG K TH | Common US variant with transitional k.
+narrow | variant | N EH1 R OW0 | General American pre-r vowel merger.
+crowded | variant | K R AW1 D IH0 D | Short vowel in the -ed ending.
+gentle | variant | JH EH1 N T AH0 L | Careful form retains t.
+tear | variant | T EH1 R | Verb meaning rip, not the noun for a drop from the eye.
+respect | variant | R IH0 S P EH1 K T | Short unstressed first vowel.
+encourage | variant | IH0 N K ER1 AH0 JH | General American short initial vowel and reduced final syllable.
+forgive | variant | F ER0 G IH1 V | Reduced rhotic first syllable.
+excuse me | phrase | 2; excuse=IH0 K S K Y UW1 Z | Polite request uses the verb with final z.
+never mind | phrase | 2 | Idiomatic reply, main focus on mind.
+of course | phrase | 2 | Course carries the focus; CMU gives the full vowel for of.
+no problem | phrase | 2 | Friendly reply, main focus on problem.
+not yet | phrase | 2 | Yet is the default final focus.
+i think so | phrase | 2 | Think carries the focus; so is an anaphoric pro-form.
+i hope so | phrase | 2 | Hope carries the focus; so is an anaphoric pro-form.
+me too | phrase | 2 | Additive too carries the focus.
+me neither | phrase | 2; neither=N IY1 DH ER0 | Common American initial FLEECE variant.
+let me see | phrase | 3 | Fixed expression, final focus.
+just a moment | phrase | 3; just=JH AH1 S T; a=AH0 | Careful initial form, unstressed article.
+go ahead | phrase | 2 | Separable idiom, main focus on ahead.
+sounds good | phrase | 2; sounds=S AW1 N D Z; good=G UH1 D | Retain d and the usual FOOT vowel.
+take care | phrase | 2 | Farewell formula, final focus.
+see you soon | phrase | 3 | Farewell formula, final focus.
+nice to meet you | phrase | 3; nice=N AY1 S; to=T AH0 | Adjective nice rather than the city name; weak to.
+could you help me | phrase | 3 | Main verb carries focus rather than the object pronoun.
+would you like | phrase | 3 | Citation form of the polite question opening.
+here you are | phrase | 3; are=AA1 R | Unreduced final are for the formula.
+you're right | phrase | 2; you're=Y UH1 R | Common rhotic contraction, with final focus on right.
+in front of | phrase | 2; in=IH0 N | Front carries focus; CMU supplies full of.
+sore throat | phrase | 2 | Adjective and noun with final focus on the symptom.
+explain again | phrase | 2; again=AH0 G EH1 N | US DRESS variant in again.
+take notes | phrase | 2 | Object carries final focus.
+wash up | phrase | 2 | Phrasal-verb particle carries focus.
+get dressed | phrase | 2; get=G EH1 T | General American DRESS variant of get.
+have a break | phrase | 3; a=AH0 | Reduced article; final noun carries focus.
+be in a hurry | phrase | 4; be=B IY0; in=IH0 N; a=AH0 | Weak function words; main stress on hurry.
+on time | phrase | 2; on=AA1 N | Common American on, with final focus on time.
+run out of | phrase | 2 | Phrasal-verb particle out is stressed.
+set the table | phrase | 3; the=DH AH0 | Weak the before consonant; focus on the object.
+take a shower | phrase | 3; a=AH0 | Weak article and final object focus.
+get some sleep | phrase | 3; get=G EH1 T | Focus on sleep; some is not the primary component.
+boarding pass | phrase | 1 | Noun compound, primary on boarding.
+baggage claim | phrase | 1; baggage=B AE1 G IH0 JH | Noun compound, primary on baggage.
+carry-on | phrase | 1; carry=K EH1 R IY0; on=AA1 N | Noun, not the final-stressed phrasal verb.
+reception desk | phrase | 1; reception=R IH0 S EH1 P SH AH0 N | Front stress on the identifying noun.
+round trip | phrase | 2 | Trip carries the main citation stress.
+one-way ticket | phrase | 3; ticket=T IH1 K IH0 T | Ticket is the head of the phrase.
+take off | phrase | 2 | Verb, not the front-stressed noun takeoff.
+get off | phrase | 2; get=G EH1 T | Particle carries the primary stress.
+get on | phrase | 2; get=G EH1 T; on=AA1 N | Particle carries the primary stress.
+book in advance | phrase | 3; in=IH0 N | Weak in; main focus on advance.
+fly trap | phrase | 1 | Noun compound, not the two verbs.
+offer a job | phrase | 3; a=AH0; job=JH AA1 B | Weak article and the common noun job.
+hand in | phrase | 2; in=IH1 N | Phrasal particle in takes its full vowel.
+fill in | phrase | 2; in=IH1 N | Phrasal particle in takes its full vowel.
+work together | phrase | 2 | Together carries final focus.
+depend on | phrase | 1; on=AA1 N | Depend carries focus; on is a preposition.
+speak up | phrase | 2 | Phrasal particle carries focus.
+slow down | phrase | 2 | Phrasal particle carries focus.
+point out | phrase | 2 | Phrasal particle carries focus.
+bring up | phrase | 2 | Phrasal particle carries focus.
+find out | phrase | 2 | Phrasal particle carries focus.
+figure out | phrase | 2 | Phrasal particle carries focus.
+make sure | phrase | 2 | Sure carries final focus.
+let me know | phrase | 3 | Final verb carries focus.
+call back | phrase | 2 | Verb, not the front-stressed noun callback.
+hang up | phrase | 2 | Verb, not the noun hang-up.
+hang on | phrase | 2; on=AA1 N | Phrasal particle carries focus.
+get in touch | phrase | 3; get=G EH1 T; in=IH0 N | Weak in; main stress on touch.
+turn out | phrase | 2 | Verb, not the noun turnout.
+be honest | phrase | 2; be=B IY0 | Weak be and silent h in honest.
+put it simply | phrase | 3; it=IH0 T | Weak pronoun; main stress on simply.
+in other words | phrase | 3; in=IH0 N | Weak in; main stress on words.
+for example | phrase | 2; for=F ER0 | Rhotic weak form of for.
+in fact | phrase | 2; in=IH0 N | Weak in.
+by the way | phrase | 3; the=DH AH0 | Weak the before consonant.
+as usual | phrase | 2; as=AE1 Z; usual=Y UW1 ZH AH0 W AH0 L | Clear citation form; primary on usual.
+pay attention | phrase | 2 | Object carries final focus.
+get confused | phrase | 2; get=G EH1 T | Main focus on confused.
+make a mistake | phrase | 3; a=AH0 | Weak article; main focus on mistake.
+change your mind | phrase | 3; your=Y UH1 R | Rhotic non-primary your.
+be sure | phrase | 2; be=B IY0 | Weak be.
+make sense | phrase | 2 | Final noun carries focus.
+repeat after me | phrase | 3; repeat=R IH0 P IY1 T | Speech practice cue, final focus on me.
+parcel locker | phrase | 1 | Noun compound with stress on the identifying noun.
+fill out | phrase | 2 | Particle carries stress.
+get back to you | phrase | 2; get=G EH1 T; to=T AH0 | Weak to and primary on back.
+leave a message | phrase | 3; a=AH0; message=M EH1 S IH0 JH | Weak article; main focus on message.
+talk over | phrase | 2 | Phrasal verb.
+step ladder | phrase | 1 | Front stress of the compound stepladder.
+light bulb | phrase | 1 | Front stress, matching the CMU compound lightbulb.
+furnished room | phrase | 2 | Descriptive adjective with neutral focus on the noun.
+move in | phrase | 2; in=IH1 N | Full vowel in the stressed particle.
+move out | phrase | 2 | Phrasal particle carries focus.
+downstairs neighbor | ipa | /ˌdaʊnˌstɛɹz ˈneɪbɚ/ | Combine CMU neighbor with the attested compound stress pattern of downstairs, subordinated here. | https://dictionary.cambridge.org/pronunciation/english/downstairs
+shared kitchen | phrase | 2 | Primary focus on kitchen.
+front door | phrase | 2 | Main focus on door in the uncontrasted phrase.
+living room | phrase | 1 | Front stress in the room-name compound.
+dry cleaning | phrase | 2 | Compound with main stress on cleaning.
+queue up | phrase | 2 | Stressed phrasal particle.
+waiting room | phrase | 1 | Noun compound focused on purpose.
+open until | phrase | 1 | Citation form of a phrase opening.
+refund policy | phrase | 1; refund=R IY1 F AH2 N D | Initial-stressed noun, not the verb.
+receipt number | phrase | 1; receipt=R IH0 S IY1 T | Document identifier, short initial vowel.
+deposit cash | phrase | 2; deposit=D IH0 P AA1 Z AH0 T | Banking verb and final object focus.
+exchange rate | phrase | 1 | Noun compound with main stress on exchange.
+pay in cash | phrase | 3; in=IH0 N | Weak in, final focus on cash.
+main course | phrase | 2 | Usual adjective plus noun phrase.
+side dish | phrase | 1 | Dish-category noun compound.
+drink menu | phrase | 1 | Menu-category noun compound.
+sparkling water | phrase | 2; sparkling=S P AA1 R K L IH0 NG | Water is the head; use the common contracted sparkling.
+still water | phrase | 2 | Neutral focus on water, not contrastive still.
+gluten-free | phrase | 2 | Final-stressed compound adjective.
+medium rare | phrase | 2 | Final focus on cooking degree.
+well done | phrase | 2 | Cooking degree, final focus.
+for here | phrase | 2; for=F ER0 | Weak for, contrasting here with to go.
+split the bill | phrase | 3; the=DH AH0 | Weak the and final object focus.
+cutting board | phrase | 1 | Noun compound with purpose-based front stress.
+luggage rack | phrase | 1; luggage=L AH1 G IH0 JH | Noun compound, with short final vowel in luggage.
+seat belt | phrase | 1 | Noun compound with front stress.
+aisle seat | phrase | 1; aisle=AY1 L | Seat-type compound with monosyllabic aisle.
+window seat | phrase | 1 | Seat-type compound with front stress.
+direct flight | phrase | 2; direct=D IH0 R EH1 K T | US short initial vowel; neutral focus on flight.
+passport control | phrase | 2 | Neutral citation focus on control.
+security check | phrase | 2 | Head check carries primary in this citation reading.
+gate number | phrase | 1 | Compound identifier with main stress on gate.
+lost property | phrase | 2 | Neutral focus on property.
+ticket machine | phrase | 1; ticket=T IH1 K IH0 T | Machine-type compound.
+return ticket | phrase | 2; return=R IH0 T ER1 N; ticket=T IH1 K IH0 T | Neutral focus on ticket.
+rush hour | phrase | 1; hour=AW1 ER0 | Noun compound with clear two-syllable hour.
+give way | phrase | 2 | Idiom with final focus.
+steering wheel | phrase | 1; wheel=W IY1 L | Noun compound with modern wh/w merger.
+flat tire | phrase | 2 | Tire is the neutral head.
+spare tire | phrase | 2 | Tire is the neutral head.
+rear-view mirror | phrase | 3 | Mirror is the head of the noun phrase.
+fuel tank | phrase | 1; fuel=F Y UW1 AH0 L | Tank-type compound, use clear two-syllable fuel.
+break down | phrase | 2 | Verb, not the front-stressed noun breakdown.
+pull over | phrase | 2 | Phrasal-verb particle carries focus.
+waterfall pool | phrase | 2 | Neutral focus on the pool.
+pond life | phrase | 1 | Noun compound, life identified by habitat.
+sand dune | phrase | 1 | Noun compound with identifying material.
+mushroom cap | phrase | 1 | Noun compound with main stress on mushroom.
+degree celsius | phrase | 2 | Measurement name carries main focus.
+shower of rain | phrase | 3 | Rain is the neutral final focus.
+fitting room | phrase | 1 | Room-name compound with front stress.
+price tag | phrase | 1 | Noun compound with front stress.
+shopping cart | phrase | 1 | Purpose-based compound noun.
+run a sale | phrase | 3; a=AH0 | Weak article and final focus.
+in stock | phrase | 2; in=IH0 N | Weak preposition.
+sign in | phrase | 2; in=IH1 N | Full vowel in the stressed particle.
+sign out | phrase | 2 | Stressed particle.
+sign up | phrase | 2 | Verb, not the front-stressed noun sign-up.
+zoom in | phrase | 2; in=IH1 N | Full vowel in the stressed particle.
+warm up | phrase | 2 | Verb, not the noun warm-up.
+tied game | phrase | 2 | American sports term; game is primary in citation form.
+miss a shot | phrase | 3; a=AH0 | Weak article and final object focus.
+keep score | phrase | 2 | Final noun carries stress.
+in a while | phrase | 3; in=IH0 N; a=AH0; while=W AY1 L | Reduced preposition/article and modern wh/w merger.
+at once | phrase | 2 | Final focus on once.
+as soon as | phrase | 2; as=AE1 Z | Soon carries focus in the citation form of the conjunction.
+sooner or later | phrase | 3; or=ER0 | Weak rhotic or, neutral final focus.
+from time to time | phrase | 4; to=T AH0 | Weak to and primary on the final time.
+all day | phrase | 2 | Neutral final focus.
+every other day | phrase | 3; every=EH1 V R IY0 | Usual two-syllable every and final focus.
+set a date | phrase | 3; a=AH0 | Weak article and final object focus.
+put off | phrase | 2 | Phrasal particle carries focus.
+make time | phrase | 2 | Object carries final focus.
+level surface | phrase | 2; surface=S ER1 F AH0 S | Neutral final focus.
+lift up | phrase | 2 | Phrasal particle carries focus.
+slide down | phrase | 2 | Phrasal particle carries focus.
+shake hands | phrase | 2; hands=HH AE1 N D Z | Final object focus with d retained.
+cheer up | phrase | 2 | Phrasal particle carries focus.
+explain yourself | phrase | 2; yourself=Y ER0 S EH1 L F | Common rhotic unstressed first syllable.
+interrupt someone | phrase | 1 | Main focus on interrupt rather than the indefinite pronoun.
+take turns | phrase | 2 | Final noun carries focus.
+look after | phrase | 2 | Citation form with final focus on after.
+get along | phrase | 2; get=G EH1 T | Standard DRESS form of get, final focus on along.
+get to know | phrase | 3; get=G EH1 T; to=T AH0 | Weak to and final focus on know.

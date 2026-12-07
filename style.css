@@ -657,6 +657,18 @@ button:active {
   font-size: 1.45rem;
 }
 
+.translation-box #wordExample {
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
+}
+
+#wordText,
+#quizWord,
+.quiz-option,
+.blank-option {
+  overflow-wrap: anywhere;
+}
+
 .card-actions {
   display: grid;
   grid-template-columns: 1.25fr 1fr 1fr;
@@ -685,6 +697,11 @@ button:active {
   color: var(--ink);
   background: #ffffff;
   border: 1px solid var(--line);
+}
+
+#speakQuizButton:disabled {
+  opacity: 0.6;
+  cursor: default;
 }
 
 .success-button {
@@ -1154,6 +1171,15 @@ button:active {
 
 .pair-card strong {
   font-size: 1.7rem;
+}
+
+.pair-card span:only-child {
+  grid-column: 1 / -1;
+}
+
+.pair-card span,
+.pair-word {
+  overflow-wrap: anywhere;
 }
 
 .pair-card.selected,

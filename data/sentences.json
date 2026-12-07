@@ -745,5 +745,652 @@
       "on",
       "Monday"
     ]
+  },
+  {
+    "id": "s-059",
+    "sentence": "Our flight leaves at six",
+    "translation": "Наш рейс вылетает в шесть",
+    "theme": "Путешествия",
+    "stage": 2,
+    "type": "Утверждение",
+    "words": [
+      "Our",
+      "flight",
+      "leaves",
+      "at",
+      "six"
+    ]
+  },
+  {
+    "id": "s-060",
+    "sentence": "Please show me your passport",
+    "translation": "Покажите мне ваш паспорт, пожалуйста",
+    "theme": "Путешествия",
+    "stage": 2,
+    "type": "Утверждение",
+    "words": [
+      "Please",
+      "show",
+      "me",
+      "your",
+      "passport"
+    ]
+  },
+  {
+    "id": "s-061",
+    "sentence": "The hotel is near the station",
+    "translation": "Отель находится рядом со станцией",
+    "theme": "Путешествия",
+    "stage": 2,
+    "type": "Утверждение",
+    "words": [
+      "The",
+      "hotel",
+      "is",
+      "near",
+      "the",
+      "station"
+    ]
+  },
+  {
+    "id": "s-062",
+    "sentence": "I want to try on this jacket",
+    "translation": "Я хочу примерить эту куртку",
+    "theme": "Покупки",
+    "stage": 2,
+    "type": "Утверждение",
+    "words": [
+      "I",
+      "want",
+      "to",
+      "try",
+      "on",
+      "this",
+      "jacket"
+    ]
+  },
+  {
+    "id": "s-063",
+    "sentence": "Where is the nearest pharmacy",
+    "translation": "Где ближайшая аптека",
+    "theme": "Город",
+    "stage": 2,
+    "type": "Вопрос",
+    "words": [
+      "Where",
+      "is",
+      "the",
+      "nearest",
+      "pharmacy"
+    ]
+  },
+  {
+    "id": "s-064",
+    "sentence": "Can I pay by card",
+    "translation": "Могу я оплатить картой",
+    "theme": "Покупки",
+    "stage": 2,
+    "type": "Вопрос",
+    "words": [
+      "Can",
+      "I",
+      "pay",
+      "by",
+      "card"
+    ]
+  },
+  {
+    "id": "s-065",
+    "sentence": "There are two seats left",
+    "translation": "Осталось два места",
+    "theme": "Путешествия",
+    "stage": 2,
+    "type": "Утверждение",
+    "words": [
+      "There",
+      "are",
+      "two",
+      "seats",
+      "left"
+    ]
+  },
+  {
+    "id": "s-066",
+    "sentence": "The gate closes at nine",
+    "translation": "Ворота закрываются в девять",
+    "theme": "Город",
+    "stage": 2,
+    "type": "Утверждение",
+    "words": [
+      "The",
+      "gate",
+      "closes",
+      "at",
+      "nine"
+    ]
+  },
+  {
+    "id": "s-067",
+    "sentence": "Could you spell your name",
+    "translation": "Не могли бы вы назвать своё имя по буквам",
+    "theme": "Общение",
+    "stage": 3,
+    "type": "Вопрос",
+    "words": [
+      "Could",
+      "you",
+      "spell",
+      "your",
+      "name"
+    ]
+  },
+  {
+    "id": "s-068",
+    "sentence": "I agree with you",
+    "translation": "Я с тобой согласен",
+    "theme": "Общение",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "I",
+      "agree",
+      "with",
+      "you"
+    ]
+  },
+  {
+    "id": "s-069",
+    "sentence": "We meet between the library and the bank",
+    "translation": "Мы встречаемся между библиотекой и банком",
+    "theme": "Место и направление",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "We",
+      "meet",
+      "between",
+      "the",
+      "library",
+      "and",
+      "the",
+      "bank"
+    ]
+  },
+  {
+    "id": "s-070",
+    "sentence": "I usually take the bus to work",
+    "translation": "Я обычно езжу на работу на автобусе",
+    "theme": "Время и частота",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "I",
+      "usually",
+      "take",
+      "the",
+      "bus",
+      "to",
+      "work"
+    ]
+  },
+  {
+    "id": "s-071",
+    "sentence": "Our appointment is tomorrow morning",
+    "translation": "Мы записаны на завтра, на утро",
+    "theme": "Здоровье",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "Our",
+      "appointment",
+      "is",
+      "tomorrow",
+      "morning"
+    ]
+  },
+  {
+    "id": "s-072",
+    "sentence": "Could you lend me your umbrella",
+    "translation": "Ты не мог бы одолжить мне свой зонт",
+    "theme": "Одежда",
+    "stage": 3,
+    "type": "Вопрос",
+    "words": [
+      "Could",
+      "you",
+      "lend",
+      "me",
+      "your",
+      "umbrella"
+    ]
+  },
+  {
+    "id": "s-073",
+    "sentence": "Pour the milk into the bowl",
+    "translation": "Налей молоко в миску",
+    "theme": "Приготовление еды",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "Pour",
+      "the",
+      "milk",
+      "into",
+      "the",
+      "bowl"
+    ]
+  },
+  {
+    "id": "s-074",
+    "sentence": "She keeps her keys in the drawer",
+    "translation": "Она хранит ключи в выдвижном ящике",
+    "theme": "Дом",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "She",
+      "keeps",
+      "her",
+      "keys",
+      "in",
+      "the",
+      "drawer"
+    ]
+  },
+  {
+    "id": "s-075",
+    "sentence": "He was nervous before the exam",
+    "translation": "Он нервничал перед экзаменом",
+    "theme": "Учёба",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "He",
+      "was",
+      "nervous",
+      "before",
+      "the",
+      "exam"
+    ]
+  },
+  {
+    "id": "s-076",
+    "sentence": "Please connect the charger to the phone",
+    "translation": "Подключи зарядное устройство к телефону, пожалуйста",
+    "theme": "Телефон и интернет",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "Please",
+      "connect",
+      "the",
+      "charger",
+      "to",
+      "the",
+      "phone"
+    ]
+  },
+  {
+    "id": "s-077",
+    "sentence": "I left my bag in the waiting area",
+    "translation": "Я оставил сумку в зоне ожидания",
+    "theme": "В поездке",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "I",
+      "left",
+      "my",
+      "bag",
+      "in",
+      "the",
+      "waiting",
+      "area"
+    ]
+  },
+  {
+    "id": "s-078",
+    "sentence": "The path goes through the forest",
+    "translation": "Тропинка проходит через лес",
+    "theme": "Окружающий мир",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "The",
+      "path",
+      "goes",
+      "through",
+      "the",
+      "forest"
+    ]
+  },
+  {
+    "id": "s-079",
+    "sentence": "We ran out of clean towels",
+    "translation": "У нас закончились чистые полотенца",
+    "theme": "Распорядок",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "We",
+      "ran",
+      "out",
+      "of",
+      "clean",
+      "towels"
+    ]
+  },
+  {
+    "id": "s-080",
+    "sentence": "My cousin plays in a band",
+    "translation": "Мой двоюродный брат играет в музыкальной группе",
+    "theme": "Свободное время",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "My",
+      "cousin",
+      "plays",
+      "in",
+      "a",
+      "band"
+    ]
+  },
+  {
+    "id": "s-081",
+    "sentence": "You can find the meaning in the dictionary",
+    "translation": "Значение можно найти в словаре",
+    "theme": "Учёба",
+    "stage": 3,
+    "type": "Утверждение",
+    "words": [
+      "You",
+      "can",
+      "find",
+      "the",
+      "meaning",
+      "in",
+      "the",
+      "dictionary"
+    ]
+  },
+  {
+    "id": "s-082",
+    "sentence": "Why did you cancel the trip",
+    "translation": "Почему ты отменил поездку",
+    "theme": "В поездке",
+    "stage": 3,
+    "type": "Вопрос",
+    "words": [
+      "Why",
+      "did",
+      "you",
+      "cancel",
+      "the",
+      "trip"
+    ]
+  },
+  {
+    "id": "s-083",
+    "sentence": "Could you forward the attachment to me",
+    "translation": "Не могли бы вы переслать мне вложение",
+    "theme": "Почта и связь",
+    "stage": 4,
+    "type": "Вопрос",
+    "words": [
+      "Could",
+      "you",
+      "forward",
+      "the",
+      "attachment",
+      "to",
+      "me"
+    ]
+  },
+  {
+    "id": "s-084",
+    "sentence": "Let me know when the report is ready",
+    "translation": "Дай мне знать, когда отчёт будет готов",
+    "theme": "Работа и встречи",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "Let",
+      "me",
+      "know",
+      "when",
+      "the",
+      "report",
+      "is",
+      "ready"
+    ]
+  },
+  {
+    "id": "s-085",
+    "sentence": "We need to fix the leak before Friday",
+    "translation": "Нам нужно устранить протечку до пятницы",
+    "theme": "Дом и ремонт",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "We",
+      "need",
+      "to",
+      "fix",
+      "the",
+      "leak",
+      "before",
+      "Friday"
+    ]
+  },
+  {
+    "id": "s-086",
+    "sentence": "Can we split the bill",
+    "translation": "Можем мы разделить счёт",
+    "theme": "В ресторане",
+    "stage": 4,
+    "type": "Вопрос",
+    "words": [
+      "Can",
+      "we",
+      "split",
+      "the",
+      "bill"
+    ]
+  },
+  {
+    "id": "s-087",
+    "sentence": "I would prefer an aisle seat",
+    "translation": "Я бы предпочёл место у прохода",
+    "theme": "Поездки",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "I",
+      "would",
+      "prefer",
+      "an",
+      "aisle",
+      "seat"
+    ]
+  },
+  {
+    "id": "s-088",
+    "sentence": "The headphones are still under warranty",
+    "translation": "Наушники ещё на гарантии",
+    "theme": "Повседневные услуги",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "The",
+      "headphones",
+      "are",
+      "still",
+      "under",
+      "warranty"
+    ]
+  },
+  {
+    "id": "s-089",
+    "sentence": "The shelves are made of oak",
+    "translation": "Полки сделаны из дуба",
+    "theme": "На природе",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "The",
+      "shelves",
+      "are",
+      "made",
+      "of",
+      "oak"
+    ]
+  },
+  {
+    "id": "s-090",
+    "sentence": "Could you put off the meeting until Monday",
+    "translation": "Не могли бы вы отложить встречу до понедельника",
+    "theme": "Время и планы",
+    "stage": 4,
+    "type": "Вопрос",
+    "words": [
+      "Could",
+      "you",
+      "put",
+      "off",
+      "the",
+      "meeting",
+      "until",
+      "Monday"
+    ]
+  },
+  {
+    "id": "s-091",
+    "sentence": "Sign out before you close the browser",
+    "translation": "Выйди из аккаунта, прежде чем закрыть браузер",
+    "theme": "Цифровые привычки",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "Sign",
+      "out",
+      "before",
+      "you",
+      "close",
+      "the",
+      "browser"
+    ]
+  },
+  {
+    "id": "s-092",
+    "sentence": "The goalkeeper caught the ball",
+    "translation": "Вратарь поймал мяч",
+    "theme": "Спорт",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "The",
+      "goalkeeper",
+      "caught",
+      "the",
+      "ball"
+    ]
+  },
+  {
+    "id": "s-093",
+    "sentence": "The audience enjoyed the performance",
+    "translation": "Зрителям понравилось выступление",
+    "theme": "Искусство и музыка",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "The",
+      "audience",
+      "enjoyed",
+      "the",
+      "performance"
+    ]
+  },
+  {
+    "id": "s-094",
+    "sentence": "Turn left at the next intersection",
+    "translation": "Поверни налево на следующем перекрёстке",
+    "theme": "Поездки",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "Turn",
+      "left",
+      "at",
+      "the",
+      "next",
+      "intersection"
+    ]
+  },
+  {
+    "id": "s-095",
+    "sentence": "Please check the tire pressure",
+    "translation": "Проверьте давление в шинах, пожалуйста",
+    "theme": "Автомобили",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "Please",
+      "check",
+      "the",
+      "tire",
+      "pressure"
+    ]
+  },
+  {
+    "id": "s-096",
+    "sentence": "You can return it with the receipt",
+    "translation": "Это можно вернуть по чеку",
+    "theme": "Повседневные услуги",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "You",
+      "can",
+      "return",
+      "it",
+      "with",
+      "the",
+      "receipt"
+    ]
+  },
+  {
+    "id": "s-097",
+    "sentence": "We watched the sunrise from the hill",
+    "translation": "Мы смотрели на восход солнца с холма",
+    "theme": "На природе",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "We",
+      "watched",
+      "the",
+      "sunrise",
+      "from",
+      "the",
+      "hill"
+    ]
+  },
+  {
+    "id": "s-098",
+    "sentence": "They take turns looking after the dog",
+    "translation": "Они по очереди присматривают за собакой",
+    "theme": "Люди и взаимодействие",
+    "stage": 4,
+    "type": "Утверждение",
+    "words": [
+      "They",
+      "take",
+      "turns",
+      "looking",
+      "after",
+      "the",
+      "dog"
+    ]
   }
 ]

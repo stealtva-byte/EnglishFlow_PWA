@@ -596,5 +596,565 @@
       "month",
       "hour"
     ]
+  },
+  {
+    "id": "blank-047",
+    "template": "There was a two-hour ___ before our plane took off",
+    "translation": "Наш самолёт вылетел с двухчасовой задержкой",
+    "theme": "Путешествия",
+    "stage": 2,
+    "answer": "delay",
+    "options": [
+      "delay",
+      "border",
+      "visa",
+      "seat"
+    ]
+  },
+  {
+    "id": "blank-048",
+    "template": "Show your ___ at passport control",
+    "translation": "Покажите свой паспорт на паспортном контроле",
+    "theme": "Путешествия",
+    "stage": 2,
+    "answer": "passport",
+    "options": [
+      "passport",
+      "menu",
+      "receipt",
+      "map"
+    ]
+  },
+  {
+    "id": "blank-049",
+    "template": "I need a ___ for my wet hair",
+    "translation": "Мне нужно полотенце для мокрых волос",
+    "theme": "Путешествия",
+    "stage": 2,
+    "answer": "towel",
+    "options": [
+      "towel",
+      "suitcase",
+      "key",
+      "ticket"
+    ]
+  },
+  {
+    "id": "blank-050",
+    "template": "The ___ gave me a receipt for my purchase",
+    "translation": "Кассир выдал мне чек за покупку",
+    "theme": "Покупки",
+    "stage": 2,
+    "answer": "cashier",
+    "options": [
+      "cashier",
+      "farmer",
+      "actor",
+      "dentist"
+    ]
+  },
+  {
+    "id": "blank-051",
+    "template": "Stop at the ___ when it turns red",
+    "translation": "Остановись у светофора, когда загорится красный",
+    "theme": "Город",
+    "stage": 2,
+    "answer": "traffic light",
+    "options": [
+      "traffic light",
+      "roof",
+      "post office",
+      "stair"
+    ]
+  },
+  {
+    "id": "blank-052",
+    "template": "I keep my clothes in my ___ when I travel",
+    "translation": "В поездке я храню одежду в чемодане",
+    "theme": "Путешествия",
+    "stage": 2,
+    "answer": "suitcase",
+    "options": [
+      "suitcase",
+      "flight",
+      "platform",
+      "border"
+    ]
+  },
+  {
+    "id": "blank-053",
+    "template": "Take the ___ to the fifth floor",
+    "translation": "Поднимитесь на лифте на пятый этаж",
+    "theme": "Город",
+    "stage": 2,
+    "answer": "elevator",
+    "options": [
+      "elevator",
+      "beach",
+      "corner",
+      "roof"
+    ]
+  },
+  {
+    "id": "blank-054",
+    "template": "We need a room for two people, so let's book a ___",
+    "translation": "Нам нужна комната на двоих, давайте забронируем двухместный номер",
+    "theme": "Путешествия",
+    "stage": 2,
+    "answer": "double room",
+    "options": [
+      "double room",
+      "bus stop",
+      "railway",
+      "single room"
+    ]
+  },
+  {
+    "id": "blank-055",
+    "template": "Can you ___ your last name letter by letter",
+    "translation": "Ты можешь произнести свою фамилию по буквам",
+    "theme": "Общение",
+    "stage": 3,
+    "answer": "spell",
+    "options": [
+      "spell",
+      "translate",
+      "repeat",
+      "sign"
+    ]
+  },
+  {
+    "id": "blank-056",
+    "template": "Can I ___ your umbrella and give it back tomorrow",
+    "translation": "Могу я одолжить твой зонт и вернуть его завтра",
+    "theme": "Действия",
+    "stage": 3,
+    "answer": "borrow",
+    "options": [
+      "borrow",
+      "lend",
+      "keep",
+      "sell"
+    ]
+  },
+  {
+    "id": "blank-057",
+    "template": "The shelf is ___ the desk, not underneath it",
+    "translation": "Полка над столом, а не под ним",
+    "theme": "Место и направление",
+    "stage": 3,
+    "answer": "above",
+    "options": [
+      "above",
+      "under",
+      "behind",
+      "inside"
+    ]
+  },
+  {
+    "id": "blank-058",
+    "template": "I see my dentist two times a year, so I go ___ a year",
+    "translation": "Я хожу к стоматологу два раза в год",
+    "theme": "Время и частота",
+    "stage": 3,
+    "answer": "twice",
+    "options": [
+      "twice",
+      "once",
+      "soon",
+      "already"
+    ]
+  },
+  {
+    "id": "blank-059",
+    "template": "I have a ___ and my temperature is very high",
+    "translation": "У меня жар, и температура очень высокая",
+    "theme": "Здоровье",
+    "stage": 3,
+    "answer": "fever",
+    "options": [
+      "fever",
+      "bandage",
+      "pill",
+      "appointment"
+    ]
+  },
+  {
+    "id": "blank-060",
+    "template": "Put the milk in the ___ to keep it cold",
+    "translation": "Поставь молоко в холодильник, чтобы оно оставалось холодным",
+    "theme": "Дом",
+    "stage": 3,
+    "answer": "fridge",
+    "options": [
+      "fridge",
+      "oven",
+      "cupboard",
+      "drawer"
+    ]
+  },
+  {
+    "id": "blank-061",
+    "template": "Please ___ the juice into my glass",
+    "translation": "Налей сок в мой стакан, пожалуйста",
+    "theme": "Приготовление еды",
+    "stage": 3,
+    "answer": "pour",
+    "options": [
+      "pour",
+      "roast",
+      "slice",
+      "peel"
+    ]
+  },
+  {
+    "id": "blank-062",
+    "template": "My mother's sister is my ___",
+    "translation": "Сестра моей мамы — моя тётя",
+    "theme": "Семья и отношения",
+    "stage": 3,
+    "answer": "aunt",
+    "options": [
+      "aunt",
+      "niece",
+      "uncle",
+      "nephew"
+    ]
+  },
+  {
+    "id": "blank-063",
+    "template": "The teacher showed us an ___ of a question in the past tense",
+    "translation": "Учитель показал нам пример вопроса в прошедшем времени",
+    "theme": "Учёба",
+    "stage": 3,
+    "answer": "example",
+    "options": [
+      "example",
+      "exam",
+      "mistake",
+      "dictionary"
+    ]
+  },
+  {
+    "id": "blank-064",
+    "template": "My phone needs a ___ because the battery is almost empty",
+    "translation": "Моему телефону нужно зарядное устройство: батарея почти разряжена",
+    "theme": "Телефон и интернет",
+    "stage": 3,
+    "answer": "charger",
+    "options": [
+      "charger",
+      "keyboard",
+      "password",
+      "folder"
+    ]
+  },
+  {
+    "id": "blank-065",
+    "template": "The music comes from the ___ on the shelf",
+    "translation": "Музыка доносится из динамика на полке",
+    "theme": "Телефон и интернет",
+    "stage": 3,
+    "answer": "speaker",
+    "options": [
+      "speaker",
+      "password",
+      "screen",
+      "folder"
+    ]
+  },
+  {
+    "id": "blank-066",
+    "template": "You need a ___ to board the plane",
+    "translation": "Вам нужен посадочный талон, чтобы сесть в самолёт",
+    "theme": "В поездке",
+    "stage": 3,
+    "answer": "boarding pass",
+    "options": [
+      "boarding pass",
+      "recipe",
+      "receipt",
+      "timetable"
+    ]
+  },
+  {
+    "id": "blank-067",
+    "template": "The birds built a ___ in the tree",
+    "translation": "Птицы свили гнездо на дереве",
+    "theme": "Окружающий мир",
+    "stage": 3,
+    "answer": "nest",
+    "options": [
+      "nest",
+      "seed",
+      "stream",
+      "fence"
+    ]
+  },
+  {
+    "id": "blank-068",
+    "template": "We sleep in a ___ at the campsite",
+    "translation": "На месте для кемпинга мы спим в палатке",
+    "theme": "В поездке",
+    "stage": 3,
+    "answer": "tent",
+    "options": [
+      "tent",
+      "airport",
+      "suitcase",
+      "timetable"
+    ]
+  },
+  {
+    "id": "blank-069",
+    "template": "The ___ shows what we need and how to cook the soup",
+    "translation": "В рецепте указано, что нам нужно и как приготовить суп",
+    "theme": "Приготовление еды",
+    "stage": 3,
+    "answer": "recipe",
+    "options": [
+      "recipe",
+      "exam",
+      "interview",
+      "timetable"
+    ]
+  },
+  {
+    "id": "blank-070",
+    "template": "I ate a sandwich because I was ___",
+    "translation": "Я съел бутерброд, потому что проголодался",
+    "theme": "Еда",
+    "stage": 3,
+    "answer": "hungry",
+    "options": [
+      "hungry",
+      "thirsty",
+      "proud",
+      "lonely"
+    ]
+  },
+  {
+    "id": "blank-071",
+    "template": "Please send the report by the ___ on Friday",
+    "translation": "Отправьте отчёт не позднее крайнего срока в пятницу",
+    "theme": "Работа и встречи",
+    "stage": 4,
+    "answer": "deadline",
+    "options": [
+      "deadline",
+      "interview",
+      "slide",
+      "skill"
+    ]
+  },
+  {
+    "id": "blank-072",
+    "template": "I sent the photos as an email ___",
+    "translation": "Я отправил фотографии во вложении к письму",
+    "theme": "Почта и связь",
+    "stage": 4,
+    "answer": "attachment",
+    "options": [
+      "attachment",
+      "envelope",
+      "ink",
+      "stamp"
+    ]
+  },
+  {
+    "id": "blank-073",
+    "template": "The ___ is wet because the pipe is leaking above it",
+    "translation": "Потолок мокрый, потому что над ним протекает труба",
+    "theme": "Дом и ремонт",
+    "stage": 4,
+    "answer": "ceiling",
+    "options": [
+      "ceiling",
+      "keyhole",
+      "nail",
+      "balcony"
+    ]
+  },
+  {
+    "id": "blank-074",
+    "template": "Our ___ owns the apartment and collects the rent",
+    "translation": "Наш арендодатель владеет квартирой и собирает арендную плату",
+    "theme": "Жильё",
+    "stage": 4,
+    "answer": "landlord",
+    "options": [
+      "landlord",
+      "tenant",
+      "cashier",
+      "barber"
+    ]
+  },
+  {
+    "id": "blank-075",
+    "template": "The shop offered a full ___ and gave me my money back",
+    "translation": "Магазин предложил полный возврат и вернул мне деньги",
+    "theme": "Повседневные услуги",
+    "stage": 4,
+    "answer": "refund",
+    "options": [
+      "refund",
+      "warranty",
+      "complaint",
+      "queue"
+    ]
+  },
+  {
+    "id": "blank-076",
+    "template": "I want to ___ some cash from my account at the ATM",
+    "translation": "Я хочу снять наличные со своего счёта в банкомате",
+    "theme": "Деньги",
+    "stage": 4,
+    "answer": "withdraw",
+    "options": [
+      "withdraw",
+      "deposit",
+      "owe",
+      "sign"
+    ]
+  },
+  {
+    "id": "blank-077",
+    "template": "We left the waiter a ___ for the good service",
+    "translation": "Мы оставили официанту чаевые за хорошее обслуживание",
+    "theme": "В ресторане",
+    "stage": 4,
+    "answer": "tip",
+    "options": [
+      "tip",
+      "tax",
+      "recipe",
+      "salary"
+    ]
+  },
+  {
+    "id": "blank-078",
+    "template": "A ___ flight does not stop at another airport on the way",
+    "translation": "Прямой рейс не останавливается в другом аэропорту по пути",
+    "theme": "Поездки",
+    "stage": 4,
+    "answer": "direct",
+    "options": [
+      "direct",
+      "round",
+      "shared",
+      "narrow"
+    ]
+  },
+  {
+    "id": "blank-079",
+    "template": "You can see the speedometer on the ___",
+    "translation": "Спидометр находится на приборной панели",
+    "theme": "Автомобили",
+    "stage": 4,
+    "answer": "dashboard",
+    "options": [
+      "dashboard",
+      "bumper",
+      "wiper",
+      "trunk"
+    ]
+  },
+  {
+    "id": "blank-080",
+    "template": "Please buckle your ___ before the plane takes off",
+    "translation": "Пристегните ремень безопасности, прежде чем самолёт взлетит",
+    "theme": "Поездки",
+    "stage": 4,
+    "answer": "seat belt",
+    "options": [
+      "seat belt",
+      "window seat",
+      "direct flight",
+      "luggage rack"
+    ]
+  },
+  {
+    "id": "blank-081",
+    "template": "There was thick ___ and we could not see the road ahead",
+    "translation": "Был густой туман, и мы не видели дорогу впереди",
+    "theme": "Погода",
+    "stage": 4,
+    "answer": "fog",
+    "options": [
+      "fog",
+      "sunshine",
+      "heat",
+      "shade"
+    ]
+  },
+  {
+    "id": "blank-082",
+    "template": "Try the jeans on in the ___ before you buy them",
+    "translation": "Примерь джинсы в примерочной, прежде чем покупать",
+    "theme": "Одежда и покупки",
+    "stage": 4,
+    "answer": "fitting room",
+    "options": [
+      "fitting room",
+      "landlord",
+      "price tag",
+      "wallpaper"
+    ]
+  },
+  {
+    "id": "blank-083",
+    "template": "Make a ___ so you can restore the files if you lose them",
+    "translation": "Сделай резервную копию, чтобы восстановить файлы, если потеряешь их",
+    "theme": "Цифровые привычки",
+    "stage": 4,
+    "answer": "backup",
+    "options": [
+      "backup",
+      "password",
+      "zoom",
+      "username"
+    ]
+  },
+  {
+    "id": "blank-084",
+    "template": "The ___ blew the whistle to end the match",
+    "translation": "Судья свистнул, чтобы закончить матч",
+    "theme": "Спорт",
+    "stage": 4,
+    "answer": "referee",
+    "options": [
+      "referee",
+      "ball",
+      "court",
+      "racket"
+    ]
+  },
+  {
+    "id": "blank-085",
+    "template": "The ___ clapped after the show",
+    "translation": "Зрители аплодировали после представления",
+    "theme": "Искусство и музыка",
+    "stage": 4,
+    "answer": "audience",
+    "options": [
+      "audience",
+      "rehearsal",
+      "tune",
+      "gallery"
+    ]
+  },
+  {
+    "id": "blank-086",
+    "template": "The water is ___ enough for me to stand in it",
+    "translation": "Вода достаточно мелкая, чтобы я мог в ней стоять",
+    "theme": "Описание",
+    "stage": 4,
+    "answer": "shallow",
+    "options": [
+      "shallow",
+      "sharp",
+      "wide",
+      "sticky"
+    ]
   }
 ]

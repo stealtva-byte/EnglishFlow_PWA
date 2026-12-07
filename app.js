@@ -1,11 +1,50 @@
-const STORAGE_KEY = "englishflow.progress.v1";
-const VOICE_SETTINGS_KEY = "englishflow.voice.v1";
-const APP_SETTINGS_KEY = "englishflow.settings.v1";
-const PROFILES_KEY = "englishflow.profiles.v1";
-const ACTIVE_PROFILE_KEY = "englishflow.activeProfile.v1";
-const CELEBRATED_STAGES_KEY = "englishflow.celebratedStages.v1";
+const STORAGE_NAMESPACE = "englishflow";
+const QA_ENTRY_PATH = "";
+if (QA_ENTRY_PATH && ![QA_ENTRY_PATH, `${QA_ENTRY_PATH}index.html`].includes(window.location.pathname)) {
+  document.body.textContent = "EnglishFlow QA: откройте /EnglishFlow_QA/ для безопасной проверки.";
+  throw new Error("EnglishFlow QA must be served from its own path");
+}
+const STORAGE_KEY = `${STORAGE_NAMESPACE}.progress.v1`;
+const VOICE_SETTINGS_KEY = `${STORAGE_NAMESPACE}.voice.v1`;
+const APP_SETTINGS_KEY = `${STORAGE_NAMESPACE}.settings.v1`;
+const PROFILES_KEY = `${STORAGE_NAMESPACE}.profiles.v1`;
+const ACTIVE_PROFILE_KEY = `${STORAGE_NAMESPACE}.activeProfile.v1`;
+const CELEBRATED_STAGES_KEY = `${STORAGE_NAMESPACE}.celebratedStages.v1`;
 const DAY_MS = 24 * 60 * 60 * 1000;
+const STAGE_TARGETS = [300, 600, 1000, 1500];
 const NOVICE_HINT_WORD_LIMIT = 200;
+// Key by card ID so examples always match the sense taught by that card.
+const SPEECH_CONTEXTS = new Map([
+  ["time-009", "Wait a minute."],
+  ["weather-005", "The wind is cold."],
+  ["verb-009", "I like to read at night."],
+  ["verb-012", "Please close the door."],
+  ["stage2-природа-027", "We drove through the desert."],
+  ["stage2-город-022", "Meet me at the entrance."],
+  ["stage2-покупки-007", "I got a discount on the shoes."],
+  ["stage2-люди-и-работа-037", "We finished the project on time."],
+  ["stage2-глаголы-007", "You can use my pen."],
+  ["stage2-глаголы-026", "I live near the park."],
+  ["stage2-глаголы-047", "Can you lead the way?"],
+  ["ef-0611", "Let's invite Sam to dinner."],
+  ["ef-0613", "I refuse to sign it."],
+  ["ef-0676", "Let's go inside."],
+  ["ef-0677", "The children are playing outside."],
+  ["ef-0830", "She was upset about the news."],
+  ["ef-0842", "Math is my favorite subject."],
+  ["ef-0873", "We went to a concert last night."],
+  ["ef-0914", "There's a new update for the app."],
+  ["ef-1000", "It's a perfect day for a walk."],
+  ["ef-1008", "Please sign this document."],
+  ["ef-1015", "We signed the contract."],
+  ["ef-1034", "They left out one important detail."],
+  ["ef-1082", "You're making good progress."],
+  ["ef-1088", "She speaks with an American accent."],
+  ["ef-1172", "I asked the shop for a refund."],
+  ["ef-1190", "You can transfer the money online."],
+  ["ef-1220", "Could you refill my glass?"],
+  ["ef-1464", "Be careful not to tear the paper."],
+]);
 const VISUAL_HINTS = {
   apple: "🍎",
   bag: "🎒",
@@ -19,9 +58,7 @@ const VISUAL_HINTS = {
   city: "🏙️",
   coffee: "☕",
   diamond: "💎",
-  engine: "⚙️",
   eye: "👁️",
-  farm: "🌾",
   fuel: "⛽",
   hand: "✋",
   head: "🙂",
@@ -31,7 +68,6 @@ const VISUAL_HINTS = {
   leg: "🦵",
   map: "🗺️",
   milk: "🥛",
-  passport: "🛂",
   pickaxe: "⛏️",
   road: "🛣️",
   seat: "💺",
@@ -74,9 +110,7 @@ const VISUAL_HINTS = {
   leaf: "🍃",
   forest: "🌲",
   river: "🏞️",
-  lake: "🌊",
   sea: "🌊",
-  ocean: "🌊",
   mountain: "⛰️",
   island: "🏝️",
   garden: "🌷",
@@ -96,6 +130,12 @@ const VISUAL_HINTS = {
   metro: "🚇",
   tram: "🚋",
   suitcase: "🧳",
+  bridge: "🌉",
+  "traffic light": "🚦",
+  church: "⛪",
+  factory: "🏭",
+  motorbike: "🏍️",
+  coin: "🪙",
   money: "💵",
   card: "💳",
   receipt: "🧾",
@@ -125,6 +165,37 @@ const VISUAL_HINTS = {
   ball: "⚽",
   guitar: "🎸",
   piano: "🎹",
+  violin: "🎻",
+  drum: "🥁",
+  key: "🔑",
+  mirror: "🪞",
+  knife: "🔪",
+  basket: "🧺",
+  carrot: "🥕",
+  onion: "🧅",
+  cucumber: "🥒",
+  mushroom: "🍄",
+  lemon: "🍋",
+  pear: "🍐",
+  peach: "🍑",
+  strawberry: "🍓",
+  watermelon: "🍉",
+  butter: "🧈",
+  sandwich: "🥪",
+  toothbrush: "🪥",
+  soap: "🧼",
+  headphones: "🎧",
+  keyboard: "⌨️",
+  battery: "🔋",
+  tent: "⛺",
+  ant: "🐜",
+  feather: "🪶",
+  nest: "🪹",
+  envelope: "✉️",
+  hammer: "🔨",
+  screwdriver: "🪛",
+  rainbow: "🌈",
+  triangle: "🔺",
   shield: "🛡️",
   armor: "🛡️",
   gold: "🟡",
@@ -138,13 +209,18 @@ const ABSTRACT_PICTURE_WORDS = new Set([
   "craft",
   "airport",
   "driver",
+  "engine",
+  "farm",
   "friend",
   "garage",
   "gate",
   "good",
+  "lake",
   "help",
   "mine",
   "no",
+  "ocean",
+  "passport",
   "please",
   "sorry",
   "speed",
@@ -153,6 +229,7 @@ const ABSTRACT_PICTURE_WORDS = new Set([
   "welcome",
   "yes",
 ]);
+const CATEGORY_VISUALS = new Set(["🐾", "🌿", "🏙️", "🚗", "🧳", "🛒", "👥", "☀️", "✅", "✨"]);
 const BAD_VISUAL_SYMBOLS = new Set(["▦", "⬒", "▥", "✦", "⌂", "▤", "▣", "◇", "▾", "✚", "○", "═", "≡", "◉", "▱", "↗", "!", "▭", "→", "□", "▰", "≈", "?", "✓", "×"]);
 const MALE_VOICE_HINTS = [
   "daniel",
@@ -196,6 +273,9 @@ const state = {
   pairs: [],
   blanks: [],
   currentIndex: 0,
+  recentCards: [],
+  cardTurn: 0,
+  gameDecks: new Map(),
   translationVisible: false,
   currentQuiz: null,
   quizTopic: "Все",
@@ -230,6 +310,7 @@ const state = {
 const els = {
   viewTitle: document.getElementById("viewTitle"),
   wordText: document.getElementById("wordText"),
+  wordExample: document.getElementById("wordExample"),
   wordTranscription: document.getElementById("wordTranscription"),
   wordEmoji: document.getElementById("wordEmoji"),
   cardTheme: document.getElementById("cardTheme"),
@@ -480,9 +561,7 @@ function bindQuizControls() {
     renderQuiz();
   });
 
-  els.speakQuizButton.addEventListener("click", () => {
-    if (state.currentQuiz) speakText(state.currentQuiz.word);
-  });
+  els.speakQuizButton.addEventListener("click", speakCurrentQuiz);
 }
 
 function bindSentenceControls() {
@@ -734,7 +813,9 @@ function switchProfile(profileId, force = false) {
   saveVoiceSettings();
   saveAppSettings();
   applyTheme();
+  resetTrainingQueues();
   chooseNextWord();
+  refreshGames();
   renderCard();
   renderStats();
   renderVoiceControls();
@@ -747,6 +828,9 @@ function resetCurrentProfileProgress() {
   state.progress = normalizeProgress({});
   saveProgress();
   saveCurrentProfile();
+  resetTrainingQueues();
+  chooseNextWord();
+  refreshGames();
   renderCard();
   renderStats();
   renderProfile();
@@ -755,7 +839,7 @@ function resetCurrentProfileProgress() {
 function exportBackup() {
   saveCurrentProfile();
   const backup = {
-    app: "EnglishFlow",
+    app: QA_ENTRY_PATH ? "EnglishFlow QA" : "EnglishFlow",
     version: 1,
     exportedAt: new Date().toISOString(),
     activeProfileId: state.profile.id,
@@ -765,7 +849,7 @@ function exportBackup() {
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url;
-  link.download = "EnglishFlow_Backup.json";
+  link.download = QA_ENTRY_PATH ? "EnglishFlow_QA_Backup.json" : "EnglishFlow_Backup.json";
   link.click();
   URL.revokeObjectURL(url);
 }
@@ -777,6 +861,7 @@ function importBackup() {
   reader.addEventListener("load", () => {
     try {
       const backup = JSON.parse(String(reader.result));
+      if (!QA_ENTRY_PATH && backup.app === "EnglishFlow QA") throw new Error("QA backup");
       if (!Array.isArray(backup.profiles)) throw new Error("Invalid backup");
       saveProfiles(backup.profiles.map(normalizeProfile));
       const nextId = backup.activeProfileId || backup.profiles[0]?.id;
@@ -792,34 +877,82 @@ function importBackup() {
   reader.readAsText(file);
 }
 
-function chooseNextWord() {
+function resetTrainingQueues() {
+  state.recentCards = [];
+  state.cardTurn = 0;
+  state.quizTopic = "Все";
+  state.quizStats = { correct: 0, wrong: 0, streak: 0 };
+  state.gameDecks.clear();
+}
+
+function refreshGames() {
+  chooseNextQuiz();
+  chooseNextSentence();
+  chooseNextPairs();
+  chooseNextBlank();
+  chooseNextPicture();
+  chooseNextWordBuild();
+  renderQuizTopics();
+  renderQuiz();
+  renderSentence();
+  renderPairs();
+  renderBlank();
+  renderPicture();
+  renderWordBuild();
+}
+
+function stageIndex(known = getKnownWordCount()) {
+  const index = STAGE_TARGETS.findIndex((target) => known < target);
+  return index < 0 ? STAGE_TARGETS.length - 1 : index;
+}
+
+function hasReviewed(progress) {
+  return Boolean(progress && (progress.reviews || progress.correct || progress.mistakes));
+}
+
+function reviewDue(progress) {
+  const balance = (progress.correct || 0) - (progress.mistakes || 0);
+  const days = balance < 1 ? 0 : [1, 2, 4, 8, 16, 30][Math.min(5, balance - 1)];
+  const reviewedAt = Date.parse(progress.lastReviewed);
+  return Number.isFinite(reviewedAt) ? reviewedAt + days * DAY_MS : 0;
+}
+
+function chooseNextWord(now = Date.parse(getTodayKey())) {
   if (!state.words.length) return;
 
-  const unseen = state.words
-    .map((word, index) => ({ word, index, progress: state.progress.words[word.id] }))
-    .filter(({ progress }) => !progress || !(progress.reviews || progress.correct || progress.mistakes));
+  const stage = stageIndex();
+  const target = STAGE_TARGETS[stage];
+  const nextTarget = STAGE_TARGETS[stage + 1] || target;
+  const recent = new Set(state.recentCards);
+  const unseen = [];
+  const preview = [];
+  const reviewed = [];
+  state.words.forEach((word, index) => {
+    const progress = state.progress.words[word.id];
+    if (hasReviewed(progress)) {
+      reviewed.push({ index, progress, due: reviewDue(progress) });
+    } else if (index < target) {
+      unseen.push(index);
+    } else if (index < nextTarget) {
+      preview.push(index);
+    }
+  });
 
-  if (unseen.length) {
-    state.currentIndex = unseen[Math.floor(Math.random() * unseen.length)].index;
-    state.translationVisible = false;
-    return;
-  }
-
-  const weighted = state.words
-    .map((word, index) => {
-      const item = state.progress.words[word.id] || {};
-      const mistakes = item.mistakes || 0;
-      const correct = item.correct || 0;
-      const seenPenalty = Math.min(item.reviews || 0, 5);
-      return {
-        index,
-        weight: 2 + mistakes * 4 - Math.min(correct, 3) + Math.max(0, 3 - seenPenalty),
-      };
-    })
-    .sort((a, b) => b.weight - a.weight);
-
-  const top = weighted.slice(0, Math.min(12, weighted.length));
-  state.currentIndex = top[Math.floor(Math.random() * top.length)].index;
+  const reviewOrder = reviewed
+    .filter(({ index }) => !recent.has(index))
+    .sort((a, b) => a.due - b.due || (a.progress.correct - a.progress.mistakes) - (b.progress.correct - b.progress.mistakes));
+  const fresh = unseen.length ? unseen : preview;
+  const freshOutsideRecent = fresh.filter((index) => !recent.has(index));
+  const due = reviewOrder[0]?.due <= now ? reviewOrder[0] : null;
+  const newTurn = !reviewed.length || state.cardTurn % 3 === 0;
+  const nextReview = due || reviewOrder[state.cardTurn % (reviewOrder.length || 1)];
+  const next = freshOutsideRecent.length && (newTurn || !due)
+    ? freshOutsideRecent[Math.floor(Math.random() * Math.min(freshOutsideRecent.length, 20))]
+    : nextReview?.index ?? fresh[0] ?? state.recentCards[0] ?? 0;
+  state.currentIndex = next;
+  state.recentCards.push(next);
+  if (state.recentCards.length > Math.min(24, state.words.length - 1)) state.recentCards.shift();
+  state.cardTurn += 1;
   state.translationVisible = false;
 }
 
@@ -833,6 +966,9 @@ function renderCard() {
 
   els.wordText.textContent = word.word;
   els.wordTranscription.textContent = word.transcription;
+  const speechContext = SPEECH_CONTEXTS.get(word.id);
+  els.speakButton.title = speechContext ? "Озвучить в контексте" : "Озвучить слово";
+  els.speakButton.setAttribute("aria-label", els.speakButton.title);
   if (shouldShowWordHint()) {
     const visual = visualFor(word);
     els.wordEmoji.textContent = visual;
@@ -848,6 +984,9 @@ function renderCard() {
   els.translationText.textContent = state.translationVisible
     ? word.translation
     : "Нажми «Показать перевод»";
+  const example = speechContext || word.example;
+  els.wordExample.textContent = state.translationVisible ? example || "" : "";
+  els.wordExample.hidden = !state.translationVisible || !example;
   els.translationBox.querySelector("p").textContent = state.translationVisible
     ? "Перевод"
     : "Перевод скрыт";
@@ -863,6 +1002,8 @@ function shouldShowWordHint() {
 function visualFor(item) {
   const word = item.word?.toLowerCase();
   if (word && VISUAL_HINTS[word]) return VISUAL_HINTS[word];
+  if (word && ABSTRACT_PICTURE_WORDS.has(word)) return "";
+  if (item.id?.startsWith("stage2-") && CATEGORY_VISUALS.has(item.emoji)) return "";
   if (item.emoji && !BAD_VISUAL_SYMBOLS.has(item.emoji)) return item.emoji;
   return "";
 }
@@ -873,18 +1014,60 @@ function hasConcreteVisual(item) {
 }
 
 function pictureWordPool() {
-  return quizTrainingPool().filter((item) => item.word && item.translation && hasConcreteVisual(item));
+  const pictureKeys = new Set();
+  return quizTrainingPool().filter((item) => {
+    if (!hasConcreteVisual(item)) return false;
+    const visual = visualFor(item);
+    if (pictureKeys.has(visual)) return false;
+    pictureKeys.add(visual);
+    return true;
+  });
 }
 
 function quizTrainingPool() {
   const seen = new Set();
-  return [...state.words, ...state.quizzes].filter((item) => {
+  const target = STAGE_TARGETS[stageIndex()];
+  return [...state.words.filter((item, index) => index < target || hasReviewed(state.progress.words[item.id])), ...state.quizzes].filter((item) => {
     if (!item.word || !item.translation) return false;
     const key = `${item.word.toLowerCase()}|${item.translation.toLowerCase()}`;
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
   });
+}
+
+function drawGameItems(key, pool, count = 1, eligible = () => true) {
+  let deck = state.gameDecks.get(key);
+  if (!deck) {
+    deck = { seen: new Set(), last: [] };
+    state.gameDecks.set(key, deck);
+  }
+  const selected = [];
+  const order = shuffle(pool);
+  const append = (allowRecent) => {
+    for (const item of order) {
+      if (selected.length >= count) break;
+      if (deck.seen.has(item.id) || selected.includes(item) || !eligible(item, selected)) continue;
+      if (!allowRecent && deck.last.includes(item.id)) continue;
+      selected.push(item);
+      deck.seen.add(item.id);
+    }
+  };
+  append(false);
+  if (selected.length < count) append(true);
+  if (selected.length < count) {
+    deck.seen = new Set(selected.map((item) => item.id));
+    append(false);
+    if (selected.length < count) append(true);
+  }
+  deck.last = selected.map((item) => item.id);
+  return selected;
+}
+
+function stagedExercises(items, minimum = 1) {
+  const stage = stageIndex() + 1;
+  const pool = items.filter((item) => (item.stage || 1) <= stage);
+  return pool.length >= minimum ? pool : items;
 }
 
 function setFeedback(element, message, status = "neutral") {
@@ -920,6 +1103,7 @@ function reviewCurrentWord(known) {
   if (!word) return;
 
   const today = getTodayKey();
+  const previousStage = stageIndex();
   const wordProgress = state.progress.words[word.id] || {
     reviews: 0,
     correct: 0,
@@ -940,6 +1124,11 @@ function reviewCurrentWord(known) {
   saveProgress();
 
   chooseNextWord();
+  if (previousStage !== stageIndex()) {
+    state.quizTopic = "Все";
+    state.gameDecks.clear();
+    refreshGames();
+  }
   renderCard();
   renderStats();
 }
@@ -947,7 +1136,22 @@ function reviewCurrentWord(known) {
 function speakCurrentWord() {
   const word = currentWord();
   if (!word) return;
-  speakText(word.word);
+  speakText(SPEECH_CONTEXTS.get(word.id) || word.word);
+}
+
+function speakCurrentQuiz() {
+  const quiz = state.currentQuiz;
+  if (!quiz) return;
+  const context = SPEECH_CONTEXTS.get(quiz.id);
+  if (context && !state.quizAnswered) return;
+  speakText(context || quiz.word);
+}
+
+function renderQuizSpeech() {
+  const hasContext = SPEECH_CONTEXTS.has(state.currentQuiz?.id);
+  els.speakQuizButton.disabled = hasContext && !state.quizAnswered;
+  els.speakQuizButton.textContent = hasContext ? "Озвучить пример" : "Озвучить слово";
+  els.speakQuizButton.title = els.speakQuizButton.disabled ? "Доступно после ответа" : "";
 }
 
 function speakText(text) {
@@ -1202,10 +1406,8 @@ function getKnownWordCount() {
 }
 
 function getVocabularyStage(known) {
-  if (known >= 1000) return { shortTitle: "Этап 4", target: 1500 };
-  if (known >= 600) return { shortTitle: "Этап 3", target: 1000 };
-  if (known >= 300) return { shortTitle: "Этап 2", target: 600 };
-  return { shortTitle: "Этап 1", target: 300 };
+  const index = stageIndex(known);
+  return { shortTitle: `Этап ${index + 1}`, target: STAGE_TARGETS[index] };
 }
 
 function getFavoriteTheme() {
@@ -1254,7 +1456,7 @@ function renderVocabularyStage(known) {
       reward: "Награда: EnglishFlow Journey завершён — можно переходить к более живым диалогам и сложным темам.",
     },
   ];
-  const currentStage = stages.find((stage) => known < stage.target) || stages[stages.length - 1];
+  const currentStage = stages[stageIndex(known)];
   const previousTarget = stages[currentStage.number - 2]?.target || 0;
   const stageSpan = currentStage.target - previousTarget;
   const stageKnown = Math.max(0, known - previousTarget);
@@ -1297,7 +1499,9 @@ function maybeCelebrateCompletedStage(known, stages) {
 
 function showStageCelebration(stage) {
   els.celebrationTitle.textContent = `${stage.title} пройден`;
-  els.celebrationText.textContent = `${stage.reward} Следующий рубеж уже открыт.`;
+  els.celebrationText.textContent = stage.number < STAGE_TARGETS.length
+    ? `${stage.reward} Следующий рубеж уже открыт.`
+    : `${stage.reward} Повторение слов остаётся доступным.`;
   els.stageCelebration.hidden = false;
   window.setTimeout(() => els.stageCelebration.classList.add("show"), 20);
 }
@@ -1358,9 +1562,10 @@ function renderQuizTopics() {
 }
 
 function chooseNextQuiz() {
-  const pool = filteredQuizzes();
+  const results = filteredQuizzes();
+  const pool = results.length ? results : quizTrainingPool();
   if (!pool.length) return;
-  state.currentQuiz = pool[Math.floor(Math.random() * pool.length)];
+  [state.currentQuiz] = drawGameItems(`quiz:${state.quizTopic}`, pool);
   state.quizAnswered = false;
 }
 
@@ -1373,39 +1578,51 @@ function filteredQuizzes() {
 function renderQuiz() {
   if (!state.currentQuiz) return;
   const options = buildQuizOptions(state.currentQuiz);
-  const quizVisual = visualFor(state.currentQuiz);
+  const quizVisual = shouldShowWordHint() ? visualFor(state.currentQuiz) : "";
   els.quizWord.textContent = state.currentQuiz.word;
   els.quizTheme.textContent = state.currentQuiz.theme;
   els.quizEmoji.textContent = quizVisual;
   els.quizEmoji.classList.toggle("no-visual", !quizVisual);
   setFeedback(els.quizFeedback, "Выбери правильный перевод.");
-  els.quizOptions.innerHTML = options
-    .map((option) => `<button class="quiz-option" data-answer="${option}" type="button">${option}</button>`)
-    .join("");
+  renderAnswerOptions(els.quizOptions, "quiz-option", "answer", options, handleQuizAnswer);
 
-  els.quizOptions.querySelectorAll(".quiz-option").forEach((button) => {
-    button.addEventListener("click", () => handleQuizAnswer(button));
-  });
-
+  renderQuizSpeech();
   renderQuizStats();
 }
 
 function buildQuizOptions(quiz) {
-  const distractors = [...new Set(
-    quizTrainingPool()
-      .filter((item) => item.id !== quiz.id && item.translation !== quiz.translation)
-      .sort(() => Math.random() - 0.5)
-      .map((item) => item.translation),
-  )]
-    .sort(() => Math.random() - 0.5)
-    .slice(0, 3);
+  const ambiguous = new Set([...state.words, ...state.quizzes]
+    .filter((item) => item.word.toLowerCase() === quiz.word.toLowerCase())
+    .flatMap((item) => translationKeys(item.translation)));
+  const pool = quizTrainingPool();
+  const distractors = [...new Set([
+    ...shuffle(pool), ...shuffle(state.words),
+  ].filter((item) => !translationKeys(item.translation).some((key) => ambiguous.has(key)))
+    .map((item) => item.translation))].slice(0, 3);
+  return shuffle([quiz.translation, ...distractors]);
+}
 
-  return [quiz.translation, ...distractors].sort(() => Math.random() - 0.5);
+function translationKeys(text) {
+  return text.toLowerCase().replaceAll("ё", "е").split("/").map((part) => part.trim());
+}
+
+function renderAnswerOptions(container, cssClass, answerKey, options, handleAnswer) {
+  container.textContent = "";
+  for (const option of options) {
+    const button = document.createElement("button");
+    button.className = cssClass;
+    button.type = "button";
+    button.dataset[answerKey] = option;
+    button.textContent = option;
+    button.addEventListener("click", () => handleAnswer(button));
+    container.appendChild(button);
+  }
 }
 
 function handleQuizAnswer(button) {
   if (state.quizAnswered || !state.currentQuiz) return;
   state.quizAnswered = true;
+  renderQuizSpeech();
 
   const isCorrect = button.dataset.answer === state.currentQuiz.translation;
   button.classList.add(isCorrect ? "correct" : "wrong");
@@ -1447,7 +1664,7 @@ function renderQuizStats() {
 
 function chooseNextSentence() {
   if (!state.sentences.length) return;
-  state.currentSentence = state.sentences[Math.floor(Math.random() * state.sentences.length)];
+  [state.currentSentence] = drawGameItems("sentence", stagedExercises(state.sentences));
   state.sentenceAnswer = [];
   state.sentenceBank = shuffle([...state.currentSentence.words]);
   state.sentenceSolved = false;
@@ -1512,8 +1729,21 @@ function checkSentenceAnswer() {
   }
 }
 
+function pairTrainingPool() {
+  const exercises = stagedExercises(state.pairs, 6);
+  const visuals = pictureWordPool();
+  const vocabulary = quizTrainingPool();
+  const keys = new Map(vocabulary.map((item) => [`${item.word}|${item.translation}`, item]));
+  const curated = exercises.filter((item) => keys.has(`${item.word}|${item.translation}`));
+  const dictionaryIds = new Set(state.words.map((item) => item.id));
+  const pool = [...new Map([...curated, ...visuals, ...vocabulary.filter((item) => dictionaryIds.has(item.id))]
+    .map((item) => [`${item.word}|${item.translation}`, item])).values()];
+  return pool.length ? pool : exercises;
+}
+
 function chooseNextPairs() {
-  state.currentPairs = shuffle([...state.pairs]).slice(0, 6);
+  state.currentPairs = drawGameItems("pairs", pairTrainingPool(), 6,
+    (item, selected) => !selected.some((other) => other.word === item.word || other.translation === item.translation));
   state.pairWordsOrder = shuffle([...state.currentPairs]);
   state.pairsMessage = "";
   state.pairsFeedbackStatus = "neutral";
@@ -1531,7 +1761,7 @@ function renderPairs() {
   els.pairImages.innerHTML = images
     .map(
       (item) =>
-        `<button class="pair-card${pairClass(item.id, "image")}" data-pair-image="${item.id}" type="button"><strong>${visualFor(item)}</strong><span>${item.translation}</span></button>`,
+        `<button class="pair-card${pairClass(item.id, "image")}" data-pair-image="${item.id}" type="button">${hasConcreteVisual(item) ? `<strong aria-hidden="true">${visualFor(item)}</strong>` : ""}<span>${item.translation}</span></button>`,
     )
     .join("");
   els.pairWords.innerHTML = words
@@ -1564,7 +1794,7 @@ function renderPairs() {
 
 function chooseNextBlank() {
   if (!state.blanks.length) return;
-  state.currentBlank = state.blanks[Math.floor(Math.random() * state.blanks.length)];
+  [state.currentBlank] = drawGameItems("blank", stagedExercises(state.blanks));
   state.blankAnswered = false;
 }
 
@@ -1575,13 +1805,7 @@ function renderBlank() {
   els.blankTemplate.textContent = state.currentBlank.template;
   els.blankTranslation.textContent = state.currentBlank.translation;
   setFeedback(els.blankFeedback, "Выбери слово для пропуска.");
-  els.blankOptions.innerHTML = shuffle([...state.currentBlank.options])
-    .map((option) => `<button class="blank-option" data-blank-answer="${option}" type="button">${option}</button>`)
-    .join("");
-
-  els.blankOptions.querySelectorAll(".blank-option").forEach((button) => {
-    button.addEventListener("click", () => handleBlankAnswer(button));
-  });
+  renderAnswerOptions(els.blankOptions, "blank-option", "blankAnswer", shuffle(state.currentBlank.options), handleBlankAnswer);
 }
 
 function renderInstallCard() {
@@ -1644,7 +1868,7 @@ function handleBlankAnswer(button) {
 function chooseNextPicture() {
   const pool = pictureWordPool();
   if (!pool.length) return;
-  state.currentPicture = pool[Math.floor(Math.random() * pool.length)];
+  [state.currentPicture] = drawGameItems("picture", pool);
   state.pictureAnswered = false;
 }
 
@@ -1655,24 +1879,16 @@ function renderPicture() {
   els.pictureTheme.textContent = state.currentPicture.theme;
   els.picturePrompt.textContent = visualFor(state.currentPicture);
   setFeedback(els.pictureFeedback, "Выбери английское слово.");
-  els.pictureOptions.innerHTML = options
-    .map((option) => `<button class="quiz-option" data-picture-answer="${option}" type="button">${option}</button>`)
-    .join("");
-
-  els.pictureOptions.querySelectorAll(".quiz-option").forEach((button) => {
-    button.addEventListener("click", () => handlePictureAnswer(button));
-  });
+  renderAnswerOptions(els.pictureOptions, "quiz-option", "pictureAnswer", options, handlePictureAnswer);
 }
 
 function buildWordOptions(target) {
-  const distractors = [...new Set(
-    pictureWordPool()
-      .filter((item) => item.id !== target.id && item.word !== target.word)
-      .sort(() => Math.random() - 0.5)
-      .map((item) => item.word),
-  )].slice(0, 3);
-
-  return [target.word, ...distractors].sort(() => Math.random() - 0.5);
+  const translations = new Set(translationKeys(target.translation));
+  const distractors = [...new Set([
+    ...shuffle(pictureWordPool()), ...shuffle(quizTrainingPool()),
+  ].filter((item) => item.word !== target.word && !translationKeys(item.translation).some((key) => translations.has(key)) && visualFor(item) !== visualFor(target))
+    .map((item) => item.word))].slice(0, 3);
+  return shuffle([target.word, ...distractors]);
 }
 
 function handlePictureAnswer(button) {
@@ -1701,7 +1917,7 @@ function handlePictureAnswer(button) {
 function chooseNextWordBuild() {
   const pool = pictureWordPool().filter((item) => /^[a-z]{3,8}$/.test(item.word));
   if (!pool.length) return;
-  state.currentWordBuild = pool[Math.floor(Math.random() * pool.length)];
+  [state.currentWordBuild] = drawGameItems("word-build", pool);
   state.wordBuildAnswer = [];
   state.wordBuildBank = shuffle(state.currentWordBuild.word.split(""));
   state.wordBuildSolved = false;
@@ -1800,7 +2016,7 @@ function checkPairSelection() {
   if (state.selectedPairImage === state.selectedPairWord) {
     state.matchedPairs.add(state.selectedPairImage);
     const pair = state.currentPairs.find((item) => item.id === state.selectedPairImage);
-    state.pairsMessage = pair ? `Верно: ${visualFor(pair)} — ${pair.word}. +4 XP` : "Верно. +4 XP";
+    state.pairsMessage = pair ? `Верно: ${pair.translation} — ${pair.word}. +4 XP` : "Верно. +4 XP";
     state.pairsFeedbackStatus = "success";
     state.progress.xp += 4;
     state.progress.gamesPlayed = (state.progress.gamesPlayed || 0) + 1;
@@ -1819,10 +2035,12 @@ function checkPairSelection() {
 }
 
 function shuffle(items) {
-  return items
-    .map((item) => ({ item, sort: Math.random() }))
-    .sort((a, b) => a.sort - b.sort)
-    .map(({ item }) => item);
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
 }
 
 function renderActivityBars() {
@@ -1983,6 +2201,7 @@ function createProfileRecord(name, data = {}) {
 
 function normalizeProfile(profile) {
   return {
+    ...profile,
     id: profile.id || `profile-${Date.now()}`,
     name: profile.name || "Мой профиль",
     avatar: profile.avatar || "🙂",

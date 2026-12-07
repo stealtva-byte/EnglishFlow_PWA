@@ -1,0 +1,40 @@
+2 | There was a two-hour ___ before our plane took off | Наш самолёт вылетел с двухчасовой задержкой | Путешествия | delay | border | visa | seat
+2 | Show your ___ at passport control | Покажите свой паспорт на паспортном контроле | Путешествия | passport | menu | receipt | map
+2 | I need a ___ for my wet hair | Мне нужно полотенце для мокрых волос | Путешествия | towel | suitcase | key | ticket
+2 | The ___ gave me a receipt for my purchase | Кассир выдал мне чек за покупку | Покупки | cashier | farmer | actor | dentist
+2 | Stop at the ___ when it turns red | Остановись у светофора, когда загорится красный | Город | traffic light | roof | post office | stair
+2 | I keep my clothes in my ___ when I travel | В поездке я храню одежду в чемодане | Путешествия | suitcase | flight | platform | border
+2 | Take the ___ to the fifth floor | Поднимитесь на лифте на пятый этаж | Город | elevator | beach | corner | roof
+2 | We need a room for two people, so let's book a ___ | Нам нужна комната на двоих, давайте забронируем двухместный номер | Путешествия | double room | bus stop | railway | single room
+3 | Can you ___ your last name letter by letter | Ты можешь произнести свою фамилию по буквам | Общение | spell | translate | repeat | sign
+3 | Can I ___ your umbrella and give it back tomorrow | Могу я одолжить твой зонт и вернуть его завтра | Действия | borrow | lend | keep | sell
+3 | The shelf is ___ the desk, not underneath it | Полка над столом, а не под ним | Место и направление | above | under | behind | inside
+3 | I see my dentist two times a year, so I go ___ a year | Я хожу к стоматологу два раза в год | Время и частота | twice | once | soon | already
+3 | I have a ___ and my temperature is very high | У меня жар, и температура очень высокая | Здоровье | fever | bandage | pill | appointment
+3 | Put the milk in the ___ to keep it cold | Поставь молоко в холодильник, чтобы оно оставалось холодным | Дом | fridge | oven | cupboard | drawer
+3 | Please ___ the juice into my glass | Налей сок в мой стакан, пожалуйста | Приготовление еды | pour | roast | slice | peel
+3 | My mother's sister is my ___ | Сестра моей мамы — моя тётя | Семья и отношения | aunt | niece | uncle | nephew
+3 | The teacher showed us an ___ of a question in the past tense | Учитель показал нам пример вопроса в прошедшем времени | Учёба | example | exam | mistake | dictionary
+3 | My phone needs a ___ because the battery is almost empty | Моему телефону нужно зарядное устройство: батарея почти разряжена | Телефон и интернет | charger | keyboard | password | folder
+3 | The music comes from the ___ on the shelf | Музыка доносится из динамика на полке | Телефон и интернет | speaker | password | screen | folder
+3 | You need a ___ to board the plane | Вам нужен посадочный талон, чтобы сесть в самолёт | В поездке | boarding pass | recipe | receipt | timetable
+3 | The birds built a ___ in the tree | Птицы свили гнездо на дереве | Окружающий мир | nest | seed | stream | fence
+3 | We sleep in a ___ at the campsite | На месте для кемпинга мы спим в палатке | В поездке | tent | airport | suitcase | timetable
+3 | The ___ shows what we need and how to cook the soup | В рецепте указано, что нам нужно и как приготовить суп | Приготовление еды | recipe | exam | interview | timetable
+3 | I ate a sandwich because I was ___ | Я съел бутерброд, потому что проголодался | Еда | hungry | thirsty | proud | lonely
+4 | Please send the report by the ___ on Friday | Отправьте отчёт не позднее крайнего срока в пятницу | Работа и встречи | deadline | interview | slide | skill
+4 | I sent the photos as an email ___ | Я отправил фотографии во вложении к письму | Почта и связь | attachment | envelope | ink | stamp
+4 | The ___ is wet because the pipe is leaking above it | Потолок мокрый, потому что над ним протекает труба | Дом и ремонт | ceiling | keyhole | nail | balcony
+4 | Our ___ owns the apartment and collects the rent | Наш арендодатель владеет квартирой и собирает арендную плату | Жильё | landlord | tenant | cashier | barber
+4 | The shop offered a full ___ and gave me my money back | Магазин предложил полный возврат и вернул мне деньги | Повседневные услуги | refund | warranty | complaint | queue
+4 | I want to ___ some cash from my account at the ATM | Я хочу снять наличные со своего счёта в банкомате | Деньги | withdraw | deposit | owe | sign
+4 | We left the waiter a ___ for the good service | Мы оставили официанту чаевые за хорошее обслуживание | В ресторане | tip | tax | recipe | salary
+4 | A ___ flight does not stop at another airport on the way | Прямой рейс не останавливается в другом аэропорту по пути | Поездки | direct | round | shared | narrow
+4 | You can see the speedometer on the ___ | Спидометр находится на приборной панели | Автомобили | dashboard | bumper | wiper | trunk
+4 | Please buckle your ___ before the plane takes off | Пристегните ремень безопасности, прежде чем самолёт взлетит | Поездки | seat belt | window seat | direct flight | luggage rack
+4 | There was thick ___ and we could not see the road ahead | Был густой туман, и мы не видели дорогу впереди | Погода | fog | sunshine | heat | shade
+4 | Try the jeans on in the ___ before you buy them | Примерь джинсы в примерочной, прежде чем покупать | Одежда и покупки | fitting room | landlord | price tag | wallpaper
+4 | Make a ___ so you can restore the files if you lose them | Сделай резервную копию, чтобы восстановить файлы, если потеряешь их | Цифровые привычки | backup | password | zoom | username
+4 | The ___ blew the whistle to end the match | Судья свистнул, чтобы закончить матч | Спорт | referee | ball | court | racket
+4 | The ___ clapped after the show | Зрители аплодировали после представления | Искусство и музыка | audience | rehearsal | tune | gallery
+4 | The water is ___ enough for me to stand in it | Вода достаточно мелкая, чтобы я мог в ней стоять | Описание | shallow | sharp | wide | sticky

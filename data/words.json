@@ -4798,5 +4798,7261 @@
     "translation": "тяжёлый",
     "theme": "Прилагательные",
     "emoji": "✨"
+  },
+  {
+    "id": "ef-0601",
+    "word": "conversation",
+    "transcription": "/ˌkɑnvɚˈseɪʃən/",
+    "translation": "разговор",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "We had a short conversation about school."
+  },
+  {
+    "id": "ef-0602",
+    "word": "chat",
+    "transcription": "/tʃæt/",
+    "translation": "непринуждённая беседа",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0603",
+    "word": "reply",
+    "transcription": "/ɹɪˈplaɪ/",
+    "translation": "ответить",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "Please reply to my message."
+  },
+  {
+    "id": "ef-0604",
+    "word": "explain",
+    "transcription": "/ɪkˈspleɪn/",
+    "translation": "объяснить",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "Can you explain this rule to me?"
+  },
+  {
+    "id": "ef-0605",
+    "word": "describe",
+    "transcription": "/dɪˈskɹaɪb/",
+    "translation": "описать",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "Can you describe what you saw?"
+  },
+  {
+    "id": "ef-0606",
+    "word": "mean",
+    "transcription": "/min/",
+    "translation": "иметь в виду",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "What do you mean by that?"
+  },
+  {
+    "id": "ef-0607",
+    "word": "agree",
+    "transcription": "/əˈɡɹi/",
+    "translation": "соглашаться",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "I agree with you."
+  },
+  {
+    "id": "ef-0608",
+    "word": "disagree",
+    "transcription": "/dɪsəˈɡɹi/",
+    "translation": "не соглашаться",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0609",
+    "word": "suggest",
+    "transcription": "/səˈdʒɛst/",
+    "translation": "предлагать",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0610",
+    "word": "offer",
+    "transcription": "/ˈɔfɚ/",
+    "translation": "предлагать помощь",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "They offered to carry our bags."
+  },
+  {
+    "id": "ef-0611",
+    "word": "invite",
+    "transcription": "/ˌɪnˈvaɪt/",
+    "translation": "приглашать",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0612",
+    "word": "accept",
+    "transcription": "/əkˈsɛpt/",
+    "translation": "принимать предложение",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0613",
+    "word": "refuse",
+    "transcription": "/ɹɪˈfjuz/",
+    "translation": "отказываться",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "He refused to answer."
+  },
+  {
+    "id": "ef-0614",
+    "word": "promise",
+    "transcription": "/ˈpɹɑməs/",
+    "translation": "обещать",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0615",
+    "word": "decide",
+    "transcription": "/ˌdɪˈsaɪd/",
+    "translation": "решать",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0616",
+    "word": "discuss",
+    "transcription": "/dɪˈskʌs/",
+    "translation": "обсуждать",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0617",
+    "word": "mention",
+    "transcription": "/ˈmɛnʃən/",
+    "translation": "упоминать",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0618",
+    "word": "interrupt",
+    "transcription": "/ˌɪntɚˈʌpt/",
+    "translation": "перебивать",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0619",
+    "word": "pronounce",
+    "transcription": "/pɹəˈnaʊns/",
+    "translation": "произносить",
+    "theme": "Общение",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0620",
+    "word": "spell",
+    "transcription": "/spɛl/",
+    "translation": "произносить по буквам",
+    "theme": "Общение",
+    "emoji": "",
+    "example": "Can you spell your name for me?"
+  },
+  {
+    "id": "ef-0621",
+    "word": "excuse me",
+    "transcription": "/ɪkˌskjuz ˈmi/",
+    "translation": "извините",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0622",
+    "word": "never mind",
+    "transcription": "/ˌnɛvɚ ˈmaɪnd/",
+    "translation": "ничего страшного",
+    "theme": "Вежливые фразы",
+    "emoji": "",
+    "example": "Never mind, I found my keys."
+  },
+  {
+    "id": "ef-0623",
+    "word": "of course",
+    "transcription": "/ʌv ˈkɔɹs/",
+    "translation": "конечно",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0624",
+    "word": "no problem",
+    "transcription": "/noʊ ˈpɹɑbləm/",
+    "translation": "без проблем",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0625",
+    "word": "not yet",
+    "transcription": "/nɑt ˈjɛt/",
+    "translation": "ещё нет",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0626",
+    "word": "I think so",
+    "transcription": "/aɪ ˈθɪŋk soʊ/",
+    "translation": "думаю, что да",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0627",
+    "word": "I hope so",
+    "transcription": "/aɪ ˈhoʊp soʊ/",
+    "translation": "надеюсь, что да",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0628",
+    "word": "me too",
+    "transcription": "/mi ˈtu/",
+    "translation": "я тоже",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0629",
+    "word": "me neither",
+    "transcription": "/mi ˈniðɚ/",
+    "translation": "я тоже (в ответ на отрицание)",
+    "theme": "Вежливые фразы",
+    "emoji": "",
+    "example": "“I don't like it.” “Me neither.”"
+  },
+  {
+    "id": "ef-0630",
+    "word": "let me see",
+    "transcription": "/lɛt mi ˈsi/",
+    "translation": "дайте подумать",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0631",
+    "word": "just a moment",
+    "transcription": "/dʒʌst ə ˈmoʊmənt/",
+    "translation": "минутку",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0632",
+    "word": "go ahead",
+    "transcription": "/ɡoʊ əˈhɛd/",
+    "translation": "давайте, продолжайте",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0633",
+    "word": "sounds good",
+    "transcription": "/saʊndz ˈɡʊd/",
+    "translation": "отлично, договорились",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0634",
+    "word": "take care",
+    "transcription": "/teɪk ˈkɛɹ/",
+    "translation": "береги себя",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0635",
+    "word": "see you soon",
+    "transcription": "/si ju ˈsun/",
+    "translation": "до скорой встречи",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0636",
+    "word": "nice to meet you",
+    "transcription": "/naɪs tə ˈmit ju/",
+    "translation": "приятно познакомиться",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0637",
+    "word": "could you help me",
+    "transcription": "/kʊd ju ˈhɛlp mi/",
+    "translation": "не могли бы вы мне помочь",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0638",
+    "word": "would you like",
+    "transcription": "/wʊd ju ˈlaɪk/",
+    "translation": "хотите ли вы",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0639",
+    "word": "here you are",
+    "transcription": "/hiɹ ju ˈɑɹ/",
+    "translation": "вот, держите",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0640",
+    "word": "you're right",
+    "transcription": "/jʊɹ ˈɹaɪt/",
+    "translation": "ты прав",
+    "theme": "Вежливые фразы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0641",
+    "word": "add",
+    "transcription": "/æd/",
+    "translation": "добавлять",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0642",
+    "word": "join",
+    "transcription": "/dʒɔɪn/",
+    "translation": "присоединяться",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0643",
+    "word": "share",
+    "transcription": "/ʃɛɹ/",
+    "translation": "делиться",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0644",
+    "word": "keep",
+    "transcription": "/kip/",
+    "translation": "сохранять у себя",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0645",
+    "word": "spend",
+    "transcription": "/spɛnd/",
+    "translation": "тратить",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0646",
+    "word": "borrow",
+    "transcription": "/ˈbɑˌɹoʊ/",
+    "translation": "брать взаймы",
+    "theme": "Действия",
+    "emoji": "",
+    "example": "Can I borrow your pen?"
+  },
+  {
+    "id": "ef-0647",
+    "word": "lend",
+    "transcription": "/lɛnd/",
+    "translation": "давать взаймы",
+    "theme": "Действия",
+    "emoji": "",
+    "example": "Could you lend me your pen?"
+  },
+  {
+    "id": "ef-0648",
+    "word": "cost",
+    "transcription": "/kɑst/",
+    "translation": "стоить",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0649",
+    "word": "count",
+    "transcription": "/kaʊnt/",
+    "translation": "считать",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0650",
+    "word": "check",
+    "transcription": "/tʃɛk/",
+    "translation": "проверять",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0651",
+    "word": "fill",
+    "transcription": "/fɪl/",
+    "translation": "наполнять",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0652",
+    "word": "cover",
+    "transcription": "/ˈkʌvɚ/",
+    "translation": "накрывать",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0653",
+    "word": "pick",
+    "transcription": "/pɪk/",
+    "translation": "выбирать",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0654",
+    "word": "throw",
+    "transcription": "/θɹoʊ/",
+    "translation": "бросать",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0655",
+    "word": "catch",
+    "transcription": "/kætʃ/",
+    "translation": "ловить",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0656",
+    "word": "hold",
+    "transcription": "/hoʊld/",
+    "translation": "держать",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0657",
+    "word": "push",
+    "transcription": "/pʊʃ/",
+    "translation": "толкать",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0658",
+    "word": "pull",
+    "transcription": "/pʊl/",
+    "translation": "тянуть",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0659",
+    "word": "drop",
+    "transcription": "/dɹɑp/",
+    "translation": "ронять",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0660",
+    "word": "pass",
+    "transcription": "/pæs/",
+    "translation": "передавать",
+    "theme": "Действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0661",
+    "word": "above",
+    "transcription": "/əˈbʌv/",
+    "translation": "над",
+    "theme": "Место и направление",
+    "emoji": "",
+    "example": "The lamp hangs above the table."
+  },
+  {
+    "id": "ef-0662",
+    "word": "below",
+    "transcription": "/bɪˈloʊ/",
+    "translation": "ниже",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0663",
+    "word": "over",
+    "transcription": "/ˈoʊvɚ/",
+    "translation": "поверх",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0664",
+    "word": "under",
+    "transcription": "/ˈʌndɚ/",
+    "translation": "под",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0665",
+    "word": "behind",
+    "transcription": "/bɪˈhaɪnd/",
+    "translation": "позади",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0666",
+    "word": "in front of",
+    "transcription": "/ɪn ˈfɹʌnt ʌv/",
+    "translation": "перед",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0667",
+    "word": "beside",
+    "transcription": "/bɪˈsaɪd/",
+    "translation": "рядом с",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0668",
+    "word": "between",
+    "transcription": "/bɪˈtwin/",
+    "translation": "между двумя",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0669",
+    "word": "among",
+    "transcription": "/əˈmʌŋ/",
+    "translation": "среди",
+    "theme": "Место и направление",
+    "emoji": "",
+    "example": "I found the letter among my old papers."
+  },
+  {
+    "id": "ef-0670",
+    "word": "around",
+    "transcription": "/ɚˈaʊnd/",
+    "translation": "вокруг",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0671",
+    "word": "through",
+    "transcription": "/θɹu/",
+    "translation": "сквозь",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0672",
+    "word": "across",
+    "transcription": "/əˈkɹɔs/",
+    "translation": "поперёк",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0673",
+    "word": "along",
+    "transcription": "/əˈlɔŋ/",
+    "translation": "вдоль",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0674",
+    "word": "towards",
+    "transcription": "/təˈwɔɹdz/",
+    "translation": "по направлению к",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0675",
+    "word": "away",
+    "transcription": "/əˈweɪ/",
+    "translation": "прочь",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0676",
+    "word": "inside",
+    "transcription": "/ˌɪnˈsaɪd/",
+    "translation": "внутри",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0677",
+    "word": "outside",
+    "transcription": "/ˌaʊtˈsaɪd/",
+    "translation": "снаружи",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0678",
+    "word": "upstairs",
+    "transcription": "/əpˈstɛɹz/",
+    "translation": "наверх",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0679",
+    "word": "downstairs",
+    "transcription": "/ˌdaʊnˈstɛɹz/",
+    "translation": "вниз по лестнице",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0680",
+    "word": "opposite",
+    "transcription": "/ˈɑpəzət/",
+    "translation": "напротив",
+    "theme": "Место и направление",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0681",
+    "word": "who",
+    "transcription": "/hu/",
+    "translation": "кто",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0682",
+    "word": "what",
+    "transcription": "/wʌt/",
+    "translation": "что",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0683",
+    "word": "where",
+    "transcription": "/wɛɹ/",
+    "translation": "где",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0684",
+    "word": "when",
+    "transcription": "/wɛn/",
+    "translation": "когда",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0685",
+    "word": "why",
+    "transcription": "/waɪ/",
+    "translation": "почему",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0686",
+    "word": "how",
+    "transcription": "/haʊ/",
+    "translation": "как",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0687",
+    "word": "which",
+    "transcription": "/wɪtʃ/",
+    "translation": "который из",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0688",
+    "word": "whose",
+    "transcription": "/huz/",
+    "translation": "чей",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0689",
+    "word": "because",
+    "transcription": "/bɪˈkʌz/",
+    "translation": "потому что",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0690",
+    "word": "although",
+    "transcription": "/ˌɔlˈðoʊ/",
+    "translation": "хотя",
+    "theme": "Связки и вопросы",
+    "emoji": "",
+    "example": "Although it was cold, we went for a walk."
+  },
+  {
+    "id": "ef-0691",
+    "word": "while",
+    "transcription": "/waɪl/",
+    "translation": "пока",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0692",
+    "word": "until",
+    "transcription": "/ənˈtɪl/",
+    "translation": "до тех пор пока",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0693",
+    "word": "if",
+    "transcription": "/ɪf/",
+    "translation": "если",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0694",
+    "word": "unless",
+    "transcription": "/ənˈlɛs/",
+    "translation": "если не",
+    "theme": "Связки и вопросы",
+    "emoji": "",
+    "example": "We won't go unless it stops raining."
+  },
+  {
+    "id": "ef-0695",
+    "word": "instead",
+    "transcription": "/ˌɪnˈstɛd/",
+    "translation": "вместо этого",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0696",
+    "word": "also",
+    "transcription": "/ˈɔlsoʊ/",
+    "translation": "также",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0697",
+    "word": "however",
+    "transcription": "/ˌhaʊˈɛvɚ/",
+    "translation": "однако",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0698",
+    "word": "so",
+    "transcription": "/soʊ/",
+    "translation": "поэтому",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0699",
+    "word": "or",
+    "transcription": "/ɔɹ/",
+    "translation": "или",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0700",
+    "word": "but",
+    "transcription": "/bʌt/",
+    "translation": "но",
+    "theme": "Связки и вопросы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0701",
+    "word": "always",
+    "transcription": "/ˈɔlˌweɪz/",
+    "translation": "всегда",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0702",
+    "word": "often",
+    "transcription": "/ˈɔfən/",
+    "translation": "часто",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0703",
+    "word": "usually",
+    "transcription": "/ˈjuʒəli/",
+    "translation": "обычно",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0704",
+    "word": "sometimes",
+    "transcription": "/ˈsʌmˌtaɪmz/",
+    "translation": "иногда",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0705",
+    "word": "rarely",
+    "transcription": "/ˈɹɛɹli/",
+    "translation": "редко",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0706",
+    "word": "never",
+    "transcription": "/ˈnɛvɚ/",
+    "translation": "никогда",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0707",
+    "word": "already",
+    "transcription": "/ɔlˈɹɛdi/",
+    "translation": "уже",
+    "theme": "Время и частота",
+    "emoji": "",
+    "example": "I've already had lunch."
+  },
+  {
+    "id": "ef-0708",
+    "word": "still",
+    "transcription": "/stɪl/",
+    "translation": "всё ещё",
+    "theme": "Время и частота",
+    "emoji": "",
+    "example": "Are you still at home?"
+  },
+  {
+    "id": "ef-0709",
+    "word": "soon",
+    "transcription": "/sun/",
+    "translation": "скоро",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0710",
+    "word": "later",
+    "transcription": "/ˈleɪtɚ/",
+    "translation": "позже",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0711",
+    "word": "early",
+    "transcription": "/ˈɝli/",
+    "translation": "рано",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0712",
+    "word": "late",
+    "transcription": "/leɪt/",
+    "translation": "поздно",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0713",
+    "word": "recently",
+    "transcription": "/ˈɹisəntli/",
+    "translation": "недавно",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0714",
+    "word": "ago",
+    "transcription": "/əˈɡoʊ/",
+    "translation": "тому назад",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0715",
+    "word": "before",
+    "transcription": "/bɪˈfɔɹ/",
+    "translation": "до",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0716",
+    "word": "after",
+    "transcription": "/ˈæftɚ/",
+    "translation": "после",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0717",
+    "word": "during",
+    "transcription": "/ˈdʊɹɪŋ/",
+    "translation": "во время",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0718",
+    "word": "once",
+    "transcription": "/wʌns/",
+    "translation": "один раз",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0719",
+    "word": "twice",
+    "transcription": "/twaɪs/",
+    "translation": "дважды",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0720",
+    "word": "several",
+    "transcription": "/ˈsɛvɚəl/",
+    "translation": "несколько",
+    "theme": "Время и частота",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0721",
+    "word": "health",
+    "transcription": "/hɛlθ/",
+    "translation": "здоровье",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0722",
+    "word": "ill",
+    "transcription": "/ɪl/",
+    "translation": "больной",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0723",
+    "word": "healthy",
+    "transcription": "/ˈhɛlθi/",
+    "translation": "здоровый",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0724",
+    "word": "fever",
+    "transcription": "/ˈfivɚ/",
+    "translation": "жар",
+    "theme": "Здоровье",
+    "emoji": "",
+    "example": "She has a fever and needs to rest."
+  },
+  {
+    "id": "ef-0725",
+    "word": "cough",
+    "transcription": "/kɔf/",
+    "translation": "кашель",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0726",
+    "word": "headache",
+    "transcription": "/ˈhɛˌdeɪk/",
+    "translation": "головная боль",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0727",
+    "word": "stomach",
+    "transcription": "/ˈstʌmək/",
+    "translation": "желудок",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0728",
+    "word": "sore throat",
+    "transcription": "/sɔɹ ˈθɹoʊt/",
+    "translation": "боль в горле",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0729",
+    "word": "pain",
+    "transcription": "/peɪn/",
+    "translation": "боль",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0730",
+    "word": "hurt",
+    "transcription": "/hɝt/",
+    "translation": "болеть",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0731",
+    "word": "medicine",
+    "transcription": "/ˈmɛdəsən/",
+    "translation": "лекарство",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0732",
+    "word": "pill",
+    "transcription": "/pɪl/",
+    "translation": "таблетка",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0733",
+    "word": "bandage",
+    "transcription": "/ˈbændɪdʒ/",
+    "translation": "бинт",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0734",
+    "word": "appointment",
+    "transcription": "/əˈpɔɪntmənt/",
+    "translation": "запись на приём",
+    "theme": "Здоровье",
+    "emoji": "",
+    "example": "I have an appointment with the dentist."
+  },
+  {
+    "id": "ef-0735",
+    "word": "clinic",
+    "transcription": "/ˈklɪnɪk/",
+    "translation": "клиника",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0736",
+    "word": "dentist",
+    "transcription": "/ˈdɛntɪst/",
+    "translation": "стоматолог",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0737",
+    "word": "ambulance",
+    "transcription": "/ˈæmbjələns/",
+    "translation": "скорая помощь",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0738",
+    "word": "emergency",
+    "transcription": "/ɪˈmɝdʒənsi/",
+    "translation": "экстренная ситуация",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0739",
+    "word": "allergy",
+    "transcription": "/ˈælɚdʒi/",
+    "translation": "аллергия",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0740",
+    "word": "recover",
+    "transcription": "/ɹɪˈkʌvɚ/",
+    "translation": "выздоравливать",
+    "theme": "Здоровье",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0741",
+    "word": "key",
+    "transcription": "/ki/",
+    "translation": "ключ",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0742",
+    "word": "lock",
+    "transcription": "/lɑk/",
+    "translation": "замок",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0743",
+    "word": "mirror",
+    "transcription": "/ˈmɪɹɚ/",
+    "translation": "зеркало",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0744",
+    "word": "shelf",
+    "transcription": "/ʃɛlf/",
+    "translation": "полка",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0745",
+    "word": "drawer",
+    "transcription": "/dɹɔɹ/",
+    "translation": "выдвижной ящик",
+    "theme": "Дом",
+    "emoji": "",
+    "example": "The spare key is in the top drawer."
+  },
+  {
+    "id": "ef-0746",
+    "word": "cupboard",
+    "transcription": "/ˈkʌbɚd/",
+    "translation": "шкафчик",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0747",
+    "word": "fridge",
+    "transcription": "/fɹɪdʒ/",
+    "translation": "холодильник",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0748",
+    "word": "oven",
+    "transcription": "/ˈʌvən/",
+    "translation": "духовка",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0749",
+    "word": "stove",
+    "transcription": "/stoʊv/",
+    "translation": "кухонная плита",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0750",
+    "word": "kettle",
+    "transcription": "/ˈkɛtəl/",
+    "translation": "чайник",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0751",
+    "word": "plate",
+    "transcription": "/pleɪt/",
+    "translation": "тарелка",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0752",
+    "word": "bowl",
+    "transcription": "/boʊl/",
+    "translation": "миска",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0753",
+    "word": "knife",
+    "transcription": "/naɪf/",
+    "translation": "нож",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0754",
+    "word": "glass",
+    "transcription": "/ɡlæs/",
+    "translation": "стакан",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0755",
+    "word": "bottle",
+    "transcription": "/ˈbɑtəl/",
+    "translation": "бутылка",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0756",
+    "word": "basket",
+    "transcription": "/ˈbæskət/",
+    "translation": "корзина",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0757",
+    "word": "blanket",
+    "transcription": "/ˈblæŋkət/",
+    "translation": "одеяло",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0758",
+    "word": "pillow",
+    "transcription": "/ˈpɪloʊ/",
+    "translation": "подушка",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0759",
+    "word": "curtain",
+    "transcription": "/ˈkɝtən/",
+    "translation": "занавеска",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0760",
+    "word": "carpet",
+    "transcription": "/ˈkɑɹpət/",
+    "translation": "ковёр",
+    "theme": "Дом",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0761",
+    "word": "carrot",
+    "transcription": "/ˈkɛɹət/",
+    "translation": "морковь",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0762",
+    "word": "onion",
+    "transcription": "/ˈʌnjən/",
+    "translation": "лук",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0763",
+    "word": "cucumber",
+    "transcription": "/ˈkjukəmbɚ/",
+    "translation": "огурец",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0764",
+    "word": "pepper",
+    "transcription": "/ˈpɛpɚ/",
+    "translation": "перец",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0765",
+    "word": "mushroom",
+    "transcription": "/ˈmʌʃɹum/",
+    "translation": "гриб",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0766",
+    "word": "lemon",
+    "transcription": "/ˈlɛmən/",
+    "translation": "лимон",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0767",
+    "word": "grape",
+    "transcription": "/ɡɹeɪp/",
+    "translation": "виноградина",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0768",
+    "word": "pear",
+    "transcription": "/pɛɹ/",
+    "translation": "груша",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0769",
+    "word": "peach",
+    "transcription": "/pitʃ/",
+    "translation": "персик",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0770",
+    "word": "strawberry",
+    "transcription": "/ˈstɹɔˌbɛɹi/",
+    "translation": "клубника",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0771",
+    "word": "watermelon",
+    "transcription": "/ˈwɔtɚˌmɛlən/",
+    "translation": "арбуз",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0772",
+    "word": "butter",
+    "transcription": "/ˈbʌtɚ/",
+    "translation": "сливочное масло",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0773",
+    "word": "flour",
+    "transcription": "/ˈflaʊɚ/",
+    "translation": "мука",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0774",
+    "word": "yogurt",
+    "transcription": "/ˈjoʊɡɚt/",
+    "translation": "йогурт",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0775",
+    "word": "cereal",
+    "transcription": "/ˈsɪɹiəl/",
+    "translation": "хлопья",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0776",
+    "word": "toast",
+    "transcription": "/toʊst/",
+    "translation": "тост",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0777",
+    "word": "sandwich",
+    "transcription": "/ˈsændwɪtʃ/",
+    "translation": "бутерброд",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0778",
+    "word": "pasta",
+    "transcription": "/ˈpɑstə/",
+    "translation": "макароны",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0779",
+    "word": "beef",
+    "transcription": "/bif/",
+    "translation": "говядина",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0780",
+    "word": "pork",
+    "transcription": "/pɔɹk/",
+    "translation": "свинина",
+    "theme": "Еда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0781",
+    "word": "recipe",
+    "transcription": "/ˈɹɛsəpi/",
+    "translation": "рецепт",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0782",
+    "word": "ingredient",
+    "transcription": "/ˌɪnˈɡɹidiənt/",
+    "translation": "ингредиент",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0783",
+    "word": "boil",
+    "transcription": "/bɔɪl/",
+    "translation": "варить",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0784",
+    "word": "fry",
+    "transcription": "/fɹaɪ/",
+    "translation": "жарить на сковороде",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0785",
+    "word": "bake",
+    "transcription": "/beɪk/",
+    "translation": "печь",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0786",
+    "word": "mix",
+    "transcription": "/mɪks/",
+    "translation": "смешивать",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0787",
+    "word": "pour",
+    "transcription": "/pɔɹ/",
+    "translation": "наливать",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0788",
+    "word": "peel",
+    "transcription": "/pil/",
+    "translation": "чистить от кожуры",
+    "theme": "Приготовление еды",
+    "emoji": "",
+    "example": "Peel the potatoes before you boil them."
+  },
+  {
+    "id": "ef-0789",
+    "word": "chop",
+    "transcription": "/tʃɑp/",
+    "translation": "нарезать кусочками",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0790",
+    "word": "slice",
+    "transcription": "/slaɪs/",
+    "translation": "ломтик",
+    "theme": "Приготовление еды",
+    "emoji": "",
+    "example": "Would you like a slice of toast?"
+  },
+  {
+    "id": "ef-0791",
+    "word": "serve",
+    "transcription": "/sɝv/",
+    "translation": "подавать к столу",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0792",
+    "word": "fresh",
+    "transcription": "/fɹɛʃ/",
+    "translation": "свежий",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0793",
+    "word": "sweet",
+    "transcription": "/swit/",
+    "translation": "сладкий",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0794",
+    "word": "sour",
+    "transcription": "/ˈsaʊɚ/",
+    "translation": "кислый",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0795",
+    "word": "spicy",
+    "transcription": "/ˈspaɪsi/",
+    "translation": "острый",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0796",
+    "word": "delicious",
+    "transcription": "/dɪˈlɪʃəs/",
+    "translation": "очень вкусный",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0797",
+    "word": "raw",
+    "transcription": "/ɹɑ/",
+    "translation": "сырой",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0798",
+    "word": "frozen",
+    "transcription": "/ˈfɹoʊzən/",
+    "translation": "замороженный",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0799",
+    "word": "sauce",
+    "transcription": "/sɔs/",
+    "translation": "соус",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0800",
+    "word": "dessert",
+    "transcription": "/dɪˈzɝt/",
+    "translation": "десерт",
+    "theme": "Приготовление еды",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0801",
+    "word": "aunt",
+    "transcription": "/ænt/",
+    "translation": "тётя",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0802",
+    "word": "uncle",
+    "transcription": "/ˈʌŋkəl/",
+    "translation": "дядя",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0803",
+    "word": "cousin",
+    "transcription": "/ˈkʌzən/",
+    "translation": "двоюродный брат или сестра",
+    "theme": "Семья и отношения",
+    "emoji": "",
+    "example": "My cousin lives in Canada."
+  },
+  {
+    "id": "ef-0804",
+    "word": "nephew",
+    "transcription": "/ˈnɛfju/",
+    "translation": "племянник",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0805",
+    "word": "niece",
+    "transcription": "/nis/",
+    "translation": "племянница",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0806",
+    "word": "wife",
+    "transcription": "/waɪf/",
+    "translation": "жена",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0807",
+    "word": "husband",
+    "transcription": "/ˈhʌzbənd/",
+    "translation": "муж",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0808",
+    "word": "couple",
+    "transcription": "/ˈkʌpəl/",
+    "translation": "пара",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0809",
+    "word": "relative",
+    "transcription": "/ˈɹɛlətɪv/",
+    "translation": "родственник",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0810",
+    "word": "twin",
+    "transcription": "/twɪn/",
+    "translation": "близнец",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0811",
+    "word": "adult",
+    "transcription": "/əˈdʌlt/",
+    "translation": "взрослый",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0812",
+    "word": "teenager",
+    "transcription": "/ˈtiˌneɪdʒɚ/",
+    "translation": "подросток",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0813",
+    "word": "kid",
+    "transcription": "/kɪd/",
+    "translation": "ребёнок",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0814",
+    "word": "classmate",
+    "transcription": "/ˈklæˌsmeɪt/",
+    "translation": "одноклассник",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0815",
+    "word": "roommate",
+    "transcription": "/ˈɹuˌmeɪt/",
+    "translation": "сосед по комнате",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0816",
+    "word": "stranger",
+    "transcription": "/ˈstɹeɪndʒɚ/",
+    "translation": "незнакомец",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0817",
+    "word": "partner",
+    "transcription": "/ˈpɑɹtnɚ/",
+    "translation": "партнёр",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0818",
+    "word": "wedding",
+    "transcription": "/ˈwɛdɪŋ/",
+    "translation": "свадьба",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0819",
+    "word": "birthday",
+    "transcription": "/ˈbɝθˌdeɪ/",
+    "translation": "день рождения",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0820",
+    "word": "friendship",
+    "transcription": "/ˈfɹɛndʃɪp/",
+    "translation": "дружба",
+    "theme": "Семья и отношения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0821",
+    "word": "excited",
+    "transcription": "/ɪkˈsaɪtɪd/",
+    "translation": "взволнованный в предвкушении",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0822",
+    "word": "scared",
+    "transcription": "/skɛɹd/",
+    "translation": "испуганный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0823",
+    "word": "nervous",
+    "transcription": "/ˈnɝvəs/",
+    "translation": "нервничающий",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0824",
+    "word": "worried",
+    "transcription": "/ˈwɝid/",
+    "translation": "обеспокоенный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0825",
+    "word": "surprised",
+    "transcription": "/sɚˈpɹaɪzd/",
+    "translation": "удивлённый",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0826",
+    "word": "proud",
+    "transcription": "/pɹaʊd/",
+    "translation": "гордый",
+    "theme": "Эмоции",
+    "emoji": "",
+    "example": "I'm proud of my son's progress."
+  },
+  {
+    "id": "ef-0827",
+    "word": "shy",
+    "transcription": "/ʃaɪ/",
+    "translation": "застенчивый",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0828",
+    "word": "calm",
+    "transcription": "/kɑm/",
+    "translation": "спокойный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0829",
+    "word": "lonely",
+    "transcription": "/ˈloʊnli/",
+    "translation": "одинокий",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0830",
+    "word": "upset",
+    "transcription": "/əpˈsɛt/",
+    "translation": "расстроенный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0831",
+    "word": "pleased",
+    "transcription": "/plizd/",
+    "translation": "довольный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0832",
+    "word": "disappointed",
+    "transcription": "/ˌdɪsəˈpɔɪntɪd/",
+    "translation": "разочарованный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0833",
+    "word": "relaxed",
+    "transcription": "/ɹɪˈlækst/",
+    "translation": "расслабленный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0834",
+    "word": "bored",
+    "transcription": "/bɔɹd/",
+    "translation": "скучающий",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0835",
+    "word": "curious",
+    "transcription": "/ˈkjʊɹiəs/",
+    "translation": "любопытный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0836",
+    "word": "brave",
+    "transcription": "/bɹeɪv/",
+    "translation": "смелый",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0837",
+    "word": "careful",
+    "transcription": "/ˈkɛɹfəl/",
+    "translation": "осторожный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0838",
+    "word": "patient",
+    "transcription": "/ˈpeɪʃənt/",
+    "translation": "терпеливый",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0839",
+    "word": "honest",
+    "transcription": "/ˈɑnəst/",
+    "translation": "честный",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0840",
+    "word": "rude",
+    "transcription": "/ɹud/",
+    "translation": "грубый",
+    "theme": "Эмоции",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0841",
+    "word": "class",
+    "transcription": "/klæs/",
+    "translation": "занятие",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0842",
+    "word": "subject",
+    "transcription": "/ˈsʌbdʒɪkt/",
+    "translation": "учебный предмет",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0843",
+    "word": "course",
+    "transcription": "/kɔɹs/",
+    "translation": "курс",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0844",
+    "word": "exam",
+    "transcription": "/ɪɡˈzæm/",
+    "translation": "экзамен",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0845",
+    "word": "grade",
+    "transcription": "/ɡɹeɪd/",
+    "translation": "оценка",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0846",
+    "word": "test",
+    "transcription": "/tɛst/",
+    "translation": "контрольная работа",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0847",
+    "word": "exercise",
+    "transcription": "/ˈɛksɚˌsaɪz/",
+    "translation": "упражнение",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0848",
+    "word": "mistake",
+    "transcription": "/mɪˈsteɪk/",
+    "translation": "ошибка",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0849",
+    "word": "example",
+    "transcription": "/ɪɡˈzæmpəl/",
+    "translation": "пример",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0850",
+    "word": "rule",
+    "transcription": "/ɹul/",
+    "translation": "правило",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0851",
+    "word": "sentence",
+    "transcription": "/ˈsɛntəns/",
+    "translation": "предложение",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0852",
+    "word": "word",
+    "transcription": "/wɝd/",
+    "translation": "слово",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0853",
+    "word": "letter",
+    "transcription": "/ˈlɛtɚ/",
+    "translation": "буква",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0854",
+    "word": "meaning",
+    "transcription": "/ˈminɪŋ/",
+    "translation": "значение",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0855",
+    "word": "page",
+    "transcription": "/peɪdʒ/",
+    "translation": "страница",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0856",
+    "word": "dictionary",
+    "transcription": "/ˈdɪkʃəˌnɛɹi/",
+    "translation": "словарь",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0857",
+    "word": "grammar",
+    "transcription": "/ˈɡɹæmɚ/",
+    "translation": "грамматика",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0858",
+    "word": "translation",
+    "transcription": "/tɹænzˈleɪʃən/",
+    "translation": "перевод",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0859",
+    "word": "explain again",
+    "transcription": "/ɪkˌspleɪn əˈɡɛn/",
+    "translation": "объяснить ещё раз",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0860",
+    "word": "take notes",
+    "transcription": "/teɪk ˈnoʊts/",
+    "translation": "делать записи",
+    "theme": "Учёба",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0861",
+    "word": "hobby",
+    "transcription": "/ˈhɑbi/",
+    "translation": "увлечение",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0862",
+    "word": "game",
+    "transcription": "/ɡeɪm/",
+    "translation": "игра",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0863",
+    "word": "puzzle",
+    "transcription": "/ˈpʌzəl/",
+    "translation": "головоломка",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0864",
+    "word": "toy",
+    "transcription": "/tɔɪ/",
+    "translation": "игрушка",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0865",
+    "word": "ball",
+    "transcription": "/bɔl/",
+    "translation": "мяч",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0866",
+    "word": "sport",
+    "transcription": "/spɔɹt/",
+    "translation": "спорт",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0867",
+    "word": "match",
+    "transcription": "/mætʃ/",
+    "translation": "спортивный матч",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0868",
+    "word": "player",
+    "transcription": "/ˈpleɪɚ/",
+    "translation": "игрок",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0869",
+    "word": "score",
+    "transcription": "/skɔɹ/",
+    "translation": "счёт игры",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0870",
+    "word": "race",
+    "transcription": "/ɹeɪs/",
+    "translation": "гонка",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0871",
+    "word": "pool",
+    "transcription": "/pul/",
+    "translation": "бассейн",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0872",
+    "word": "gym",
+    "transcription": "/dʒɪm/",
+    "translation": "спортзал",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0873",
+    "word": "concert",
+    "transcription": "/ˈkɑnsɚt/",
+    "translation": "концерт",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0874",
+    "word": "band",
+    "transcription": "/bænd/",
+    "translation": "музыкальная группа",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0875",
+    "word": "song",
+    "transcription": "/sɔŋ/",
+    "translation": "песня",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0876",
+    "word": "film",
+    "transcription": "/fɪlm/",
+    "translation": "фильм",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0877",
+    "word": "story",
+    "transcription": "/ˈstɔɹi/",
+    "translation": "рассказ",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0878",
+    "word": "magazine",
+    "transcription": "/ˈmæɡəˌzin/",
+    "translation": "журнал",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0879",
+    "word": "comic",
+    "transcription": "/ˈkɑmɪk/",
+    "translation": "комикс",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0880",
+    "word": "camera",
+    "transcription": "/ˈkæmɚə/",
+    "translation": "фотоаппарат",
+    "theme": "Свободное время",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0881",
+    "word": "coat",
+    "transcription": "/koʊt/",
+    "translation": "пальто",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0882",
+    "word": "sweater",
+    "transcription": "/ˈswɛtɚ/",
+    "translation": "свитер",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0883",
+    "word": "jeans",
+    "transcription": "/dʒinz/",
+    "translation": "джинсы",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0884",
+    "word": "skirt",
+    "transcription": "/skɝt/",
+    "translation": "юбка",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0885",
+    "word": "shorts",
+    "transcription": "/ʃɔɹts/",
+    "translation": "шорты",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0886",
+    "word": "belt",
+    "transcription": "/bɛlt/",
+    "translation": "ремень",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0887",
+    "word": "scarf",
+    "transcription": "/skɑɹf/",
+    "translation": "шарф",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0888",
+    "word": "glove",
+    "transcription": "/ɡlʌv/",
+    "translation": "перчатка",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0889",
+    "word": "boot",
+    "transcription": "/but/",
+    "translation": "ботинок",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0890",
+    "word": "sneaker",
+    "transcription": "/ˈsnikɚ/",
+    "translation": "кроссовка",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0891",
+    "word": "pocket",
+    "transcription": "/ˈpɑkət/",
+    "translation": "карман",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0892",
+    "word": "button",
+    "transcription": "/ˈbʌtən/",
+    "translation": "пуговица",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0893",
+    "word": "uniform",
+    "transcription": "/ˈjunəˌfɔɹm/",
+    "translation": "форма",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0894",
+    "word": "umbrella",
+    "transcription": "/əmˈbɹɛlə/",
+    "translation": "зонт",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0895",
+    "word": "sunglasses",
+    "transcription": "/ˈsʌnˌɡlæsɪz/",
+    "translation": "солнцезащитные очки",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0896",
+    "word": "wallet",
+    "transcription": "/ˈwɔlət/",
+    "translation": "кошелёк",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0897",
+    "word": "wear",
+    "transcription": "/wɛɹ/",
+    "translation": "носить одежду",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0898",
+    "word": "fit",
+    "transcription": "/fɪt/",
+    "translation": "подходить по размеру",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0899",
+    "word": "loose",
+    "transcription": "/lus/",
+    "translation": "свободный по покрою",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0900",
+    "word": "tight",
+    "transcription": "/taɪt/",
+    "translation": "тесный",
+    "theme": "Одежда",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0901",
+    "word": "phone",
+    "transcription": "/foʊn/",
+    "translation": "телефон",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0902",
+    "word": "screen",
+    "transcription": "/skɹin/",
+    "translation": "экран",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0903",
+    "word": "keyboard",
+    "transcription": "/ˈkiˌbɔɹd/",
+    "translation": "клавиатура",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0904",
+    "word": "charger",
+    "transcription": "/ˈtʃɑɹdʒɚ/",
+    "translation": "зарядное устройство",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0905",
+    "word": "battery",
+    "transcription": "/ˈbætɚi/",
+    "translation": "батарея",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0906",
+    "word": "cable",
+    "transcription": "/ˈkeɪbəl/",
+    "translation": "кабель",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0907",
+    "word": "headphones",
+    "transcription": "/ˈhɛdˌfoʊnz/",
+    "translation": "наушники",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0908",
+    "word": "speaker",
+    "transcription": "/ˈspikɚ/",
+    "translation": "динамик",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0909",
+    "word": "password",
+    "transcription": "/ˈpæˌswɝd/",
+    "translation": "пароль",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0910",
+    "word": "website",
+    "transcription": "/ˈwɛbˌsaɪt/",
+    "translation": "сайт",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0911",
+    "word": "link",
+    "transcription": "/lɪŋk/",
+    "translation": "ссылка",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0912",
+    "word": "file",
+    "transcription": "/faɪl/",
+    "translation": "файл",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0913",
+    "word": "folder",
+    "transcription": "/ˈfoʊldɚ/",
+    "translation": "папка",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0914",
+    "word": "update",
+    "transcription": "/ˈʌpˌdeɪt/",
+    "translation": "обновление",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0915",
+    "word": "download",
+    "transcription": "/ˈdaʊnˌloʊd/",
+    "translation": "скачивать",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0916",
+    "word": "upload",
+    "transcription": "/ˈʌˌploʊd/",
+    "translation": "загружать в интернет",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0917",
+    "word": "click",
+    "transcription": "/klɪk/",
+    "translation": "щёлкать мышью",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0918",
+    "word": "print",
+    "transcription": "/pɹɪnt/",
+    "translation": "печатать на принтере",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0919",
+    "word": "search",
+    "transcription": "/sɝtʃ/",
+    "translation": "искать",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0920",
+    "word": "connect",
+    "transcription": "/kəˈnɛkt/",
+    "translation": "подключать",
+    "theme": "Телефон и интернет",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0921",
+    "word": "routine",
+    "transcription": "/ɹuˈtin/",
+    "translation": "распорядок",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0922",
+    "word": "habit",
+    "transcription": "/ˈhæbət/",
+    "translation": "привычка",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0923",
+    "word": "schedule",
+    "transcription": "/ˈskɛdʒul/",
+    "translation": "расписание",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0924",
+    "word": "alarm",
+    "transcription": "/əˈlɑɹm/",
+    "translation": "будильник",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0925",
+    "word": "toothbrush",
+    "transcription": "/ˈtuθbɹəʃ/",
+    "translation": "зубная щётка",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0926",
+    "word": "soap",
+    "transcription": "/soʊp/",
+    "translation": "мыло",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0927",
+    "word": "comb",
+    "transcription": "/koʊm/",
+    "translation": "расчёска",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0928",
+    "word": "laundry",
+    "transcription": "/ˈlɔndɹi/",
+    "translation": "бельё для стирки",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0929",
+    "word": "tidy",
+    "transcription": "/ˈtaɪdi/",
+    "translation": "прибирать",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0930",
+    "word": "sweep",
+    "transcription": "/swip/",
+    "translation": "подметать",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0931",
+    "word": "mop",
+    "transcription": "/mɑp/",
+    "translation": "мыть пол шваброй",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0932",
+    "word": "wash up",
+    "transcription": "/wɑʃ ˈʌp/",
+    "translation": "мыть посуду",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0933",
+    "word": "get dressed",
+    "transcription": "/ɡɛt ˈdɹɛst/",
+    "translation": "одеваться",
+    "theme": "Распорядок",
+    "emoji": "",
+    "example": "I get dressed before breakfast."
+  },
+  {
+    "id": "ef-0934",
+    "word": "have a break",
+    "transcription": "/hæv ə ˈbɹeɪk/",
+    "translation": "сделать перерыв",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0935",
+    "word": "be in a hurry",
+    "transcription": "/bi ɪn ə ˈhɝi/",
+    "translation": "спешить",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0936",
+    "word": "on time",
+    "transcription": "/ɑn ˈtaɪm/",
+    "translation": "вовремя",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0937",
+    "word": "run out of",
+    "transcription": "/ɹʌn ˈaʊt ʌv/",
+    "translation": "исчерпать запас",
+    "theme": "Распорядок",
+    "emoji": "",
+    "example": "We ran out of milk yesterday."
+  },
+  {
+    "id": "ef-0938",
+    "word": "set the table",
+    "transcription": "/sɛt ðə ˈteɪbəl/",
+    "translation": "накрывать на стол",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0939",
+    "word": "take a shower",
+    "transcription": "/teɪk ə ˈʃaʊɚ/",
+    "translation": "принимать душ",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0940",
+    "word": "get some sleep",
+    "transcription": "/ɡɛt sʌm ˈslip/",
+    "translation": "поспать",
+    "theme": "Распорядок",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0941",
+    "word": "terminal",
+    "transcription": "/ˈtɝmənəl/",
+    "translation": "терминал аэропорта",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0942",
+    "word": "boarding pass",
+    "transcription": "/ˈbɔɹdɪŋ pæs/",
+    "translation": "посадочный талон",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0943",
+    "word": "baggage claim",
+    "transcription": "/ˈbæɡɪdʒ kleɪm/",
+    "translation": "выдача багажа",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0944",
+    "word": "carry-on",
+    "transcription": "/ˈkɛɹi ɑn/",
+    "translation": "ручная кладь",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0945",
+    "word": "aisle",
+    "transcription": "/aɪl/",
+    "translation": "проход между рядами",
+    "theme": "В поездке",
+    "emoji": "",
+    "example": "Could you move your bag out of the aisle?"
+  },
+  {
+    "id": "ef-0946",
+    "word": "runway",
+    "transcription": "/ˈɹʌnˌweɪ/",
+    "translation": "взлётная полоса",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0947",
+    "word": "backpack",
+    "transcription": "/ˈbækˌpæk/",
+    "translation": "рюкзак",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0948",
+    "word": "campsite",
+    "transcription": "/ˈkæmpˌsaɪt/",
+    "translation": "место для кемпинга",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0949",
+    "word": "tent",
+    "transcription": "/tɛnt/",
+    "translation": "палатка",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0950",
+    "word": "reception desk",
+    "transcription": "/ɹɪˈsɛpʃən dɛsk/",
+    "translation": "стойка регистрации",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0951",
+    "word": "timetable",
+    "transcription": "/ˈtaɪmˌteɪbəl/",
+    "translation": "график движения",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0952",
+    "word": "fare",
+    "transcription": "/fɛɹ/",
+    "translation": "стоимость проезда",
+    "theme": "В поездке",
+    "emoji": "",
+    "example": "How much is the bus fare?"
+  },
+  {
+    "id": "ef-0953",
+    "word": "round trip",
+    "transcription": "/ɹaʊnd ˈtɹɪp/",
+    "translation": "поездка туда и обратно",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0954",
+    "word": "one-way ticket",
+    "transcription": "/wʌn weɪ ˈtɪkɪt/",
+    "translation": "билет в одну сторону",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0955",
+    "word": "take off",
+    "transcription": "/teɪk ˈɔf/",
+    "translation": "взлетать",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0956",
+    "word": "land",
+    "transcription": "/lænd/",
+    "translation": "приземляться",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0957",
+    "word": "get off",
+    "transcription": "/ɡɛt ˈɔf/",
+    "translation": "выходить из транспорта",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0958",
+    "word": "get on",
+    "transcription": "/ɡɛt ˈɑn/",
+    "translation": "садиться в транспорт",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0959",
+    "word": "book in advance",
+    "transcription": "/bʊk ɪn ədˈvæns/",
+    "translation": "бронировать заранее",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0960",
+    "word": "cancel",
+    "transcription": "/ˈkænsəl/",
+    "translation": "отменять",
+    "theme": "В поездке",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0961",
+    "word": "valley",
+    "transcription": "/ˈvæli/",
+    "translation": "долина",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0962",
+    "word": "coast",
+    "transcription": "/koʊst/",
+    "translation": "побережье",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0963",
+    "word": "cliff",
+    "transcription": "/klɪf/",
+    "translation": "обрыв",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0964",
+    "word": "cave",
+    "transcription": "/keɪv/",
+    "translation": "пещера",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0965",
+    "word": "path",
+    "transcription": "/pæθ/",
+    "translation": "тропинка",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0966",
+    "word": "fence",
+    "transcription": "/fɛns/",
+    "translation": "забор",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0967",
+    "word": "meadow",
+    "transcription": "/ˈmɛˌdoʊ/",
+    "translation": "луг",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0968",
+    "word": "stream",
+    "transcription": "/stɹim/",
+    "translation": "ручей",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0969",
+    "word": "mud",
+    "transcription": "/mʌd/",
+    "translation": "грязь после дождя",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0970",
+    "word": "soil",
+    "transcription": "/sɔɪl/",
+    "translation": "почва",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0971",
+    "word": "seed",
+    "transcription": "/sid/",
+    "translation": "семя",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0972",
+    "word": "fruit",
+    "transcription": "/fɹut/",
+    "translation": "фрукт",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0973",
+    "word": "vegetable",
+    "transcription": "/ˈvɛdʒtəbəl/",
+    "translation": "овощ",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0974",
+    "word": "insect",
+    "transcription": "/ˈɪnˌsɛkt/",
+    "translation": "насекомое",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0975",
+    "word": "ant",
+    "transcription": "/ænt/",
+    "translation": "муравей",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0976",
+    "word": "fly trap",
+    "transcription": "/ˈflaɪ tɹæp/",
+    "translation": "ловушка для мух",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0977",
+    "word": "shell",
+    "transcription": "/ʃɛl/",
+    "translation": "раковина",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0978",
+    "word": "feather",
+    "transcription": "/ˈfɛðɚ/",
+    "translation": "перо",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0979",
+    "word": "nest",
+    "transcription": "/nɛst/",
+    "translation": "гнездо",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0980",
+    "word": "squirrel",
+    "transcription": "/ˈskwɝəl/",
+    "translation": "белка",
+    "theme": "Окружающий мир",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0981",
+    "word": "enough",
+    "transcription": "/ɪˈnʌf/",
+    "translation": "достаточно",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0982",
+    "word": "almost",
+    "transcription": "/ˈɔlˌmoʊst/",
+    "translation": "почти",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0983",
+    "word": "quite",
+    "transcription": "/kwaɪt/",
+    "translation": "довольно",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0984",
+    "word": "very",
+    "transcription": "/ˈvɛɹi/",
+    "translation": "очень",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0985",
+    "word": "really",
+    "transcription": "/ˈɹili/",
+    "translation": "действительно",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0986",
+    "word": "together",
+    "transcription": "/təˈɡɛðɚ/",
+    "translation": "вместе",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0987",
+    "word": "alone",
+    "transcription": "/əˈloʊn/",
+    "translation": "в одиночку",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0988",
+    "word": "possible",
+    "transcription": "/ˈpɑsəbəl/",
+    "translation": "возможный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0989",
+    "word": "impossible",
+    "transcription": "/ˌɪmˈpɑsəbəl/",
+    "translation": "невозможный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0990",
+    "word": "useful",
+    "transcription": "/ˈjusfəl/",
+    "translation": "полезный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0991",
+    "word": "simple",
+    "transcription": "/ˈsɪmpəl/",
+    "translation": "простой",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0992",
+    "word": "difficult",
+    "transcription": "/ˈdɪfəkəlt/",
+    "translation": "трудный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0993",
+    "word": "similar",
+    "transcription": "/ˈsɪməlɚ/",
+    "translation": "похожий",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0994",
+    "word": "different",
+    "transcription": "/ˈdɪfɚənt/",
+    "translation": "другой",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0995",
+    "word": "correct",
+    "transcription": "/kɚˈɛkt/",
+    "translation": "правильный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0996",
+    "word": "clear",
+    "transcription": "/klɪɹ/",
+    "translation": "ясный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0997",
+    "word": "common",
+    "transcription": "/ˈkɑmən/",
+    "translation": "распространённый",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0998",
+    "word": "special",
+    "transcription": "/ˈspɛʃəl/",
+    "translation": "особенный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-0999",
+    "word": "equal",
+    "transcription": "/ˈikwəl/",
+    "translation": "равный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1000",
+    "word": "perfect",
+    "transcription": "/ˈpɝfɛkt/",
+    "translation": "идеальный",
+    "theme": "Дополнительные признаки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1001",
+    "word": "agenda",
+    "transcription": "/əˈdʒɛndə/",
+    "translation": "повестка встречи",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1002",
+    "word": "deadline",
+    "transcription": "/ˈdɛdˌlaɪn/",
+    "translation": "крайний срок",
+    "theme": "Работа и встречи",
+    "emoji": "",
+    "example": "The deadline is Friday at noon."
+  },
+  {
+    "id": "ef-1003",
+    "word": "report",
+    "transcription": "/ɹɪˈpɔɹt/",
+    "translation": "отчёт",
+    "theme": "Работа и встречи",
+    "emoji": "",
+    "example": "I sent the report this morning."
+  },
+  {
+    "id": "ef-1004",
+    "word": "notes",
+    "transcription": "/noʊts/",
+    "translation": "заметки",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1005",
+    "word": "presentation",
+    "transcription": "/ˌpɹɛzənˈteɪʃən/",
+    "translation": "презентация",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1006",
+    "word": "slide",
+    "transcription": "/slaɪd/",
+    "translation": "слайд",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1007",
+    "word": "summary",
+    "transcription": "/ˈsʌmɚi/",
+    "translation": "краткое изложение",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1008",
+    "word": "document",
+    "transcription": "/ˈdɑkjəmɛnt/",
+    "translation": "документ",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1009",
+    "word": "form",
+    "transcription": "/fɔɹm/",
+    "translation": "бланк",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1010",
+    "word": "application",
+    "transcription": "/ˌæpləˈkeɪʃən/",
+    "translation": "заявление",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1011",
+    "word": "interview",
+    "transcription": "/ˈɪntɚˌvju/",
+    "translation": "собеседование",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1012",
+    "word": "experience",
+    "transcription": "/ɪkˈspɪɹiəns/",
+    "translation": "опыт",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1013",
+    "word": "skill",
+    "transcription": "/skɪl/",
+    "translation": "навык",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1014",
+    "word": "training",
+    "transcription": "/ˈtɹeɪnɪŋ/",
+    "translation": "обучение",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1015",
+    "word": "contract",
+    "transcription": "/ˈkɑnˌtɹækt/",
+    "translation": "договор",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1016",
+    "word": "position",
+    "transcription": "/pəˈzɪʃən/",
+    "translation": "должность",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1017",
+    "word": "offer a job",
+    "transcription": "/ˌɔfɚ ə ˈdʒɑb/",
+    "translation": "предложить работу",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1018",
+    "word": "hand in",
+    "transcription": "/hænd ˈɪn/",
+    "translation": "сдавать работу",
+    "theme": "Работа и встречи",
+    "emoji": "",
+    "example": "Please hand in your homework on Monday."
+  },
+  {
+    "id": "ef-1019",
+    "word": "fill in",
+    "transcription": "/fɪl ˈɪn/",
+    "translation": "заполнять",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1020",
+    "word": "work together",
+    "transcription": "/wɝk təˈɡɛðɚ/",
+    "translation": "работать вместе",
+    "theme": "Работа и встречи",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1021",
+    "word": "choice",
+    "transcription": "/tʃɔɪs/",
+    "translation": "выбор",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1022",
+    "word": "option",
+    "transcription": "/ˈɑpʃən/",
+    "translation": "вариант",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1023",
+    "word": "decision",
+    "transcription": "/dɪˈsɪʒən/",
+    "translation": "решение",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1024",
+    "word": "reason",
+    "transcription": "/ˈɹizən/",
+    "translation": "причина",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1025",
+    "word": "purpose",
+    "transcription": "/ˈpɝpəs/",
+    "translation": "цель действия",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1026",
+    "word": "goal",
+    "transcription": "/ɡoʊl/",
+    "translation": "цель",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1027",
+    "word": "result",
+    "transcription": "/ɹɪˈzʌlt/",
+    "translation": "результат",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1028",
+    "word": "solution",
+    "transcription": "/səˈluʃən/",
+    "translation": "решение проблемы",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1029",
+    "word": "problem",
+    "transcription": "/ˈpɹɑbləm/",
+    "translation": "проблема",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1030",
+    "word": "advantage",
+    "transcription": "/ædˈvæntɪdʒ/",
+    "translation": "преимущество",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1031",
+    "word": "disadvantage",
+    "transcription": "/ˌdɪsədˈvæntɪdʒ/",
+    "translation": "недостаток",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1032",
+    "word": "opinion",
+    "transcription": "/əˈpɪnjən/",
+    "translation": "мнение",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1033",
+    "word": "advice",
+    "transcription": "/ədˈvaɪs/",
+    "translation": "совет",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1034",
+    "word": "detail",
+    "transcription": "/ˈditeɪl/",
+    "translation": "подробность",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1035",
+    "word": "list",
+    "transcription": "/lɪst/",
+    "translation": "список",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1036",
+    "word": "step",
+    "transcription": "/stɛp/",
+    "translation": "шаг",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1037",
+    "word": "compare",
+    "transcription": "/kəmˈpɛɹ/",
+    "translation": "сравнивать",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1038",
+    "word": "consider",
+    "transcription": "/kənˈsɪdɚ/",
+    "translation": "обдумывать",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1039",
+    "word": "prefer",
+    "transcription": "/pɹɪˈfɝ/",
+    "translation": "предпочитать",
+    "theme": "Решения",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1040",
+    "word": "depend on",
+    "transcription": "/dɪˈpɛnd ɑn/",
+    "translation": "зависеть от",
+    "theme": "Решения",
+    "emoji": "",
+    "example": "The price depends on the date."
+  },
+  {
+    "id": "ef-1041",
+    "word": "speak up",
+    "transcription": "/spik ˈʌp/",
+    "translation": "говорить громче",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1042",
+    "word": "slow down",
+    "transcription": "/sloʊ ˈdaʊn/",
+    "translation": "говорить медленнее",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1043",
+    "word": "point out",
+    "transcription": "/pɔɪnt ˈaʊt/",
+    "translation": "обращать внимание на",
+    "theme": "Разговор",
+    "emoji": "",
+    "example": "She pointed out a mistake in the report."
+  },
+  {
+    "id": "ef-1044",
+    "word": "bring up",
+    "transcription": "/bɹɪŋ ˈʌp/",
+    "translation": "поднимать тему",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1045",
+    "word": "find out",
+    "transcription": "/faɪnd ˈaʊt/",
+    "translation": "узнавать",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1046",
+    "word": "figure out",
+    "transcription": "/ˌfɪɡjɚ ˈaʊt/",
+    "translation": "разобраться",
+    "theme": "Разговор",
+    "emoji": "",
+    "example": "We need to figure out how to get there."
+  },
+  {
+    "id": "ef-1047",
+    "word": "make sure",
+    "transcription": "/meɪk ˈʃʊɹ/",
+    "translation": "убедиться",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1048",
+    "word": "let me know",
+    "transcription": "/lɛt mi ˈnoʊ/",
+    "translation": "дай мне знать",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1049",
+    "word": "call back",
+    "transcription": "/kɔl ˈbæk/",
+    "translation": "перезвонить",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1050",
+    "word": "hang up",
+    "transcription": "/hæŋ ˈʌp/",
+    "translation": "повесить трубку",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1051",
+    "word": "hang on",
+    "transcription": "/hæŋ ˈɑn/",
+    "translation": "подожди",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1052",
+    "word": "get in touch",
+    "transcription": "/ɡɛt ɪn ˈtʌtʃ/",
+    "translation": "связаться",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1053",
+    "word": "turn out",
+    "transcription": "/tɝn ˈaʊt/",
+    "translation": "оказаться",
+    "theme": "Разговор",
+    "emoji": "",
+    "example": "It turned out to be cheaper than we thought."
+  },
+  {
+    "id": "ef-1054",
+    "word": "be honest",
+    "transcription": "/bi ˈɑnəst/",
+    "translation": "говорить честно",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1055",
+    "word": "put it simply",
+    "transcription": "/pʊt ɪt ˈsɪmpli/",
+    "translation": "проще говоря",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1056",
+    "word": "in other words",
+    "transcription": "/ɪn ˌʌðɚ ˈwɝdz/",
+    "translation": "другими словами",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1057",
+    "word": "for example",
+    "transcription": "/fɚ ɪɡˈzæmpəl/",
+    "translation": "например",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1058",
+    "word": "in fact",
+    "transcription": "/ɪn ˈfækt/",
+    "translation": "на самом деле",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1059",
+    "word": "by the way",
+    "transcription": "/baɪ ðə ˈweɪ/",
+    "translation": "кстати",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1060",
+    "word": "as usual",
+    "transcription": "/æz ˈjuʒəwəl/",
+    "translation": "как обычно",
+    "theme": "Разговор",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1061",
+    "word": "notice",
+    "transcription": "/ˈnoʊtɪs/",
+    "translation": "замечать",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1062",
+    "word": "realize",
+    "transcription": "/ˈɹiəˌlaɪz/",
+    "translation": "осознавать",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1063",
+    "word": "guess",
+    "transcription": "/ɡɛs/",
+    "translation": "догадываться",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1064",
+    "word": "imagine",
+    "transcription": "/ˌɪˈmædʒən/",
+    "translation": "представлять себе",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1065",
+    "word": "expect",
+    "transcription": "/ɪkˈspɛkt/",
+    "translation": "ожидать",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1066",
+    "word": "hope",
+    "transcription": "/hoʊp/",
+    "translation": "надеяться",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1067",
+    "word": "believe",
+    "transcription": "/bɪˈliv/",
+    "translation": "верить",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1068",
+    "word": "doubt",
+    "transcription": "/daʊt/",
+    "translation": "сомневаться",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1069",
+    "word": "wonder",
+    "transcription": "/ˈwʌndɚ/",
+    "translation": "задаваться вопросом",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1070",
+    "word": "seem",
+    "transcription": "/sim/",
+    "translation": "казаться",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1071",
+    "word": "recognize",
+    "transcription": "/ˈɹɛkəɡˌnaɪz/",
+    "translation": "узнавать знакомое",
+    "theme": "Внимание и понимание",
+    "emoji": "",
+    "example": "I recognized your voice right away."
+  },
+  {
+    "id": "ef-1072",
+    "word": "remind",
+    "transcription": "/ɹiˈmaɪnd/",
+    "translation": "напоминать",
+    "theme": "Внимание и понимание",
+    "emoji": "",
+    "example": "Remind me to call the hotel."
+  },
+  {
+    "id": "ef-1073",
+    "word": "solve",
+    "transcription": "/sɑlv/",
+    "translation": "решать задачу",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1074",
+    "word": "focus",
+    "transcription": "/ˈfoʊkəs/",
+    "translation": "сосредотачиваться",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1075",
+    "word": "pay attention",
+    "transcription": "/peɪ əˈtɛnʃən/",
+    "translation": "обращать внимание",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1076",
+    "word": "get confused",
+    "transcription": "/ɡɛt kənˈfjuzd/",
+    "translation": "запутываться",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1077",
+    "word": "make a mistake",
+    "transcription": "/meɪk ə mɪˈsteɪk/",
+    "translation": "ошибаться",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1078",
+    "word": "change your mind",
+    "transcription": "/tʃeɪndʒ jʊɹ ˈmaɪnd/",
+    "translation": "передумать",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1079",
+    "word": "be sure",
+    "transcription": "/bi ˈʃʊɹ/",
+    "translation": "быть уверенным",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1080",
+    "word": "make sense",
+    "transcription": "/meɪk ˈsɛns/",
+    "translation": "иметь смысл",
+    "theme": "Внимание и понимание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1081",
+    "word": "improve",
+    "transcription": "/ˌɪmˈpɹuv/",
+    "translation": "улучшать",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1082",
+    "word": "progress",
+    "transcription": "/ˈpɹɑˌɡɹɛs/",
+    "translation": "прогресс",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1083",
+    "word": "review",
+    "transcription": "/ˌɹiˈvju/",
+    "translation": "повторять материал",
+    "theme": "Учимся учиться",
+    "emoji": "",
+    "example": "Let's review yesterday's lesson."
+  },
+  {
+    "id": "ef-1084",
+    "word": "revise",
+    "transcription": "/ɹɪˈvaɪz/",
+    "translation": "готовиться к экзамену",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1085",
+    "word": "memorize",
+    "transcription": "/ˈmɛmɚˌaɪz/",
+    "translation": "заучивать",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1086",
+    "word": "repeat after me",
+    "transcription": "/ɹɪˌpit ˌæftɚ ˈmi/",
+    "translation": "повтори за мной",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1087",
+    "word": "pronunciation",
+    "transcription": "/pɹəˌnʌnsiˈeɪʃən/",
+    "translation": "произношение",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1088",
+    "word": "accent",
+    "transcription": "/ˈækˌsɛnt/",
+    "translation": "акцент",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1089",
+    "word": "vocabulary",
+    "transcription": "/voʊˈkæbjəˌlɛɹi/",
+    "translation": "словарный запас",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1090",
+    "word": "fluently",
+    "transcription": "/ˈfluəntli/",
+    "translation": "бегло",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1091",
+    "word": "level",
+    "transcription": "/ˈlɛvəl/",
+    "translation": "уровень",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1092",
+    "word": "beginner",
+    "transcription": "/bɪˈɡɪnɚ/",
+    "translation": "новичок",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1093",
+    "word": "advanced",
+    "transcription": "/ədˈvænst/",
+    "translation": "продвинутый",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1094",
+    "word": "mark",
+    "transcription": "/mɑɹk/",
+    "translation": "отметка",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1095",
+    "word": "degree",
+    "transcription": "/dɪˈɡɹi/",
+    "translation": "учёная степень",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1096",
+    "word": "certificate",
+    "transcription": "/sɚˈtɪfɪkət/",
+    "translation": "сертификат",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1097",
+    "word": "tutor",
+    "transcription": "/ˈtutɚ/",
+    "translation": "репетитор",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1098",
+    "word": "chapter",
+    "transcription": "/ˈtʃæptɚ/",
+    "translation": "глава",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1099",
+    "word": "paragraph",
+    "transcription": "/ˈpɛɹəˌɡɹæf/",
+    "translation": "абзац",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1100",
+    "word": "headline",
+    "transcription": "/ˈhɛdˌlaɪn/",
+    "translation": "заголовок новости",
+    "theme": "Учимся учиться",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1101",
+    "word": "mailbox",
+    "transcription": "/ˈmeɪlˌbɑks/",
+    "translation": "почтовый ящик",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1102",
+    "word": "envelope",
+    "transcription": "/ˈɛnvəˌloʊp/",
+    "translation": "конверт",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1103",
+    "word": "stamp",
+    "transcription": "/stæmp/",
+    "translation": "почтовая марка",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1104",
+    "word": "package",
+    "transcription": "/ˈpækɪdʒ/",
+    "translation": "посылка",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1105",
+    "word": "parcel locker",
+    "transcription": "/ˈpɑɹsəl ˌlɑkɚ/",
+    "translation": "постамат",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1106",
+    "word": "sender",
+    "transcription": "/ˈsɛndɚ/",
+    "translation": "отправитель",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1107",
+    "word": "recipient",
+    "transcription": "/ɹɪˈsɪpiənt/",
+    "translation": "получатель",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1108",
+    "word": "attachment",
+    "transcription": "/əˈtætʃmənt/",
+    "translation": "вложение",
+    "theme": "Почта и связь",
+    "emoji": "",
+    "example": "I can't open the attachment."
+  },
+  {
+    "id": "ef-1109",
+    "word": "inbox",
+    "transcription": "/ˈɪnˌbɑks/",
+    "translation": "входящие сообщения",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1110",
+    "word": "contact",
+    "transcription": "/ˈkɑnˌtækt/",
+    "translation": "контакт",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1111",
+    "word": "forward",
+    "transcription": "/ˈfɔɹwɚd/",
+    "translation": "пересылать",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1112",
+    "word": "confirm",
+    "transcription": "/kənˈfɝm/",
+    "translation": "подтверждать",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1113",
+    "word": "sign",
+    "transcription": "/saɪn/",
+    "translation": "подписывать",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1114",
+    "word": "signature",
+    "transcription": "/ˈsɪɡnətʃɚ/",
+    "translation": "подпись",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1115",
+    "word": "copy",
+    "transcription": "/ˈkɑpi/",
+    "translation": "копия",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1116",
+    "word": "original",
+    "transcription": "/ɚˈɪdʒənəl/",
+    "translation": "оригинал",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1117",
+    "word": "fill out",
+    "transcription": "/fɪl ˈaʊt/",
+    "translation": "заполнять анкету",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1118",
+    "word": "get back to you",
+    "transcription": "/ɡɛt ˈbæk tə ju/",
+    "translation": "ответить вам позже",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1119",
+    "word": "leave a message",
+    "transcription": "/liv ə ˈmɛsɪdʒ/",
+    "translation": "оставить сообщение",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1120",
+    "word": "talk over",
+    "transcription": "/tɔk ˈoʊvɚ/",
+    "translation": "обсуждать вместе",
+    "theme": "Почта и связь",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1121",
+    "word": "balcony",
+    "transcription": "/ˈbælkəni/",
+    "translation": "балкон",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1122",
+    "word": "basement",
+    "transcription": "/ˈbeɪsmənt/",
+    "translation": "подвал",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1123",
+    "word": "ceiling",
+    "transcription": "/ˈsilɪŋ/",
+    "translation": "потолок",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1124",
+    "word": "hallway",
+    "transcription": "/ˈhɔlˌweɪ/",
+    "translation": "коридор",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1125",
+    "word": "attic",
+    "transcription": "/ˈætɪk/",
+    "translation": "чердак",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1126",
+    "word": "step ladder",
+    "transcription": "/ˈstɛp ˌlædɚ/",
+    "translation": "стремянка",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1127",
+    "word": "tool",
+    "transcription": "/tul/",
+    "translation": "инструмент",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1128",
+    "word": "hammer",
+    "transcription": "/ˈhæmɚ/",
+    "translation": "молоток",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1129",
+    "word": "nail",
+    "transcription": "/neɪl/",
+    "translation": "гвоздь",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1130",
+    "word": "screw",
+    "transcription": "/skɹu/",
+    "translation": "винт",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1131",
+    "word": "screwdriver",
+    "transcription": "/ˈskɹuˌdɹaɪvɚ/",
+    "translation": "отвёртка",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1132",
+    "word": "tape",
+    "transcription": "/teɪp/",
+    "translation": "клейкая лента",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1133",
+    "word": "glue",
+    "transcription": "/ɡlu/",
+    "translation": "клей",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1134",
+    "word": "drill",
+    "transcription": "/dɹɪl/",
+    "translation": "дрель",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1135",
+    "word": "repair",
+    "transcription": "/ɹɪˈpɛɹ/",
+    "translation": "ремонтировать",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1136",
+    "word": "leak",
+    "transcription": "/lik/",
+    "translation": "протекать",
+    "theme": "Дом и ремонт",
+    "emoji": "",
+    "example": "The pipe under the sink is leaking."
+  },
+  {
+    "id": "ef-1137",
+    "word": "tap",
+    "transcription": "/tæp/",
+    "translation": "водопроводный кран",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1138",
+    "word": "pipe",
+    "transcription": "/paɪp/",
+    "translation": "труба",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1139",
+    "word": "socket",
+    "transcription": "/ˈsɑkət/",
+    "translation": "розетка",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1140",
+    "word": "light bulb",
+    "transcription": "/ˈlaɪt bʌlb/",
+    "translation": "лампочка",
+    "theme": "Дом и ремонт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1141",
+    "word": "apartment",
+    "transcription": "/əˈpɑɹtmənt/",
+    "translation": "квартира",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1142",
+    "word": "flatmate",
+    "transcription": "/ˈflætmeɪt/",
+    "translation": "сосед по квартире",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1143",
+    "word": "rent",
+    "transcription": "/ɹɛnt/",
+    "translation": "арендовать",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1144",
+    "word": "landlord",
+    "transcription": "/ˈlændˌlɔɹd/",
+    "translation": "арендодатель",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1145",
+    "word": "tenant",
+    "transcription": "/ˈtɛnənt/",
+    "translation": "арендатор",
+    "theme": "Жильё",
+    "emoji": "",
+    "example": "The tenant paid the rent yesterday."
+  },
+  {
+    "id": "ef-1146",
+    "word": "deposit",
+    "transcription": "/dɪˈpɑzət/",
+    "translation": "залог",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1147",
+    "word": "monthly",
+    "transcription": "/ˈmʌnθli/",
+    "translation": "ежемесячный",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1148",
+    "word": "heating",
+    "transcription": "/ˈhitɪŋ/",
+    "translation": "отопление",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1149",
+    "word": "electric",
+    "transcription": "/ɪˈlɛktɹɪk/",
+    "translation": "электрический",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1150",
+    "word": "furnished",
+    "transcription": "/ˈfɝnɪʃt/",
+    "translation": "меблированный",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1151",
+    "word": "furnished room",
+    "transcription": "/ˌfɝnɪʃt ˈɹum/",
+    "translation": "комната с мебелью",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1152",
+    "word": "move in",
+    "transcription": "/muv ˈɪn/",
+    "translation": "въезжать",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1153",
+    "word": "move out",
+    "transcription": "/muv ˈaʊt/",
+    "translation": "съезжать",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1154",
+    "word": "lift",
+    "transcription": "/lɪft/",
+    "translation": "лифт",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1155",
+    "word": "downstairs neighbor",
+    "transcription": "/ˌdaʊnˌstɛɹz ˈneɪbɚ/",
+    "translation": "сосед снизу",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1156",
+    "word": "shared kitchen",
+    "transcription": "/ʃɛɹd ˈkɪtʃən/",
+    "translation": "общая кухня",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1157",
+    "word": "front door",
+    "transcription": "/fɹʌnt ˈdɔɹ/",
+    "translation": "входная дверь",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1158",
+    "word": "doorbell",
+    "transcription": "/ˈdɔɹˌbɛl/",
+    "translation": "дверной звонок",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1159",
+    "word": "keyhole",
+    "transcription": "/ˈkiˌhoʊl/",
+    "translation": "замочная скважина",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1160",
+    "word": "living room",
+    "transcription": "/ˈlɪvɪŋ ɹum/",
+    "translation": "гостиная",
+    "theme": "Жильё",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1161",
+    "word": "barber",
+    "transcription": "/ˈbɑɹbɚ/",
+    "translation": "парикмахер для мужчин",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1162",
+    "word": "haircut",
+    "transcription": "/ˈhɛɹˌkʌt/",
+    "translation": "стрижка",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1163",
+    "word": "dry cleaning",
+    "transcription": "/dɹaɪ ˈklinɪŋ/",
+    "translation": "химчистка",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1164",
+    "word": "laundromat",
+    "transcription": "/ˈlɔndɹəˌmæt/",
+    "translation": "прачечная самообслуживания",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1165",
+    "word": "service",
+    "transcription": "/ˈsɝvɪs/",
+    "translation": "услуга",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1166",
+    "word": "counter",
+    "transcription": "/ˈkaʊntɚ/",
+    "translation": "стойка обслуживания",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1167",
+    "word": "queue",
+    "transcription": "/kju/",
+    "translation": "очередь",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1168",
+    "word": "queue up",
+    "transcription": "/kju ˈʌp/",
+    "translation": "вставать в очередь",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1169",
+    "word": "waiting room",
+    "transcription": "/ˈweɪtɪŋ ɹum/",
+    "translation": "зал ожидания",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1170",
+    "word": "open until",
+    "transcription": "/ˈoʊpən ənˌtɪl/",
+    "translation": "открыто до",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1171",
+    "word": "reserve",
+    "transcription": "/ɹɪˈzɝv/",
+    "translation": "резервировать",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1172",
+    "word": "refund",
+    "transcription": "/ˈɹiˌfʌnd/",
+    "translation": "возврат денег",
+    "theme": "Повседневные услуги",
+    "emoji": "",
+    "example": "I asked the shop for a refund."
+  },
+  {
+    "id": "ef-1173",
+    "word": "replace",
+    "transcription": "/ˌɹiˈpleɪs/",
+    "translation": "заменять",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1174",
+    "word": "refund policy",
+    "transcription": "/ˈɹiˌfʌnd ˌpɑləsi/",
+    "translation": "правила возврата денег",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1175",
+    "word": "exchange",
+    "transcription": "/ɪksˈtʃeɪndʒ/",
+    "translation": "обменивать",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1176",
+    "word": "complaint",
+    "transcription": "/kəmˈpleɪnt/",
+    "translation": "жалоба",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1177",
+    "word": "complain",
+    "transcription": "/kəmˈpleɪn/",
+    "translation": "жаловаться",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1178",
+    "word": "receipt number",
+    "transcription": "/ɹɪˈsit ˌnʌmbɚ/",
+    "translation": "номер чека",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1179",
+    "word": "proof",
+    "transcription": "/pɹuf/",
+    "translation": "подтверждение",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1180",
+    "word": "warranty",
+    "transcription": "/ˈwɔɹənti/",
+    "translation": "гарантия",
+    "theme": "Повседневные услуги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1181",
+    "word": "budget",
+    "transcription": "/ˈbʌdʒɪt/",
+    "translation": "бюджет",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1182",
+    "word": "account",
+    "transcription": "/əˈkaʊnt/",
+    "translation": "банковский счёт",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1183",
+    "word": "balance",
+    "transcription": "/ˈbæləns/",
+    "translation": "остаток на счёте",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1184",
+    "word": "savings",
+    "transcription": "/ˈseɪvɪŋz/",
+    "translation": "сбережения",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1185",
+    "word": "fee",
+    "transcription": "/fi/",
+    "translation": "сбор за услугу",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1186",
+    "word": "tax",
+    "transcription": "/tæks/",
+    "translation": "налог",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1187",
+    "word": "tip",
+    "transcription": "/tɪp/",
+    "translation": "чаевые",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1188",
+    "word": "deposit cash",
+    "transcription": "/dɪˌpɑzət ˈkæʃ/",
+    "translation": "внести наличные",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1189",
+    "word": "withdraw",
+    "transcription": "/wɪθˈdɹɔ/",
+    "translation": "снимать деньги",
+    "theme": "Деньги",
+    "emoji": "",
+    "example": "Can I withdraw cash here?"
+  },
+  {
+    "id": "ef-1190",
+    "word": "transfer",
+    "transcription": "/tɹænsˈfɝ/",
+    "translation": "переводить деньги",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1191",
+    "word": "currency",
+    "transcription": "/ˈkɝənsi/",
+    "translation": "валюта",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1192",
+    "word": "exchange rate",
+    "transcription": "/ɪksˈtʃeɪndʒ ɹeɪt/",
+    "translation": "обменный курс",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1193",
+    "word": "profit",
+    "transcription": "/ˈpɹɑfɪt/",
+    "translation": "прибыль",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1194",
+    "word": "income",
+    "transcription": "/ˈɪnˌkʌm/",
+    "translation": "доход",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1195",
+    "word": "expense",
+    "transcription": "/ɪkˈspɛns/",
+    "translation": "расход",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1196",
+    "word": "debt",
+    "transcription": "/dɛt/",
+    "translation": "долг",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1197",
+    "word": "afford",
+    "transcription": "/əˈfɔɹd/",
+    "translation": "мочь себе позволить",
+    "theme": "Деньги",
+    "emoji": "",
+    "example": "We can't afford a bigger apartment."
+  },
+  {
+    "id": "ef-1198",
+    "word": "owe",
+    "transcription": "/oʊ/",
+    "translation": "быть должным",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1199",
+    "word": "worth",
+    "transcription": "/wɝθ/",
+    "translation": "стоящий своих денег",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1200",
+    "word": "pay in cash",
+    "transcription": "/peɪ ɪn ˈkæʃ/",
+    "translation": "платить наличными",
+    "theme": "Деньги",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1201",
+    "word": "dish",
+    "transcription": "/dɪʃ/",
+    "translation": "блюдо",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1202",
+    "word": "main course",
+    "transcription": "/meɪn ˈkɔɹs/",
+    "translation": "основное блюдо",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1203",
+    "word": "starter",
+    "transcription": "/ˈstɑɹtɚ/",
+    "translation": "закуска",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1204",
+    "word": "side dish",
+    "transcription": "/ˈsaɪd dɪʃ/",
+    "translation": "гарнир",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1205",
+    "word": "drink menu",
+    "transcription": "/ˈdɹɪŋk ˌmɛnju/",
+    "translation": "карта напитков",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1206",
+    "word": "sparkling water",
+    "transcription": "/ˌspɑɹklɪŋ ˈwɔtɚ/",
+    "translation": "газированная вода",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1207",
+    "word": "still water",
+    "transcription": "/stɪl ˈwɔtɚ/",
+    "translation": "вода без газа",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1208",
+    "word": "seafood",
+    "transcription": "/ˈsiˌfud/",
+    "translation": "морепродукты",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1209",
+    "word": "dairy",
+    "transcription": "/ˈdɛɹi/",
+    "translation": "молочные продукты",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1210",
+    "word": "nuts",
+    "transcription": "/nʌts/",
+    "translation": "орехи",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1211",
+    "word": "vegetarian",
+    "transcription": "/ˌvɛdʒəˈtɛˌɹiən/",
+    "translation": "вегетарианский",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1212",
+    "word": "gluten-free",
+    "transcription": "/ˌɡlutən ˈfɹi/",
+    "translation": "без глютена",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1213",
+    "word": "medium rare",
+    "transcription": "/ˌmidiəm ˈɹɛɹ/",
+    "translation": "слабая прожарка",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1214",
+    "word": "well done",
+    "transcription": "/wɛl ˈdʌn/",
+    "translation": "хорошо прожаренный",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1215",
+    "word": "portion",
+    "transcription": "/ˈpɔɹʃən/",
+    "translation": "порция",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1216",
+    "word": "takeaway",
+    "transcription": "/ˈteɪkəˌweɪ/",
+    "translation": "еда на вынос",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1217",
+    "word": "for here",
+    "transcription": "/fɚ ˈhiɹ/",
+    "translation": "здесь, в заведении",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1218",
+    "word": "split the bill",
+    "transcription": "/splɪt ðə ˈbɪl/",
+    "translation": "разделить счёт",
+    "theme": "В ресторане",
+    "emoji": "",
+    "example": "Shall we split the bill?"
+  },
+  {
+    "id": "ef-1219",
+    "word": "recommend",
+    "transcription": "/ˌɹɛkəˈmɛnd/",
+    "translation": "рекомендовать",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1220",
+    "word": "refill",
+    "transcription": "/ɹiˈfɪl/",
+    "translation": "наполнять снова",
+    "theme": "В ресторане",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1221",
+    "word": "tray",
+    "transcription": "/tɹeɪ/",
+    "translation": "поднос",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1222",
+    "word": "pan",
+    "transcription": "/pæn/",
+    "translation": "сковорода",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1223",
+    "word": "pot",
+    "transcription": "/pɑt/",
+    "translation": "кастрюля",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1224",
+    "word": "lid",
+    "transcription": "/lɪd/",
+    "translation": "крышка",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1225",
+    "word": "teaspoon",
+    "transcription": "/ˈtiˌspun/",
+    "translation": "чайная ложка",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1226",
+    "word": "cutting board",
+    "transcription": "/ˈkʌtɪŋ bɔɹd/",
+    "translation": "разделочная доска",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1227",
+    "word": "whisk",
+    "transcription": "/wɪsk/",
+    "translation": "венчик",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1228",
+    "word": "apron",
+    "transcription": "/ˈeɪpɹən/",
+    "translation": "фартук",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1229",
+    "word": "napkin",
+    "transcription": "/ˈnæpkɪn/",
+    "translation": "салфетка",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1230",
+    "word": "jar",
+    "transcription": "/dʒɑɹ/",
+    "translation": "банка",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1231",
+    "word": "tin",
+    "transcription": "/tɪn/",
+    "translation": "жестяная банка",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1232",
+    "word": "pack",
+    "transcription": "/pæk/",
+    "translation": "упаковка",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1233",
+    "word": "packet",
+    "transcription": "/ˈpækɪt/",
+    "translation": "пакетик",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1234",
+    "word": "handful",
+    "transcription": "/ˈhændˌfʊl/",
+    "translation": "горсть",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1235",
+    "word": "teaspoonful",
+    "transcription": "/ˈtiˌspunfəl/",
+    "translation": "полная чайная ложка",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1236",
+    "word": "steam",
+    "transcription": "/stim/",
+    "translation": "готовить на пару",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1237",
+    "word": "roast",
+    "transcription": "/ɹoʊst/",
+    "translation": "запекать",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1238",
+    "word": "grate",
+    "transcription": "/ɡɹeɪt/",
+    "translation": "натирать на тёрке",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1239",
+    "word": "stir",
+    "transcription": "/stɝ/",
+    "translation": "размешивать",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1240",
+    "word": "drain",
+    "transcription": "/dɹeɪn/",
+    "translation": "сливать воду",
+    "theme": "Кухня",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1241",
+    "word": "accommodation",
+    "transcription": "/əˌkɑməˈdeɪʃən/",
+    "translation": "жильё для поездки",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1242",
+    "word": "destination",
+    "transcription": "/ˌdɛstəˈneɪʃən/",
+    "translation": "пункт назначения",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1243",
+    "word": "luggage rack",
+    "transcription": "/ˈlʌɡɪdʒ ɹæk/",
+    "translation": "полка для багажа",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1244",
+    "word": "seat belt",
+    "transcription": "/ˈsit bɛlt/",
+    "translation": "ремень безопасности",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1245",
+    "word": "aisle seat",
+    "transcription": "/ˈaɪl sit/",
+    "translation": "место у прохода",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1246",
+    "word": "window seat",
+    "transcription": "/ˈwɪndoʊ sit/",
+    "translation": "место у окна",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1247",
+    "word": "direct flight",
+    "transcription": "/dɪˌɹɛkt ˈflaɪt/",
+    "translation": "прямой рейс",
+    "theme": "Поездки",
+    "emoji": "",
+    "example": "Is there a direct flight from here?"
+  },
+  {
+    "id": "ef-1248",
+    "word": "connection",
+    "transcription": "/kəˈnɛkʃən/",
+    "translation": "пересадка",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1249",
+    "word": "passport control",
+    "transcription": "/pæˌspɔɹt kənˈtɹoʊl/",
+    "translation": "паспортный контроль",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1250",
+    "word": "security check",
+    "transcription": "/sɪˌkjʊɹəti ˈtʃɛk/",
+    "translation": "досмотр",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1251",
+    "word": "gate number",
+    "transcription": "/ˈɡeɪt ˌnʌmbɚ/",
+    "translation": "номер выхода на посадку",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1252",
+    "word": "lost property",
+    "transcription": "/lɔst ˈpɹɑpɚti/",
+    "translation": "потерянные вещи",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1253",
+    "word": "ticket machine",
+    "transcription": "/ˈtɪkɪt məˌʃin/",
+    "translation": "билетный автомат",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1254",
+    "word": "return ticket",
+    "transcription": "/ɹɪˌtɝn ˈtɪkɪt/",
+    "translation": "билет туда и обратно",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1255",
+    "word": "rush hour",
+    "transcription": "/ˈɹʌʃ ˌaʊɚ/",
+    "translation": "час пик",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1256",
+    "word": "crosswalk",
+    "transcription": "/ˈkɹɑˌswɑk/",
+    "translation": "пешеходный переход",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1257",
+    "word": "intersection",
+    "transcription": "/ˌɪntɚˈsɛkʃən/",
+    "translation": "перекрёсток",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1258",
+    "word": "roundabout",
+    "transcription": "/ˈɹaʊndəˌbaʊt/",
+    "translation": "круговой перекрёсток",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1259",
+    "word": "roadwork",
+    "transcription": "/ˈɹoʊdwɝk/",
+    "translation": "дорожные работы",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1260",
+    "word": "give way",
+    "transcription": "/ɡɪv ˈweɪ/",
+    "translation": "уступить дорогу",
+    "theme": "Поездки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1261",
+    "word": "steering wheel",
+    "transcription": "/ˈstɪɹɪŋ wil/",
+    "translation": "руль",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1262",
+    "word": "dashboard",
+    "transcription": "/ˈdæʃˌbɔɹd/",
+    "translation": "приборная панель",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1263",
+    "word": "bumper",
+    "transcription": "/ˈbʌmpɚ/",
+    "translation": "бампер",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1264",
+    "word": "trunk",
+    "transcription": "/tɹʌŋk/",
+    "translation": "багажник",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1265",
+    "word": "windshield",
+    "transcription": "/ˈwɪndˌʃild/",
+    "translation": "лобовое стекло",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1266",
+    "word": "headlight",
+    "transcription": "/ˈhɛdˌlaɪt/",
+    "translation": "передняя фара",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1267",
+    "word": "wiper",
+    "transcription": "/ˈwaɪpɚ/",
+    "translation": "стеклоочиститель",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1268",
+    "word": "tire",
+    "transcription": "/ˈtaɪɚ/",
+    "translation": "шина",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1269",
+    "word": "flat tire",
+    "transcription": "/flæt ˈtaɪɚ/",
+    "translation": "спущенная шина",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1270",
+    "word": "spare tire",
+    "transcription": "/spɛɹ ˈtaɪɚ/",
+    "translation": "запасная шина",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1271",
+    "word": "gear",
+    "transcription": "/ɡɪɹ/",
+    "translation": "передача",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1272",
+    "word": "clutch",
+    "transcription": "/klʌtʃ/",
+    "translation": "сцепление",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1273",
+    "word": "pedal",
+    "transcription": "/ˈpɛdəl/",
+    "translation": "педаль",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1274",
+    "word": "rear-view mirror",
+    "transcription": "/ɹɪɹ vju ˈmɪɹɚ/",
+    "translation": "зеркало заднего вида",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1275",
+    "word": "fuel tank",
+    "transcription": "/ˈfjuəl tæŋk/",
+    "translation": "топливный бак",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1276",
+    "word": "mechanic",
+    "transcription": "/məˈkænɪk/",
+    "translation": "автомеханик",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1277",
+    "word": "break down",
+    "transcription": "/bɹeɪk ˈdaʊn/",
+    "translation": "ломаться",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1278",
+    "word": "pull over",
+    "transcription": "/pʊl ˈoʊvɚ/",
+    "translation": "съезжать к обочине и останавливаться",
+    "theme": "Автомобили",
+    "emoji": "",
+    "example": "Please pull over somewhere safe."
+  },
+  {
+    "id": "ef-1279",
+    "word": "reverse",
+    "transcription": "/ɹɪˈvɝs/",
+    "translation": "двигаться задним ходом",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1280",
+    "word": "overtake",
+    "transcription": "/ˈoʊvɚˌteɪk/",
+    "translation": "обгонять",
+    "theme": "Автомобили",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1281",
+    "word": "trail",
+    "transcription": "/tɹeɪl/",
+    "translation": "маршрут для пешей прогулки",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1282",
+    "word": "waterfall pool",
+    "transcription": "/wɔtɚˌfɔl ˈpul/",
+    "translation": "водоём у водопада",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1283",
+    "word": "pond life",
+    "transcription": "/ˈpɑnd laɪf/",
+    "translation": "животный мир пруда",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1284",
+    "word": "wildlife",
+    "transcription": "/ˈwaɪldˌlaɪf/",
+    "translation": "дикая природа",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1285",
+    "word": "landscape",
+    "transcription": "/ˈlændˌskeɪp/",
+    "translation": "пейзаж",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1286",
+    "word": "countryside",
+    "transcription": "/ˈkʌntɹiˌsaɪd/",
+    "translation": "сельская местность",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1287",
+    "word": "hillside",
+    "transcription": "/ˈhɪlˌsaɪd/",
+    "translation": "склон холма",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1288",
+    "word": "shore",
+    "transcription": "/ʃɔɹ/",
+    "translation": "берег водоёма",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1289",
+    "word": "sand dune",
+    "transcription": "/ˈsænd dun/",
+    "translation": "песчаная дюна",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1290",
+    "word": "log",
+    "transcription": "/lɔɡ/",
+    "translation": "бревно",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1291",
+    "word": "twig",
+    "transcription": "/twɪɡ/",
+    "translation": "тонкая веточка",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1292",
+    "word": "bark",
+    "transcription": "/bɑɹk/",
+    "translation": "кора дерева",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1293",
+    "word": "bush",
+    "transcription": "/bʊʃ/",
+    "translation": "куст",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1294",
+    "word": "oak",
+    "transcription": "/oʊk/",
+    "translation": "дуб",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1295",
+    "word": "pine",
+    "transcription": "/paɪn/",
+    "translation": "сосна",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1296",
+    "word": "acorn",
+    "transcription": "/ˈeɪkɔɹn/",
+    "translation": "жёлудь",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1297",
+    "word": "moss",
+    "transcription": "/mɔs/",
+    "translation": "мох",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1298",
+    "word": "mushroom cap",
+    "transcription": "/ˈmʌʃɹum kæp/",
+    "translation": "шляпка гриба",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1299",
+    "word": "footprint",
+    "transcription": "/ˈfʊtˌpɹɪnt/",
+    "translation": "след ноги",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1300",
+    "word": "outdoors",
+    "transcription": "/ˌaʊtˈdɔɹz/",
+    "translation": "на открытом воздухе",
+    "theme": "На природе",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1301",
+    "word": "forecast",
+    "transcription": "/ˈfɔɹˌkæst/",
+    "translation": "прогноз погоды",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1302",
+    "word": "temperature",
+    "transcription": "/ˈtɛmpɹətʃɚ/",
+    "translation": "температура",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1303",
+    "word": "degree Celsius",
+    "transcription": "/dɪˌɡɹi ˈsɛlsiəs/",
+    "translation": "градус Цельсия",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1304",
+    "word": "heat",
+    "transcription": "/hit/",
+    "translation": "жара",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1305",
+    "word": "sunshine",
+    "transcription": "/ˈsʌnˌʃaɪn/",
+    "translation": "солнечный свет",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1306",
+    "word": "shade",
+    "transcription": "/ʃeɪd/",
+    "translation": "тень",
+    "theme": "Погода",
+    "emoji": "",
+    "example": "Let's sit in the shade."
+  },
+  {
+    "id": "ef-1307",
+    "word": "breeze",
+    "transcription": "/bɹiz/",
+    "translation": "лёгкий ветерок",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1308",
+    "word": "fog",
+    "transcription": "/fɔɡ/",
+    "translation": "туман",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1309",
+    "word": "hail",
+    "transcription": "/heɪl/",
+    "translation": "град",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1310",
+    "word": "frost",
+    "transcription": "/fɹɔst/",
+    "translation": "заморозки",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1311",
+    "word": "shower of rain",
+    "transcription": "/ˌʃaʊɚ ʌv ˈɹeɪn/",
+    "translation": "кратковременный дождь",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1312",
+    "word": "rainbow",
+    "transcription": "/ˈɹeɪnˌboʊ/",
+    "translation": "радуга",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1313",
+    "word": "humid",
+    "transcription": "/ˈhjumɪd/",
+    "translation": "влажный",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1314",
+    "word": "dry",
+    "transcription": "/dɹaɪ/",
+    "translation": "сухой",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1315",
+    "word": "wet",
+    "transcription": "/wɛt/",
+    "translation": "мокрый",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1316",
+    "word": "mild",
+    "transcription": "/maɪld/",
+    "translation": "мягкий о погоде",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1317",
+    "word": "stormy",
+    "transcription": "/ˈstɔɹmi/",
+    "translation": "грозовой",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1318",
+    "word": "slippery",
+    "transcription": "/ˈslɪpɚi/",
+    "translation": "скользкий",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1319",
+    "word": "freeze",
+    "transcription": "/fɹiz/",
+    "translation": "замерзать",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1320",
+    "word": "melt",
+    "transcription": "/mɛlt/",
+    "translation": "таять",
+    "theme": "Погода",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1321",
+    "word": "sleeve",
+    "transcription": "/sliv/",
+    "translation": "рукав",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1322",
+    "word": "collar",
+    "transcription": "/ˈkɑlɚ/",
+    "translation": "воротник",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1323",
+    "word": "zipper",
+    "transcription": "/ˈzɪpɚ/",
+    "translation": "молния на одежде",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1324",
+    "word": "lace",
+    "transcription": "/leɪs/",
+    "translation": "шнурок",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1325",
+    "word": "heel",
+    "transcription": "/hil/",
+    "translation": "каблук",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1326",
+    "word": "sole",
+    "transcription": "/soʊl/",
+    "translation": "подошва",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1327",
+    "word": "fabric",
+    "transcription": "/ˈfæbɹɪk/",
+    "translation": "ткань",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1328",
+    "word": "cotton",
+    "transcription": "/ˈkɑtən/",
+    "translation": "хлопок",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1329",
+    "word": "wool",
+    "transcription": "/wʊl/",
+    "translation": "шерсть",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1330",
+    "word": "leather",
+    "transcription": "/ˈlɛðɚ/",
+    "translation": "кожа как материал",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1331",
+    "word": "pattern",
+    "transcription": "/ˈpætɚn/",
+    "translation": "узор",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1332",
+    "word": "plain",
+    "transcription": "/pleɪn/",
+    "translation": "однотонный",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1333",
+    "word": "striped",
+    "transcription": "/stɹaɪpt/",
+    "translation": "полосатый",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1334",
+    "word": "matching",
+    "transcription": "/ˈmætʃɪŋ/",
+    "translation": "подходящий по цвету или стилю",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1335",
+    "word": "fitting room",
+    "transcription": "/ˈfɪtɪŋ ɹum/",
+    "translation": "примерочная",
+    "theme": "Одежда и покупки",
+    "emoji": "",
+    "example": "The fitting room is next to the counter."
+  },
+  {
+    "id": "ef-1336",
+    "word": "label",
+    "transcription": "/ˈleɪbəl/",
+    "translation": "этикетка",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1337",
+    "word": "price tag",
+    "transcription": "/ˈpɹaɪs tæɡ/",
+    "translation": "ценник",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1338",
+    "word": "shopping cart",
+    "transcription": "/ˈʃɑpɪŋ kɑɹt/",
+    "translation": "тележка для покупок",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1339",
+    "word": "run a sale",
+    "transcription": "/ɹʌn ə ˈseɪl/",
+    "translation": "проводить распродажу",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1340",
+    "word": "in stock",
+    "transcription": "/ɪn ˈstɑk/",
+    "translation": "в наличии",
+    "theme": "Одежда и покупки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1341",
+    "word": "sign in",
+    "transcription": "/saɪn ˈɪn/",
+    "translation": "войти в аккаунт",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1342",
+    "word": "sign out",
+    "transcription": "/saɪn ˈaʊt/",
+    "translation": "выйти из аккаунта",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1343",
+    "word": "sign up",
+    "transcription": "/saɪn ˈʌp/",
+    "translation": "зарегистрироваться",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1344",
+    "word": "username",
+    "transcription": "/ˈjuzɚˌneɪm/",
+    "translation": "имя пользователя",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1345",
+    "word": "settings",
+    "transcription": "/ˈsɛtɪŋz/",
+    "translation": "настройки",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1346",
+    "word": "profile",
+    "transcription": "/ˈpɹoʊˌfaɪl/",
+    "translation": "профиль",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1347",
+    "word": "notification",
+    "transcription": "/ˌnoʊtəfəˈkeɪʃən/",
+    "translation": "уведомление",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1348",
+    "word": "backup",
+    "transcription": "/ˈbæˌkʌp/",
+    "translation": "резервная копия",
+    "theme": "Цифровые привычки",
+    "emoji": "",
+    "example": "Make a backup before you delete the files."
+  },
+  {
+    "id": "ef-1349",
+    "word": "restore",
+    "transcription": "/ɹɪˈstɔɹ/",
+    "translation": "восстанавливать",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1350",
+    "word": "delete",
+    "transcription": "/dɪˈlit/",
+    "translation": "удалять",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1351",
+    "word": "edit",
+    "transcription": "/ˈɛdət/",
+    "translation": "редактировать",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1352",
+    "word": "paste",
+    "transcription": "/peɪst/",
+    "translation": "вставлять скопированное",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1353",
+    "word": "screenshot",
+    "transcription": "/ˈskɹinˌʃɑt/",
+    "translation": "снимок экрана",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1354",
+    "word": "swipe",
+    "transcription": "/swaɪp/",
+    "translation": "проводить пальцем по экрану",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1355",
+    "word": "scroll",
+    "transcription": "/skɹoʊl/",
+    "translation": "прокручивать",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1356",
+    "word": "zoom in",
+    "transcription": "/zum ˈɪn/",
+    "translation": "приближать",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1357",
+    "word": "mute",
+    "transcription": "/mjut/",
+    "translation": "отключать звук",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1358",
+    "word": "volume",
+    "transcription": "/ˈvɑljum/",
+    "translation": "громкость",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1359",
+    "word": "offline",
+    "transcription": "/ˈɔˌflaɪn/",
+    "translation": "без подключения к интернету",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1360",
+    "word": "wireless",
+    "transcription": "/ˈwaɪɹlɪs/",
+    "translation": "беспроводной",
+    "theme": "Цифровые привычки",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1361",
+    "word": "warm up",
+    "transcription": "/wɔɹm ˈʌp/",
+    "translation": "разминаться",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1362",
+    "word": "stretch",
+    "transcription": "/stɹɛtʃ/",
+    "translation": "растягиваться",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1363",
+    "word": "workout",
+    "transcription": "/ˈwɝˌkaʊt/",
+    "translation": "тренировка",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1364",
+    "word": "track",
+    "transcription": "/tɹæk/",
+    "translation": "беговая дорожка",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1365",
+    "word": "court",
+    "transcription": "/kɔɹt/",
+    "translation": "спортивная площадка",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1366",
+    "word": "racket",
+    "transcription": "/ˈɹækɪt/",
+    "translation": "ракетка",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1367",
+    "word": "net",
+    "transcription": "/nɛt/",
+    "translation": "сетка",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1368",
+    "word": "whistle",
+    "transcription": "/ˈwɪsəl/",
+    "translation": "свисток",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1369",
+    "word": "referee",
+    "transcription": "/ˌɹɛfɚˈi/",
+    "translation": "судья матча",
+    "theme": "Спорт",
+    "emoji": "",
+    "example": "The referee stopped the match."
+  },
+  {
+    "id": "ef-1370",
+    "word": "goalkeeper",
+    "transcription": "/ˈɡoʊlˌkipɚ/",
+    "translation": "вратарь",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1371",
+    "word": "tournament",
+    "transcription": "/ˈtʊɹnəmənt/",
+    "translation": "турнир",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1372",
+    "word": "champion",
+    "transcription": "/ˈtʃæmpiən/",
+    "translation": "чемпион",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1373",
+    "word": "fan",
+    "transcription": "/fæn/",
+    "translation": "болельщик",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1374",
+    "word": "coach",
+    "transcription": "/koʊtʃ/",
+    "translation": "тренер",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1375",
+    "word": "teammate",
+    "transcription": "/ˈtiˌmeɪt/",
+    "translation": "член команды",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1376",
+    "word": "lap",
+    "transcription": "/læp/",
+    "translation": "круг на дистанции",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1377",
+    "word": "tied game",
+    "transcription": "/taɪd ˈɡeɪm/",
+    "translation": "игра с равным счётом",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1378",
+    "word": "rulebook",
+    "transcription": "/ˈɹulˌbʊk/",
+    "translation": "сборник правил",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1379",
+    "word": "miss a shot",
+    "transcription": "/mɪs ə ˈʃɑt/",
+    "translation": "промахнуться",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1380",
+    "word": "keep score",
+    "transcription": "/kip ˈskɔɹ/",
+    "translation": "вести счёт",
+    "theme": "Спорт",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1381",
+    "word": "drawing",
+    "transcription": "/ˈdɹɔɪŋ/",
+    "translation": "рисунок",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1382",
+    "word": "painting",
+    "transcription": "/ˈpeɪntɪŋ/",
+    "translation": "картина",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1383",
+    "word": "sketch",
+    "transcription": "/skɛtʃ/",
+    "translation": "набросок",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1384",
+    "word": "portrait",
+    "transcription": "/ˈpɔɹtɹət/",
+    "translation": "портрет",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1385",
+    "word": "exhibition",
+    "transcription": "/ˌɛksəˈbɪʃən/",
+    "translation": "выставка",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1386",
+    "word": "gallery",
+    "transcription": "/ˈɡælɚi/",
+    "translation": "галерея",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1387",
+    "word": "stage",
+    "transcription": "/steɪdʒ/",
+    "translation": "сцена",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1388",
+    "word": "audience",
+    "transcription": "/ˈɔdiəns/",
+    "translation": "зрители",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1389",
+    "word": "rehearsal",
+    "transcription": "/ɹɪˈhɝsəl/",
+    "translation": "репетиция",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1390",
+    "word": "performance",
+    "transcription": "/pɚˈfɔɹməns/",
+    "translation": "выступление",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1391",
+    "word": "instrument",
+    "transcription": "/ˈɪnstɹəmənt/",
+    "translation": "музыкальный инструмент",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1392",
+    "word": "guitar",
+    "transcription": "/ɡɪˈtɑɹ/",
+    "translation": "гитара",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1393",
+    "word": "piano",
+    "transcription": "/piˈænoʊ/",
+    "translation": "фортепиано",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1394",
+    "word": "violin",
+    "transcription": "/vaɪəˈlɪn/",
+    "translation": "скрипка",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1395",
+    "word": "drum",
+    "transcription": "/dɹʌm/",
+    "translation": "барабан",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1396",
+    "word": "tune",
+    "transcription": "/tun/",
+    "translation": "мелодия",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1397",
+    "word": "beat",
+    "transcription": "/bit/",
+    "translation": "ритм",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1398",
+    "word": "lyrics",
+    "transcription": "/ˈlɪɹɪks/",
+    "translation": "текст песни",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1399",
+    "word": "character",
+    "transcription": "/ˈkɛɹɪktɚ/",
+    "translation": "персонаж",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1400",
+    "word": "plot",
+    "transcription": "/plɑt/",
+    "translation": "сюжет",
+    "theme": "Искусство и музыка",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1401",
+    "word": "weekend",
+    "transcription": "/ˈwiˌkɛnd/",
+    "translation": "выходные",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1402",
+    "word": "weekday",
+    "transcription": "/ˈwikˌdeɪ/",
+    "translation": "будний день",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1403",
+    "word": "midnight",
+    "transcription": "/ˈmɪdˌnaɪt/",
+    "translation": "полночь",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1404",
+    "word": "noon",
+    "transcription": "/nun/",
+    "translation": "полдень",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1405",
+    "word": "dawn",
+    "transcription": "/dɔn/",
+    "translation": "рассвет",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1406",
+    "word": "sunrise",
+    "transcription": "/ˈsʌnˌɹaɪz/",
+    "translation": "восход солнца",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1407",
+    "word": "sunset",
+    "transcription": "/ˈsʌnˌsɛt/",
+    "translation": "закат",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1408",
+    "word": "semester",
+    "transcription": "/səˈmɛstɚ/",
+    "translation": "семестр",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1409",
+    "word": "period",
+    "transcription": "/ˈpɪɹiəd/",
+    "translation": "период времени",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1410",
+    "word": "moment",
+    "transcription": "/ˈmoʊmənt/",
+    "translation": "мгновение",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1411",
+    "word": "in a while",
+    "transcription": "/ɪn ə ˈwaɪl/",
+    "translation": "через некоторое время",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1412",
+    "word": "at once",
+    "transcription": "/æt ˈwʌns/",
+    "translation": "сразу",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1413",
+    "word": "as soon as",
+    "transcription": "/æz ˈsun æz/",
+    "translation": "как только",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1414",
+    "word": "sooner or later",
+    "transcription": "/ˌsunɚ ɚ ˈleɪtɚ/",
+    "translation": "рано или поздно",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1415",
+    "word": "from time to time",
+    "transcription": "/fɹʌm taɪm tə ˈtaɪm/",
+    "translation": "время от времени",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1416",
+    "word": "all day",
+    "transcription": "/ɔl ˈdeɪ/",
+    "translation": "весь день",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1417",
+    "word": "every other day",
+    "transcription": "/ˌɛvɹi ˌʌðɚ ˈdeɪ/",
+    "translation": "через день",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1418",
+    "word": "set a date",
+    "transcription": "/sɛt ə ˈdeɪt/",
+    "translation": "назначить дату",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1419",
+    "word": "put off",
+    "transcription": "/pʊt ˈɔf/",
+    "translation": "откладывать",
+    "theme": "Время и планы",
+    "emoji": "",
+    "example": "Can we put off the meeting until Tuesday?"
+  },
+  {
+    "id": "ef-1420",
+    "word": "make time",
+    "transcription": "/meɪk ˈtaɪm/",
+    "translation": "выкраивать время",
+    "theme": "Время и планы",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1421",
+    "word": "amount",
+    "transcription": "/əˈmaʊnt/",
+    "translation": "количество",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1422",
+    "word": "half",
+    "transcription": "/hæf/",
+    "translation": "половина",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1423",
+    "word": "quarter",
+    "transcription": "/ˈkwɔɹtɚ/",
+    "translation": "четверть",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1424",
+    "word": "pair",
+    "transcription": "/pɛɹ/",
+    "translation": "пара предметов",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1425",
+    "word": "dozen",
+    "transcription": "/ˈdʌzən/",
+    "translation": "дюжина",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1426",
+    "word": "measure",
+    "transcription": "/ˈmɛʒɚ/",
+    "translation": "измерять",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1427",
+    "word": "weight",
+    "transcription": "/weɪt/",
+    "translation": "вес",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1428",
+    "word": "length",
+    "transcription": "/lɛŋkθ/",
+    "translation": "длина",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1429",
+    "word": "height",
+    "transcription": "/haɪt/",
+    "translation": "высота",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1430",
+    "word": "width",
+    "transcription": "/wɪdθ/",
+    "translation": "ширина",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1431",
+    "word": "distance",
+    "transcription": "/ˈdɪstəns/",
+    "translation": "расстояние",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1432",
+    "word": "area",
+    "transcription": "/ˈɛɹiə/",
+    "translation": "площадь",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1433",
+    "word": "shape",
+    "transcription": "/ʃeɪp/",
+    "translation": "форма",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1434",
+    "word": "circle",
+    "transcription": "/ˈsɝkəl/",
+    "translation": "круг",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1435",
+    "word": "triangle",
+    "transcription": "/ˈtɹaɪˌæŋɡəl/",
+    "translation": "треугольник",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1436",
+    "word": "rectangle",
+    "transcription": "/ˈɹɛktæŋɡəl/",
+    "translation": "прямоугольник",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1437",
+    "word": "straight",
+    "transcription": "/stɹeɪt/",
+    "translation": "прямой",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1438",
+    "word": "curved",
+    "transcription": "/kɝvd/",
+    "translation": "изогнутый",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1439",
+    "word": "narrow",
+    "transcription": "/ˈnɛɹoʊ/",
+    "translation": "узкий",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1440",
+    "word": "wide",
+    "transcription": "/waɪd/",
+    "translation": "широкий",
+    "theme": "Количество и форма",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1441",
+    "word": "smooth",
+    "transcription": "/smuð/",
+    "translation": "гладкий",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1442",
+    "word": "rough",
+    "transcription": "/ɹʌf/",
+    "translation": "шероховатый",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1443",
+    "word": "sharp",
+    "transcription": "/ʃɑɹp/",
+    "translation": "острый о лезвии",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1444",
+    "word": "dull",
+    "transcription": "/dʌl/",
+    "translation": "тупой о лезвии",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1445",
+    "word": "thick",
+    "transcription": "/θɪk/",
+    "translation": "толстый",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1446",
+    "word": "thin",
+    "transcription": "/θɪn/",
+    "translation": "тонкий",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1447",
+    "word": "deep",
+    "transcription": "/dip/",
+    "translation": "глубокий",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1448",
+    "word": "shallow",
+    "transcription": "/ˈʃæloʊ/",
+    "translation": "мелкий о водоёме",
+    "theme": "Описание",
+    "emoji": "",
+    "example": "The water is shallow near the shore."
+  },
+  {
+    "id": "ef-1449",
+    "word": "bright",
+    "transcription": "/bɹaɪt/",
+    "translation": "яркий",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1450",
+    "word": "pale",
+    "transcription": "/peɪl/",
+    "translation": "бледный",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1451",
+    "word": "shiny",
+    "transcription": "/ˈʃaɪni/",
+    "translation": "блестящий",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1452",
+    "word": "sticky",
+    "transcription": "/ˈstɪki/",
+    "translation": "липкий",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1453",
+    "word": "solid",
+    "transcription": "/ˈsɑləd/",
+    "translation": "твёрдый",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1454",
+    "word": "flat",
+    "transcription": "/flæt/",
+    "translation": "плоский",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1455",
+    "word": "steep",
+    "transcription": "/stip/",
+    "translation": "крутой о склоне",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1456",
+    "word": "level surface",
+    "transcription": "/ˌlɛvəl ˈsɝfəs/",
+    "translation": "ровная поверхность",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1457",
+    "word": "crowded",
+    "transcription": "/ˈkɹaʊdɪd/",
+    "translation": "переполненный людьми",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1458",
+    "word": "convenient",
+    "transcription": "/kənˈvinjənt/",
+    "translation": "удобный",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1459",
+    "word": "comfortable",
+    "transcription": "/ˈkʌmfɚtəbəl/",
+    "translation": "комфортный",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1460",
+    "word": "gentle",
+    "transcription": "/ˈdʒɛntəl/",
+    "translation": "мягкий в обращении",
+    "theme": "Описание",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1461",
+    "word": "shake",
+    "transcription": "/ʃeɪk/",
+    "translation": "трясти",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1462",
+    "word": "bend",
+    "transcription": "/bɛnd/",
+    "translation": "сгибать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1463",
+    "word": "fold",
+    "transcription": "/foʊld/",
+    "translation": "складывать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1464",
+    "word": "tear",
+    "transcription": "/tɛɹ/",
+    "translation": "рвать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1465",
+    "word": "squeeze",
+    "transcription": "/skwiz/",
+    "translation": "сжимать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1466",
+    "word": "press",
+    "transcription": "/pɹɛs/",
+    "translation": "нажимать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1467",
+    "word": "lift up",
+    "transcription": "/lɪft ˈʌp/",
+    "translation": "поднимать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1468",
+    "word": "drag",
+    "transcription": "/dɹæɡ/",
+    "translation": "тащить",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1469",
+    "word": "roll",
+    "transcription": "/ɹoʊl/",
+    "translation": "катить",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1470",
+    "word": "slide down",
+    "transcription": "/slaɪd ˈdaʊn/",
+    "translation": "соскальзывать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1471",
+    "word": "tie",
+    "transcription": "/taɪ/",
+    "translation": "завязывать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1472",
+    "word": "untie",
+    "transcription": "/ənˈtaɪ/",
+    "translation": "развязывать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1473",
+    "word": "stick",
+    "transcription": "/stɪk/",
+    "translation": "приклеивать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1474",
+    "word": "hang",
+    "transcription": "/hæŋ/",
+    "translation": "вешать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1475",
+    "word": "shake hands",
+    "transcription": "/ʃeɪk ˈhændz/",
+    "translation": "пожимать руки",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1476",
+    "word": "knock",
+    "transcription": "/nɑk/",
+    "translation": "стучать в дверь",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1477",
+    "word": "wipe",
+    "transcription": "/waɪp/",
+    "translation": "вытирать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1478",
+    "word": "rinse",
+    "transcription": "/ɹɪns/",
+    "translation": "ополаскивать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1479",
+    "word": "spill",
+    "transcription": "/spɪl/",
+    "translation": "проливать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1480",
+    "word": "soak",
+    "transcription": "/soʊk/",
+    "translation": "замачивать",
+    "theme": "Повседневные действия",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1481",
+    "word": "kindness",
+    "transcription": "/ˈkaɪndnəs/",
+    "translation": "доброта",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1482",
+    "word": "trust",
+    "transcription": "/tɹʌst/",
+    "translation": "доверять",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1483",
+    "word": "respect",
+    "transcription": "/ɹɪˈspɛkt/",
+    "translation": "уважать",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1484",
+    "word": "support",
+    "transcription": "/səˈpɔɹt/",
+    "translation": "поддерживать",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1485",
+    "word": "encourage",
+    "transcription": "/ɪnˈkɝədʒ/",
+    "translation": "ободрять",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1486",
+    "word": "cheer up",
+    "transcription": "/tʃɪɹ ˈʌp/",
+    "translation": "подбадривать",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1487",
+    "word": "celebrate",
+    "transcription": "/ˈsɛləˌbɹeɪt/",
+    "translation": "праздновать",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1488",
+    "word": "congratulate",
+    "transcription": "/kənˈɡɹætʃəˌleɪt/",
+    "translation": "поздравлять",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1489",
+    "word": "apologize",
+    "transcription": "/əˈpɑləˌdʒaɪz/",
+    "translation": "извиняться",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1490",
+    "word": "forgive",
+    "transcription": "/fɚˈɡɪv/",
+    "translation": "прощать",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1491",
+    "word": "thank",
+    "transcription": "/θæŋk/",
+    "translation": "благодарить",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1492",
+    "word": "greet",
+    "transcription": "/ɡɹit/",
+    "translation": "приветствовать",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1493",
+    "word": "bother",
+    "transcription": "/ˈbɑðɚ/",
+    "translation": "беспокоить кого-либо",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1494",
+    "word": "argue",
+    "transcription": "/ˈɑɹɡju/",
+    "translation": "спорить",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1495",
+    "word": "explain yourself",
+    "transcription": "/ɪkˌspleɪn jɚˈsɛlf/",
+    "translation": "объяснить своё поведение",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1496",
+    "word": "interrupt someone",
+    "transcription": "/ˌɪntɚˈʌpt sʌmˌwʌn/",
+    "translation": "перебивать кого-либо",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1497",
+    "word": "take turns",
+    "transcription": "/teɪk ˈtɝnz/",
+    "translation": "делать по очереди",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1498",
+    "word": "look after",
+    "transcription": "/lʊk ˈæftɚ/",
+    "translation": "присматривать за",
+    "theme": "Люди и взаимодействие",
+    "emoji": "",
+    "example": "Can you look after my dog this weekend?"
+  },
+  {
+    "id": "ef-1499",
+    "word": "get along",
+    "transcription": "/ɡɛt əˈlɔŋ/",
+    "translation": "ладить",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
+  },
+  {
+    "id": "ef-1500",
+    "word": "get to know",
+    "transcription": "/ɡɛt tə ˈnoʊ/",
+    "translation": "знакомиться поближе",
+    "theme": "Люди и взаимодействие",
+    "emoji": ""
   }
 ]
