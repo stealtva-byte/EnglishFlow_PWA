@@ -13,6 +13,9 @@ const CELEBRATED_STAGES_KEY = `${STORAGE_NAMESPACE}.celebratedStages.v1`;
 const DAY_MS = 24 * 60 * 60 * 1000;
 const STAGE_TARGETS = [300, 600, 1000, 1500];
 const NOVICE_HINT_WORD_LIMIT = 200;
+const SHORT_REVIEW_GAP = 7;
+const SHORT_REVIEW_LIMIT = 4;
+const SHORT_REVIEW_MISS_LIMIT = 3;
 // Key by card ID so examples always match the sense taught by that card.
 const SPEECH_CONTEXTS = new Map([
   ["time-009", "Wait a minute."],
@@ -917,6 +920,45 @@ function reviewDue(progress) {
   return Number.isFinite(reviewedAt) ? reviewedAt + days * DAY_MS : 0;
 }
 
+function getShortReviews() {
+  const saved = state.progress.shortReviews;
+  const validTurn = (value) => Number.isSafeInteger(value) && value >= 0;
+  if (!saved || !validTurn(saved.turn) || !Array.isArray(saved.cards)) {
+    return { turn: 0, retryAt: 0, cards: [] };
+  }
+  const ids = new Set();
+  const cards = [];
+  for (const card of saved.cards) {
+    if (!card || typeof card.id !== "string" || ids.has(card.id) ||
+        !validTurn(card.due) || card.due > saved.turn + SHORT_REVIEW_GAP ||
+        !hasReviewed(state.progress.words[card.id])) continue;
+    cards.push({ id: card.id, due: card.due, misses: validTurn(card.misses) ? card.misses : 0 });
+    ids.add(card.id);
+    if (cards.length >= SHORT_REVIEW_LIMIT) break;
+  }
+  return {
+    turn: saved.turn,
+    retryAt: validTurn(saved.retryAt) && saved.retryAt <= saved.turn + 1 ? saved.retryAt : 0,
+    cards,
+  };
+}
+
+function updateShortReviews(id, known, progress) {
+  const queue = getShortReviews();
+  const previous = queue.cards.find((card) => card.id === id);
+  queue.cards = queue.cards.filter((card) => card.id !== id);
+  queue.turn += 1;
+  if (previous) queue.retryAt = queue.turn + 1;
+  const misses = (previous?.misses || 0) + (previous && !known ? 1 : 0);
+  // An item repeatedly missed in the short queue returns to the ordinary rotation.
+  if ((!known || (previous && progress.correct <= progress.mistakes)) &&
+      misses < SHORT_REVIEW_MISS_LIMIT && queue.cards.length < SHORT_REVIEW_LIMIT) {
+    queue.cards.push({ id, due: queue.turn + SHORT_REVIEW_GAP, misses });
+  }
+  if (queue.cards.length) state.progress.shortReviews = queue;
+  else delete state.progress.shortReviews;
+}
+
 function chooseNextWord(now = Date.parse(getTodayKey())) {
   if (!state.words.length) return;
 
@@ -924,12 +966,17 @@ function chooseNextWord(now = Date.parse(getTodayKey())) {
   const target = STAGE_TARGETS[stage];
   const nextTarget = STAGE_TARGETS[stage + 1] || target;
   const recent = new Set(state.recentCards);
+  const short = getShortReviews();
+  const pending = new Map(short.cards.map(({ id, due }) => [id, due]));
   const unseen = [];
   const preview = [];
   const reviewed = [];
+  const retries = [];
   state.words.forEach((word, index) => {
     const progress = state.progress.words[word.id];
-    if (hasReviewed(progress)) {
+    if (pending.has(word.id)) {
+      retries.push({ index, due: pending.get(word.id) });
+    } else if (hasReviewed(progress)) {
       reviewed.push({ index, progress, due: reviewDue(progress) });
     } else if (index < target) {
       unseen.push(index);
@@ -946,13 +993,17 @@ function chooseNextWord(now = Date.parse(getTodayKey())) {
   const due = reviewOrder[0]?.due <= now ? reviewOrder[0] : null;
   const newTurn = !reviewed.length || state.cardTurn % 3 === 0;
   const nextReview = due || reviewOrder[state.cardTurn % (reviewOrder.length || 1)];
-  const next = freshOutsideRecent.length && (newTurn || !due)
+  // A ready short review may bypass the long rotation; ordinary picks cannot take it early.
+  const ready = short.turn >= short.retryAt
+    ? retries.filter(({ due }) => due <= short.turn).sort((a, b) => a.due - b.due)[0] : null;
+  const next = ready?.index ?? (freshOutsideRecent.length && (newTurn || !due)
     ? freshOutsideRecent[Math.floor(Math.random() * Math.min(freshOutsideRecent.length, 20))]
-    : nextReview?.index ?? fresh[0] ?? state.recentCards[0] ?? 0;
+    : nextReview?.index ?? fresh[0] ?? reviewed.find(({ index }) => index !== state.currentIndex)?.index ??
+      retries.find(({ index }) => index !== state.currentIndex)?.index ?? state.currentIndex);
   state.currentIndex = next;
   state.recentCards.push(next);
   if (state.recentCards.length > Math.min(24, state.words.length - 1)) state.recentCards.shift();
-  state.cardTurn += 1;
+  if (!ready) state.cardTurn += 1;
   state.translationVisible = false;
 }
 
@@ -1117,6 +1168,7 @@ function reviewCurrentWord(known) {
   wordProgress.lastReviewed = today;
 
   state.progress.words[word.id] = wordProgress;
+  updateShortReviews(word.id, known, wordProgress);
   state.progress.xp += known ? 5 : 3;
   state.progress.totalReviews += 1;
   state.progress.daily[today] = (state.progress.daily[today] || 0) + 1;
