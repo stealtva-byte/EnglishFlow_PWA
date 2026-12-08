@@ -14,7 +14,7 @@
     <link rel="shortcut icon" href="favicon.ico?v=22" type="image/png" />
     <link rel="icon" href="icons/favicon-32.png?v=22" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=21" />
-    <link rel="stylesheet" href="style.css?v=31" />
+    <link rel="stylesheet" href="style.css?v=33" />
   </head>
   <body>
     <div class="splash-screen" id="splashScreen" aria-hidden="true">
@@ -222,17 +222,18 @@
                   <h3 id="wordText">Loading</h3>
                   <p class="transcription" id="wordTranscription">...</p>
                 </div>
-                <button class="icon-button" id="speakButton" type="button" title="Озвучить слово">
+                <button class="icon-button" id="speakButton" type="button" title="Озвучить слово" aria-label="Озвучить слово">
                   ▶
                 </button>
               </div>
 
-              <div class="association" id="wordEmoji" aria-hidden="true">◯</div>
+              <div class="association" id="wordEmoji" aria-hidden="true" hidden></div>
 
               <div class="translation-box" id="translationBox">
                 <p>Перевод скрыт</p>
                 <strong id="translationText">Нажми «Показать перевод»</strong>
                 <p id="wordExample" hidden></p>
+                <button class="ghost-button example-speech" id="speakExampleButton" type="button" hidden>Озвучить пример</button>
               </div>
 
               <div class="card-actions">
@@ -327,6 +328,7 @@
               <div class="quiz-actions">
                 <button class="primary-button" id="nextQuizButton" type="button">Следующий вопрос</button>
                 <button class="ghost-button" id="speakQuizButton" type="button">Озвучить слово</button>
+                <button class="ghost-button" id="speakQuizExampleButton" type="button" hidden>Озвучить пример</button>
               </div>
             </article>
 
@@ -579,6 +581,6 @@
     </div>
 
     <script src="config.js?v=20"></script>
-    <script src="app.js?v=32"></script>
+    <script src="app.js?v=33"></script>
   </body>
 </html>

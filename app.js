@@ -314,6 +314,7 @@ const els = {
   viewTitle: document.getElementById("viewTitle"),
   wordText: document.getElementById("wordText"),
   wordExample: document.getElementById("wordExample"),
+  speakExampleButton: document.getElementById("speakExampleButton"),
   wordTranscription: document.getElementById("wordTranscription"),
   wordEmoji: document.getElementById("wordEmoji"),
   cardTheme: document.getElementById("cardTheme"),
@@ -350,6 +351,7 @@ const els = {
   quizStreak: document.getElementById("quizStreak"),
   nextQuizButton: document.getElementById("nextQuizButton"),
   speakQuizButton: document.getElementById("speakQuizButton"),
+  speakQuizExampleButton: document.getElementById("speakQuizExampleButton"),
   sentenceTranslation: document.getElementById("sentenceTranslation"),
   sentenceBuild: document.getElementById("sentenceBuild"),
   sentenceBank: document.getElementById("sentenceBank"),
@@ -445,6 +447,7 @@ async function init() {
   document.body.classList.add("home-active");
   bindNavigation();
   bindCardActions();
+  observeCardHeading();
   bindVoiceControls();
   bindHintControls();
   bindQuizControls();
@@ -525,6 +528,7 @@ function bindCardActions() {
   els.knownButton.addEventListener("click", () => reviewCurrentWord(true));
   els.unknownButton.addEventListener("click", () => reviewCurrentWord(false));
   els.speakButton.addEventListener("click", speakCurrentWord);
+  els.speakExampleButton.addEventListener("click", speakCurrentExample);
 }
 
 function bindVoiceControls() {
@@ -565,6 +569,7 @@ function bindQuizControls() {
   });
 
   els.speakQuizButton.addEventListener("click", speakCurrentQuiz);
+  els.speakQuizExampleButton.addEventListener("click", speakCurrentQuizExample);
 }
 
 function bindSentenceControls() {
@@ -705,6 +710,7 @@ function setView(viewName) {
   els.profilePopover.hidden = true;
   els.avatarButton.setAttribute("aria-expanded", "false");
   els.viewTitle.textContent = viewTitles[viewName] || "EnglishFlow";
+  if (viewName === "cards") fitCardHeading();
   renderStats();
 }
 
@@ -1015,33 +1021,87 @@ function renderCard() {
   const word = currentWord();
   if (!word) return;
 
-  els.wordText.textContent = word.word;
+  renderCardHeading(word.word);
   els.wordTranscription.textContent = word.transcription;
-  const speechContext = SPEECH_CONTEXTS.get(word.id);
-  els.speakButton.title = speechContext ? "Озвучить в контексте" : "Озвучить слово";
-  els.speakButton.setAttribute("aria-label", els.speakButton.title);
-  if (shouldShowWordHint()) {
-    const visual = visualFor(word);
-    els.wordEmoji.textContent = visual;
-    els.wordEmoji.classList.remove("hint-hidden");
-    els.wordEmoji.classList.toggle("no-visual", !visual);
-  } else {
-    els.wordEmoji.textContent = "👁";
-    els.wordEmoji.classList.add("hint-hidden");
-    els.wordEmoji.classList.remove("no-visual");
-  }
+  fitCardHeading();
+  const visual = visualFor(word);
+  els.wordEmoji.hidden = !visual;
+  const showVisual = Boolean(visual && shouldShowWordHint());
+  els.wordEmoji.textContent = showVisual ? visual : visual ? "👁" : "";
+  els.wordEmoji.classList.toggle("hint-hidden", Boolean(visual && !showVisual));
+  els.wordEmoji.closest?.(".word-card")?.classList.toggle("no-card-visual", !visual);
   els.cardTheme.textContent = word.theme;
 
   els.translationText.textContent = state.translationVisible
     ? word.translation
     : "Нажми «Показать перевод»";
-  const example = speechContext || word.example;
+  const example = exampleFor(word);
   els.wordExample.textContent = state.translationVisible ? example || "" : "";
   els.wordExample.hidden = !state.translationVisible || !example;
+  els.speakExampleButton.hidden = els.wordExample.hidden;
   els.translationBox.querySelector("p").textContent = state.translationVisible
     ? "Перевод"
     : "Перевод скрыт";
   els.revealButton.textContent = state.translationVisible ? "Перевод открыт" : "Показать перевод";
+}
+
+function renderCardHeading(text) {
+  const title = els.wordText;
+  if (!title.replaceChildren) {
+    title.textContent = text;
+    return;
+  }
+  title.replaceChildren(...text.split(/(\s+)/).map((token) => {
+    if (/^\s*$/.test(token)) return document.createTextNode(token);
+    const word = document.createElement("span");
+    word.textContent = token;
+    return word;
+  }));
+}
+
+// Keep entire words together, using the actual font and text column width.
+function fitCardHeading() {
+  const title = els.wordText;
+  if (!title.parentElement || !title.clientWidth) return;
+  title.style.removeProperty("font-size");
+  const width = title.clientWidth;
+  const style = window.getComputedStyle(title);
+  const preferred = parseFloat(style.fontSize);
+  const canvas = fitCardHeading.canvas ||= document.createElement("canvas");
+  const ctx = canvas.getContext("2d");
+  if (!ctx || !preferred) return;
+  const words = title.textContent.trim().split(/\s+/);
+  const widestAt = (size) => {
+    ctx.font = `${style.fontStyle} ${style.fontWeight} ${size}px ${style.fontFamily}`;
+    return Math.max(...words.map((word) => ctx.measureText(word).width));
+  };
+  if (widestAt(preferred) <= width - 2) return;
+  let low = 1;
+  let high = preferred;
+  while (high - low > 0.25) {
+    const mid = (low + high) / 2;
+    if (widestAt(mid) <= width - 2) low = mid;
+    else high = mid;
+  }
+  title.style.fontSize = `${low.toFixed(2)}px`;
+}
+
+function observeCardHeading() {
+  const column = els.wordText.parentElement;
+  if (!column) return;
+  if ("ResizeObserver" in window) {
+    let lastWidth = -1;
+    const observer = new ResizeObserver(([entry]) => {
+      const width = entry.contentRect.width;
+      if (width === lastWidth) return;
+      lastWidth = width;
+      window.requestAnimationFrame(fitCardHeading);
+    });
+    observer.observe(column);
+  } else {
+    window.addEventListener("resize", fitCardHeading);
+  }
+  document.fonts?.ready.then(fitCardHeading);
 }
 
 function shouldShowWordHint() {
@@ -1185,25 +1245,32 @@ function reviewCurrentWord(known) {
   renderStats();
 }
 
+function exampleFor(item) {
+  return item ? SPEECH_CONTEXTS.get(item.id) || item.example || "" : "";
+}
+
 function speakCurrentWord() {
   const word = currentWord();
-  if (!word) return;
-  speakText(SPEECH_CONTEXTS.get(word.id) || word.word);
+  if (word) speakText(word.word);
+}
+
+function speakCurrentExample() {
+  const example = exampleFor(currentWord());
+  if (state.translationVisible && example) speakText(example);
 }
 
 function speakCurrentQuiz() {
   const quiz = state.currentQuiz;
-  if (!quiz) return;
-  const context = SPEECH_CONTEXTS.get(quiz.id);
-  if (context && !state.quizAnswered) return;
-  speakText(context || quiz.word);
+  if (quiz) speakText(quiz.word);
+}
+
+function speakCurrentQuizExample() {
+  const example = exampleFor(state.currentQuiz);
+  if (state.quizAnswered && example) speakText(example);
 }
 
 function renderQuizSpeech() {
-  const hasContext = SPEECH_CONTEXTS.has(state.currentQuiz?.id);
-  els.speakQuizButton.disabled = hasContext && !state.quizAnswered;
-  els.speakQuizButton.textContent = hasContext ? "Озвучить пример" : "Озвучить слово";
-  els.speakQuizButton.title = els.speakQuizButton.disabled ? "Доступно после ответа" : "";
+  els.speakQuizExampleButton.hidden = !state.quizAnswered || !exampleFor(state.currentQuiz);
 }
 
 function speakText(text) {

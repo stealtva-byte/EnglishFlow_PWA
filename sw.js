@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "englishflow-v";
-const CACHE_VERSION = 32;
+const CACHE_VERSION = 33;
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 const QA_SCOPE = "";
 if (QA_SCOPE && new URL(self.registration.scope).pathname !== QA_SCOPE) {
@@ -8,8 +8,8 @@ if (QA_SCOPE && new URL(self.registration.scope).pathname !== QA_SCOPE) {
 const ASSETS = [
   "./",
   "./index.html",
-  "./style.css?v=31",
-  "./app.js?v=32",
+  "./style.css?v=33",
+  "./app.js?v=33",
   "./config.js?v=20",
   "./manifest.json",
   "./data/words.json",

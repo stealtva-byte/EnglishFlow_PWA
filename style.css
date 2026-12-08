@@ -600,9 +600,22 @@ button:active {
   gap: 16px;
 }
 
+.card-top > div {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
 .word-card h3 {
   font-size: clamp(3.1rem, 9vw, 7rem);
-  line-height: 0.96;
+  line-height: 1.02;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+
+#wordText > span {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 .transcription {
@@ -640,6 +653,31 @@ button:active {
   border-radius: 8px;
 }
 
+.association[hidden],
+#speakExampleButton[hidden],
+#speakQuizExampleButton[hidden] {
+  display: none;
+}
+
+.association.hint-hidden {
+  min-height: 56px;
+  margin: 16px 0;
+  font-size: 1.5rem;
+}
+
+.word-card.no-card-visual {
+  min-height: auto;
+}
+
+.word-card.no-card-visual .translation-box {
+  margin-top: 20px;
+}
+
+.example-speech {
+  margin-top: 10px;
+  min-height: 44px;
+}
+
 .translation-box {
   min-height: 104px;
   padding: 20px;
@@ -662,7 +700,6 @@ button:active {
   overflow-wrap: anywhere;
 }
 
-#wordText,
 #quizWord,
 .quiz-option,
 .blank-option {
@@ -874,8 +911,7 @@ button:active {
   border-radius: 8px;
 }
 
-.quiz-emoji.no-visual,
-.association.no-visual {
+.quiz-emoji.no-visual {
   color: transparent;
   background: #ffffff;
 }
