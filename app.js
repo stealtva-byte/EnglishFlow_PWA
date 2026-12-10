@@ -710,7 +710,8 @@ function setView(viewName) {
   els.profilePopover.hidden = true;
   els.avatarButton.setAttribute("aria-expanded", "false");
   els.viewTitle.textContent = viewTitles[viewName] || "EnglishFlow";
-  if (viewName === "cards") fitCardHeading();
+  if (viewName === "cards") fitCardHeading(els.wordText);
+  if (viewName === "games") fitCardHeading(els.quizWord);
   renderStats();
 }
 
@@ -1021,9 +1022,9 @@ function renderCard() {
   const word = currentWord();
   if (!word) return;
 
-  renderCardHeading(word.word);
+  renderCardHeading(els.wordText, word.word);
   els.wordTranscription.textContent = word.transcription;
-  fitCardHeading();
+  fitCardHeading(els.wordText);
   const visual = visualFor(word);
   els.wordEmoji.hidden = !visual;
   const showVisual = Boolean(visual && shouldShowWordHint());
@@ -1045,8 +1046,7 @@ function renderCard() {
   els.revealButton.textContent = state.translationVisible ? "Перевод открыт" : "Показать перевод";
 }
 
-function renderCardHeading(text) {
-  const title = els.wordText;
+function renderCardHeading(title, text) {
   if (!title.replaceChildren) {
     title.textContent = text;
     return;
@@ -1059,49 +1059,42 @@ function renderCardHeading(text) {
   }));
 }
 
-// Keep entire words together, using the actual font and text column width.
-function fitCardHeading() {
-  const title = els.wordText;
-  if (!title.parentElement || !title.clientWidth) return;
+// Keep each word intact using its rendered width, including Safari font metrics.
+function fitCardHeading(title) {
   title.style.removeProperty("font-size");
   const width = title.clientWidth;
-  const style = window.getComputedStyle(title);
-  const preferred = parseFloat(style.fontSize);
-  const canvas = fitCardHeading.canvas ||= document.createElement("canvas");
-  const ctx = canvas.getContext("2d");
-  if (!ctx || !preferred) return;
-  const words = title.textContent.trim().split(/\s+/);
-  const widestAt = (size) => {
-    ctx.font = `${style.fontStyle} ${style.fontWeight} ${size}px ${style.fontFamily}`;
-    return Math.max(...words.map((word) => ctx.measureText(word).width));
-  };
-  if (widestAt(preferred) <= width - 2) return;
+  if (!width || !title.children.length) return;
+  const preferred = parseFloat(window.getComputedStyle(title).fontSize);
+  if (!preferred) return;
+  const fits = () => [...title.children].every((word) => word.getBoundingClientRect().width <= width - 2);
+  if (fits()) return;
   let low = 1;
   let high = preferred;
   while (high - low > 0.25) {
     const mid = (low + high) / 2;
-    if (widestAt(mid) <= width - 2) low = mid;
+    title.style.fontSize = `${mid}px`;
+    if (fits()) low = mid;
     else high = mid;
   }
   title.style.fontSize = `${low.toFixed(2)}px`;
 }
 
 function observeCardHeading() {
-  const column = els.wordText.parentElement;
-  if (!column) return;
+  const titles = [els.wordText, els.quizWord];
   if ("ResizeObserver" in window) {
-    let lastWidth = -1;
-    const observer = new ResizeObserver(([entry]) => {
-      const width = entry.contentRect.width;
-      if (width === lastWidth) return;
-      lastWidth = width;
-      window.requestAnimationFrame(fitCardHeading);
+    const lastWidths = new WeakMap();
+    const observer = new ResizeObserver((entries) => {
+      for (const { target, contentRect } of entries) {
+        if (lastWidths.get(target) === contentRect.width) continue;
+        lastWidths.set(target, contentRect.width);
+        window.requestAnimationFrame(() => fitCardHeading(target));
+      }
     });
-    observer.observe(column);
+    titles.forEach((title) => observer.observe(title));
   } else {
-    window.addEventListener("resize", fitCardHeading);
+    window.addEventListener("resize", () => titles.forEach(fitCardHeading));
   }
-  document.fonts?.ready.then(fitCardHeading);
+  document.fonts?.ready.then(() => titles.forEach(fitCardHeading));
 }
 
 function shouldShowWordHint() {
@@ -1698,10 +1691,11 @@ function renderQuiz() {
   if (!state.currentQuiz) return;
   const options = buildQuizOptions(state.currentQuiz);
   const quizVisual = shouldShowWordHint() ? visualFor(state.currentQuiz) : "";
-  els.quizWord.textContent = state.currentQuiz.word;
+  renderCardHeading(els.quizWord, state.currentQuiz.word);
   els.quizTheme.textContent = state.currentQuiz.theme;
   els.quizEmoji.textContent = quizVisual;
   els.quizEmoji.classList.toggle("no-visual", !quizVisual);
+  fitCardHeading(els.quizWord);
   setFeedback(els.quizFeedback, "Выбери правильный перевод.");
   renderAnswerOptions(els.quizOptions, "quiz-option", "answer", options, handleQuizAnswer);
 
