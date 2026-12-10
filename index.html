@@ -14,7 +14,7 @@
     <link rel="shortcut icon" href="favicon.ico?v=22" type="image/png" />
     <link rel="icon" href="icons/favicon-32.png?v=22" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=21" />
-    <link rel="stylesheet" href="style.css?v=35" />
+    <link rel="stylesheet" href="style.css?v=36" />
   </head>
   <body>
     <div class="splash-screen" id="splashScreen" aria-hidden="true">
@@ -470,12 +470,13 @@
       </main>
     </div>
 
+    <div class="mobile-nav-bed" aria-hidden="true"></div>
     <nav class="mobile-nav" aria-label="Мобильная навигация">
-      <button class="nav-item active" data-view="home" type="button">Домой</button>
-      <button class="nav-item" data-view="cards" type="button">Учить</button>
-      <button class="nav-item" data-view="games" type="button">Игры</button>
-      <button class="nav-item" data-view="dialogues" type="button">Диалоги</button>
-      <button class="nav-item" data-view="progress" type="button">Прогресс</button>
+      <button class="nav-item active" data-view="home" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10.67 3.34a2 2 0 0 1 2.66 0l7.35 6.55a1.27 1.27 0 0 1-.85 2.22h-.93v6.1a2.1 2.1 0 0 1-2.1 2.1H14.6v-4.1a1 1 0 0 0-1-1h-3.2a1 1 0 0 0-1 1v4.1H7.2a2.1 2.1 0 0 1-2.1-2.1v-6.1h-.93a1.27 1.27 0 0 1-.85-2.22z"/></svg><span class="nav-label">Домой</span></button>
+      <button class="nav-item" data-view="cards" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 9.5 12 5l9.2 4.5-9.2 4.4-9.2-4.4Zm4 2v4.6c2.8 2.7 7.6 2.7 10.4 0v-4.6m4-2v5"/></svg><span class="nav-label">Учить</span></button>
+      <button class="nav-item" data-view="games" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7.1 6.6h9.8c1.9 0 3.3 1.3 3.8 3.3l1 4.8c.6 2.8-1.6 4.2-3.4 2.6l-2.3-2H8l-2.3 2c-1.8 1.6-4 .2-3.4-2.6l1-4.8c.5-2 1.9-3.3 3.8-3.3Zm-.5 4.1h4m-2-2v4"/><circle cx="15.9" cy="10.9" r="1" fill="currentColor" stroke="none"/><circle cx="18.2" cy="12.8" r="1" fill="currentColor" stroke="none"/></svg><span class="nav-label">Игры</span></button>
+      <button class="nav-item" data-view="dialogues" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M9.7 4.7c4 0 7 2.4 7 5.3s-3 5.3-7 5.3c-.8 0-1.5-.1-2.2-.3l-3.4 1.6.7-2.8c-1.3-1-2-2.3-2-3.8 0-2.9 3-5.3 6.9-5.3Z"/><path d="M18.8 8.5c1.7.9 2.7 2.4 2.7 4.2 0 1.5-.8 2.8-2 3.8l.6 2.7-3.2-1.5c-.6.2-1.3.2-2 .2-1.1 0-2.2-.2-3.1-.6"/></svg><span class="nav-label">Диалоги</span></button>
+      <button class="nav-item" data-view="progress" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18.5v-4.4m7 4.4V9.8m7 8.7V5.3" stroke-width="3.3"/></svg><span class="nav-label">Прогресс</span></button>
     </nav>
 
     <div class="stage-celebration" id="stageCelebration" hidden>
