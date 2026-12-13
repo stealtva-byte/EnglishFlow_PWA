@@ -11,3 +11,5 @@ config.local.js
 tmp/
 temp/
 
+
+/words-src/node_modules

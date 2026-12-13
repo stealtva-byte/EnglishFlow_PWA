@@ -446,6 +446,7 @@ document.addEventListener("DOMContentLoaded", init);
 async function init() {
   document.body.classList.add("home-active");
   bindNavigation();
+  bindPersonalWords();
   bindCardActions();
   observeCardHeading();
   bindVoiceControls();
@@ -461,6 +462,8 @@ async function init() {
   bindHomeControls();
   bindProfileMenu();
   bindProfileModal();
+  applyTheme();
+  window.matchMedia?.("(prefers-color-scheme: dark)").addEventListener?.("change", applyTheme);
   await loadData();
   applyTheme();
   setupVoices();
@@ -514,9 +517,121 @@ async function loadData() {
 }
 
 function bindNavigation() {
-  document.querySelectorAll(".nav-item[data-view]").forEach((button) => {
-    button.addEventListener("click", () => setView(button.dataset.view));
+  const menu = document.getElementById("efMenu");
+  const opener = document.getElementById("efMenuOpen");
+  opener.addEventListener("click", () => menu.showModal());
+  document.getElementById("efMenuClose").addEventListener("click", () => menu.close());
+  menu.addEventListener("click", (event) => {
+    if (event.target === menu) menu.close();
   });
+  document.getElementById("efMenuSettings").addEventListener("click", () => {
+    menu.close();
+    openProfileModal("theme");
+  });
+  document.getElementById("heroStageButton").addEventListener("click", () => {
+    const details = document.getElementById("efStages");
+    details.focus({ preventScroll: true });
+    details.scrollIntoView({ block: "start" });
+  });
+  document.querySelectorAll(".nav-item[data-view]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const wasOpen = menu.open;
+      if (wasOpen) menu.close();
+      setView(button.dataset.view);
+      if (wasOpen) {
+        window.scrollTo(0, 0);
+        els.viewTitle.focus({ preventScroll: true });
+      }
+    });
+  });
+}
+
+const cardDictionary = { pending: null, requestId: 0, states: new Map() };
+
+function renderCardDictionary(word = currentWord()) {
+  const button = document.getElementById("cardDictionaryButton");
+  const status = document.getElementById("cardDictionaryStatus");
+  const access = document.getElementById("cardDictionaryAccess");
+  const result = cardDictionary.states.get(word?.id);
+  const saving = cardDictionary.pending?.wordId === word?.id && !!word;
+  const saved = result === "saved" || result === "duplicate";
+  button.disabled = !word || !!cardDictionary.pending || saved;
+  button.dataset.saved = String(saved);
+  const label = saved ? "Уже в «Моих словах»" : "Добавить в «Мои слова»";
+  button.setAttribute("aria-label", label);
+  button.title = label;
+  const notices = { saved:"Слово и перевод сохранены", duplicate:"Эта пара уже есть в словаре", access:"Сначала войди в «Мои слова» или выбери локальный режим", error:"Не удалось сохранить. Попробуй ещё раз" };
+  status.textContent = saving ? "Сохраняю…" : notices[result] || "";
+  status.hidden = !status.textContent;
+  access.hidden = result !== "access";
+}
+
+function bindPersonalWords() {
+  const menu = document.getElementById("efMenu");
+  const frame = document.getElementById("efWordsFrame");
+  const labels = { words: "Мои слова", training: "Тренировка", add: "Добавить слово", stats: "Статистика словаря", settings: "Настройки словаря" };
+  let section = "words";
+  let ready = false;
+  const sendPending = () => {
+    const pending = cardDictionary.pending;
+    if (!ready || !pending || pending.sent) return;
+    pending.sent = true;
+    frame.contentWindow.postMessage({type:"englishflow:words:save-card", requestId:pending.requestId, english:pending.english, russian:pending.russian}, location.origin);
+  };
+  document.getElementById("cardDictionaryButton").addEventListener("click", () => {
+    const word = currentWord();
+    if (!word || cardDictionary.pending) return;
+    const requestId = ++cardDictionary.requestId;
+    const timer = setTimeout(() => {
+      if (cardDictionary.pending?.requestId !== requestId) return;
+      cardDictionary.pending = null;
+      cardDictionary.states.set(word.id, "error");
+      renderCardDictionary();
+    }, 14000);
+    cardDictionary.pending = {requestId, wordId:word.id, english:word.word, russian:word.translation, timer, sent:false};
+    renderCardDictionary(word);
+    if (!frame.hasAttribute("src")) frame.src = "words/index.html";
+    sendPending();
+  });
+  const send = () => frame.contentWindow.postMessage({ type: "englishflow:words:navigate", section }, location.origin);
+  document.querySelectorAll("[data-words-section]").forEach((button) => {
+    button.addEventListener("click", () => {
+      section = button.dataset.wordsSection;
+      if (menu.open) menu.close();
+      if (!els.profileModal.hidden) closeProfileModal();
+      setView("myWords");
+      els.viewTitle.textContent = labels[section];
+      document.querySelectorAll(".nav-item[data-words-section]").forEach(item => {
+        if(item.dataset.wordsSection === section) item.setAttribute("aria-current", "page");
+      });
+      if (!frame.hasAttribute("src")) frame.src = "words/index.html?view=" + encodeURIComponent(section);
+      else if (ready) send();
+      window.scrollTo(0, 0);
+    });
+  });
+  window.addEventListener("message", (event) => {
+    if (event.origin !== location.origin || event.source !== frame.contentWindow) return;
+    if (event.data?.type === "englishflow:words:ready") { ready = true; send(); sendPending(); }
+    const pending = cardDictionary.pending;
+    if (pending && event.data?.type === "englishflow:words:save-card-result" && event.data.requestId === pending.requestId &&
+        ["saved", "duplicate", "access", "error"].includes(event.data.result)) {
+      clearTimeout(pending.timer);
+      cardDictionary.pending = null;
+      cardDictionary.states.set(pending.wordId, event.data.result);
+      renderCardDictionary();
+    }
+    if (event.data?.type === "englishflow:words:theme" && ["light", "dark", "system"].includes(event.data.theme)) {
+      state.appSettings.themeMode = event.data.theme === "system" ? "auto" : event.data.theme;
+      saveAppSettings();
+      saveCurrentProfile();
+      applyTheme();
+    }
+    if (event.data?.type === "englishflow:words:count" && Number.isSafeInteger(event.data.count) && event.data.count >= 0)
+      document.getElementById("efWordsCount").textContent = "Слов в словаре: " + event.data.count;
+  });
+  const deepLink = new URLSearchParams(location.search).get("words");
+  if (Object.hasOwn(labels, deepLink ?? ""))
+    document.querySelector(`[data-words-section="${deepLink}"]`).click();
 }
 
 function bindCardActions() {
@@ -704,9 +819,14 @@ function setView(viewName) {
   document.querySelectorAll(".view").forEach((view) => view.classList.remove("active"));
   document.getElementById(`${viewName}View`).classList.add("active");
   document.querySelectorAll(".nav-item[data-view]").forEach((button) => {
-    button.classList.toggle("active", button.dataset.view === viewName);
+    const current = button.dataset.view === viewName;
+    button.classList.toggle("active", current);
+    if (current) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
   });
+  document.querySelectorAll(".nav-item[data-words-section]").forEach(item => item.removeAttribute("aria-current"));
   document.body.classList.toggle("home-active", viewName === "home");
+  document.body.classList.toggle("words-active", viewName === "myWords");
   els.profilePopover.hidden = true;
   els.avatarButton.setAttribute("aria-expanded", "false");
   els.viewTitle.textContent = viewTitles[viewName] || "EnglishFlow";
@@ -1044,6 +1164,7 @@ function renderCard() {
     ? "Перевод"
     : "Перевод скрыт";
   els.revealButton.textContent = state.translationVisible ? "Перевод открыт" : "Показать перевод";
+  renderCardDictionary(word);
 }
 
 function renderCardHeading(title, text) {
@@ -1185,6 +1306,7 @@ function applyTheme() {
   const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
   const isDark = mode === "dark" || (mode === "auto" && prefersDark);
   document.body.classList.toggle("dark-theme", isDark);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#1D1530" : "#F3EEFC");
 }
 
 function renderHintControls() {
@@ -1500,7 +1622,7 @@ function renderStats() {
   els.weakWords.textContent = weak;
   els.totalReviewed.textContent = state.progress.totalReviews;
   els.heroLevel.textContent = `Уровень ${level}`;
-  els.heroXp.textContent = `${state.progress.xp} XP`;
+  els.heroXp.textContent = `${state.progress.xp.toLocaleString("ru-RU")} XP`;
   els.heroStreak.textContent = state.progress.streak;
   els.heroDaily.textContent = `${todayCount}/10`;
   els.heroKnown.textContent = known;
@@ -1579,8 +1701,13 @@ function renderVocabularyStage(known) {
   els.stageTitle.textContent = currentStage.title;
   els.stageText.textContent = currentStage.text;
   els.heroStageTitle.textContent = currentStage.title;
+  document.getElementById("heroStageIcon").setAttribute("href", ["#ef-tent", "#ef-plane", "#ef-chat", "#ef-rocket"][currentStage.number - 1]);
+  document.getElementById("homeHeading").textContent = ["Начнём учиться!", "Продолжим учиться?", "Пора заговорить!", "Английский без границ!"][currentStage.number - 1];
+  const heroPercent = Math.min(100, Math.round(100 * known / currentStage.target));
+  document.getElementById("heroStagePercent").textContent = `${heroPercent}%`;
+  document.getElementById("heroStageBar").style.width = `${heroPercent}%`;
   els.heroStageWords.textContent = `${known} / ${currentStage.target} слов`;
-  els.stageWordCount.textContent = `${known} / ${currentStage.target} слов`;
+  els.stageWordCount.textContent = `${Math.min(stageSpan, stageKnown)} / ${stageSpan} слов на этапе`;
   els.stagePercent.textContent = `${stagePercent}%`;
   els.stageProgressBar.style.width = `${stagePercent}%`;
   els.stageRemaining.textContent = remaining
@@ -2366,7 +2493,6 @@ function registerServiceWorker() {
 function hideSplashScreen() {
   if (!els.splashScreen) return;
   els.splashScreen.classList.add("hide");
-  window.setTimeout(() => {
-    els.splashScreen.hidden = true;
-  }, 520);
+  els.splashScreen.setAttribute("inert", "");
+  window.setTimeout(() => { els.splashScreen.hidden = true; }, 135);
 }

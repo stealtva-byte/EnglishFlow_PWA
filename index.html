@@ -8,30 +8,33 @@
       name="description"
       content="EnglishFlow is a personal PWA for learning practical English from A0 to A2."
     />
-    <title>EnglishFlow PWA</title>
-    <link rel="manifest" href="manifest.json" />
-    <link rel="icon" href="favicon.ico?v=22" sizes="32x32" type="image/png" />
-    <link rel="shortcut icon" href="favicon.ico?v=22" type="image/png" />
-    <link rel="icon" href="icons/favicon-32.png?v=22" sizes="32x32" type="image/png" />
-    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=21" />
-    <link rel="stylesheet" href="style.css?v=37" />
+    <title>EnglishFlow</title>
+    <meta property="og:title" content="EnglishFlow" />
+    <meta property="og:description" content="Короткие занятия английским и личный словарь." />
+    <meta property="og:image" content="https://stealtva-byte.github.io/EnglishFlow_PWA/icons/brand/englishflow-og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href="manifest.json?v=brand-1" />
+    <link rel="icon" href="icons/brand/favicon.svg" sizes="any" type="image/svg+xml" />
+    <link rel="icon" href="icons/brand/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="icons/brand/favicon-16.png" sizes="16x16" type="image/png" />
+    <link rel="shortcut icon" href="favicon.ico?v=brand-1" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="icons/brand/apple-touch-icon.png" sizes="180x180" />
+    <link rel="stylesheet" href="style.css?v=41" />
   </head>
   <body>
+    <svg class="ef-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="ef-menu-glyph" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="ef-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5-10-5Zm4 2v6c3 3 9 3 12 0v-6m4-2v7"/></symbol><symbol id="ef-tent" viewBox="0 0 24 24"><path d="m2 19 10-15 10 15H2Zm7 0 3-7 3 7"/></symbol><symbol id="ef-plane" viewBox="0 0 24 24"><path d="M21 3c-1-1-3-.5-4 1l-4 4-8-2-2 2 7 4-3 3-3-1-2 2 4 2 2 4 2-2-1-3 3-3 4 7 2-2-2-8 4-4c1-1 2-3 1-4Z"/></symbol><symbol id="ef-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-9 8H8l-5 3 1-6a8 8 0 1 1 17-5Z"/><path d="M8 11h.1m3.9 0h.1m3.9 0h.1"/></symbol><symbol id="ef-rocket" viewBox="0 0 24 24"><path d="M8 16c-1-1-1-3 0-5 3-5 7-7 13-8-1 6-3 10-8 13-2 1-4 1-5 0ZM8 10H5l-3 4 5 1m7 1-1 6 4-3v-4M7 18l-3 3m12-11h.1"/></symbol><symbol id="ef-star" viewBox="0 0 24 24"><path d="m12 2 3 3 4 1 1 4 2 2-2 3-1 4-4 1-3 2-3-2-4-1-1-4-2-3 2-2 1-4 4-1 3-3Z"/><path d="m12 7 1.5 3 3.5.5-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L7 10.5l3.5-.5L12 7Z"/></symbol><symbol id="ef-flame" viewBox="0 0 24 24"><path d="M12 2c2 6-3 7-2 11 2 0 4-2 5-5 4 3 5 7 3 11-2 4-9 4-12 0-3-5 0-9 6-17Z"/></symbol><symbol id="ef-goal" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="m11 13 9-9m-4 0h4v4"/></symbol><symbol id="ef-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1v15"/></symbol><symbol id="ef-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol><symbol id="ef-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.1"/></symbol><symbol id="ef-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m9 3 6 0 1 3 3 1 2 5-2 5-3 1-1 3H9l-1-3-3-1-2-5 2-5 3-1 1-3Z"/></symbol><symbol id="ef-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol><symbol id="ef-training" viewBox="0 0 24 24"><path d="M7 4h10M7 20h10M12 4v4l-4 4 4 4v4m0-12 4 4-4 4"/></symbol><symbol id="ef-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8m-4-4h8"/></symbol><symbol id="ef-chart" viewBox="0 0 24 24"><path d="M4 20v-6m5 6V9m5 11v-8m5 8V5M2 9l7-5 5 3 6-5"/></symbol></svg>
     <div class="splash-screen" id="splashScreen" aria-hidden="true">
       <div class="splash-mark">
-        <img src="icons/icon-192.png" alt="" />
-        <strong>EnglishFlow</strong>
+        <span class="ef-brand-lockup" role="img" aria-label="EnglishFlow"><img class="ef-brand-light" src="icons/brand/vertical-light.svg" alt="" /><img class="ef-brand-dark" src="icons/brand/vertical-dark.svg" alt="" /></span>
       </div>
     </div>
 
     <div class="app-shell">
       <aside class="sidebar" aria-label="Основная навигация">
         <div class="brand">
-          <img class="brand-mark" src="icons/icon-192.png" alt="" aria-hidden="true" />
-          <div>
-            <p class="eyebrow">A0 to A2</p>
-            <h1>EnglishFlow</h1>
-          </div>
+          <span class="ef-brand-lockup" role="img" aria-label="EnglishFlow"><img class="ef-brand-light" src="icons/brand/horizontal-light.svg" alt="" /><img class="ef-brand-dark" src="icons/brand/horizontal-dark.svg" alt="" /></span>
         </div>
 
         <div class="sidebar-panel">
@@ -63,6 +66,7 @@
             <span aria-hidden="true">▦</span>
             Прогресс
           </button>
+          <p class="ef-side-label">Мои слова</p><button class="nav-item" type="button" data-words-section="words"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-book"/></svg><span class="nav-label">Словарь</span></button><button class="nav-item" type="button" data-words-section="training"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-training"/></svg><span class="nav-label">Тренировка</span></button><button class="nav-item" type="button" data-words-section="add"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-plus"/></svg><span class="nav-label">Добавить слово</span></button><button class="nav-item" type="button" data-words-section="stats"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-chart"/></svg><span class="nav-label">Статистика</span></button>
         </nav>
 
         <div class="sidebar-footer">
@@ -73,9 +77,13 @@
 
       <main class="main">
         <header class="topbar">
+          <div class="ef-mobile-brand">
+            <button type="button" class="ef-menu-button" id="efMenuOpen" aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="efMenu"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-menu-glyph"/></svg></button>
+            <span class="ef-brand-lockup" role="img" aria-label="EnglishFlow"><img class="ef-brand-light" src="icons/brand/horizontal-light.svg" alt="" /><img class="ef-brand-dark" src="icons/brand/horizontal-dark.svg" alt="" /></span>
+          </div>
           <div>
             <p class="eyebrow">EnglishFlow</p>
-            <h2 id="viewTitle">Главная</h2>
+            <h2 id="viewTitle" tabindex="-1">Главная</h2>
           </div>
           <div class="profile-menu">
             <button class="avatar-button" id="avatarButton" type="button" aria-expanded="false" aria-label="Открыть настройки">
@@ -107,52 +115,43 @@
         </header>
 
         <section class="view active" id="homeView" aria-labelledby="homeHeading">
-          <section class="home-hero" aria-label="Главный прогресс">
-            <div class="hero-copy">
-              <div class="hero-brand">
-                <img src="icons/icon-192.png" alt="" aria-hidden="true" />
-                <span>EnglishFlow</span>
-              </div>
-              <p class="eyebrow">Сегодня</p>
-              <h3>Учись короткими сессиями и следи, как растёт запас слов.</h3>
-              <div class="level-progress">
-                <div class="level-progress-head">
-                  <span id="heroLevel">Уровень 1</span>
-                  <strong id="heroXp">0 XP</strong>
-                </div>
-                <div class="progress-track" aria-hidden="true">
-                  <span id="levelProgressBar"></span>
-                </div>
-                <p id="nextLevelText">До следующего уровня: 100 XP</p>
-              </div>
-              <div class="hero-stage-summary">
-                <span id="heroStageTitle">Этап 1 — Выживание</span>
-                <strong id="heroStageWords">0 / 300 слов</strong>
-              </div>
-              <button class="primary-button continue-button" id="continueLearningButton" type="button">
-                Продолжить обучение
-              </button>
+          <section class="home-hero ef-hero" aria-label="Главный прогресс">
+            <div class="ef-hero-intro">
+              <div class="ef-learning-badge"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-cap"/></svg> Основное обучение</div>
+              <h3 id="homeHeading">Начнём учиться!</h3>
+              <p>Короткие сессии, стабильный прогресс и рост словарного запаса.</p>
+              <img src="icons/study-books-3d.png" class="ef-books" alt="" />
+            </div>
+            <button class="ef-stage-pill" id="heroStageButton" type="button">
+              <svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use id="heroStageIcon" href="#ef-tent"/></svg>
+              <span id="heroStageTitle">Этап 1 — Выживание</span><span aria-hidden="true">›</span>
+            </button>
+            <div class="ef-stage-progress">
+              <div><span>Прогресс этапа</span><strong id="heroStageWords">0 / 300 слов</strong></div>
+              <div><div class="progress-track"><span id="heroStageBar"></span></div><strong id="heroStagePercent">0%</strong></div>
+            </div>
+            <div class="level-progress ef-level">
+              <div class="level-progress-head"><span><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-star"/></svg><span id="heroLevel">Уровень 1</span></span><strong id="heroXp">0 XP</strong></div>
+              <div class="progress-track" aria-hidden="true"><span id="levelProgressBar"></span></div>
+              <p id="nextLevelText">До следующего уровня: 100 XP</p>
             </div>
             <div class="hero-metrics" aria-label="Ключевые показатели">
-              <div class="hero-metric accent">
-                <span>Стрик</span>
-                <strong id="heroStreak">0</strong>
-                <small>дней подряд</small>
-              </div>
-              <div class="hero-metric">
-                <span>Цель дня</span>
-                <strong id="heroDaily">0/10</strong>
-                <small>карточек сегодня</small>
-              </div>
-              <div class="hero-metric">
-                <span>Освоено слов</span>
-                <strong id="heroKnown">0</strong>
-                <small>из 1500 цели</small>
-              </div>
+              <div class="hero-metric accent"><span><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-flame"/></svg>Стрик</span><strong id="heroStreak">0</strong><small>дней подряд</small></div>
+              <div class="hero-metric"><span><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-goal"/></svg>Цель дня</span><strong id="heroDaily">0/10</strong><small>карточек сегодня</small></div>
+              <div class="hero-metric"><span><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-book"/></svg>Освоено слов</span><strong id="heroKnown">0</strong><small>из 1500</small></div>
             </div>
+            <button class="primary-button continue-button" id="continueLearningButton" type="button">Продолжить обучение <svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-arrow"/></svg></button>
           </section>
 
-          <section class="stage-card" aria-label="Этапы словарного запаса">
+          <section class="ef-words-card" aria-labelledby="efWordsTitle">
+            <div><h3 id="efWordsTitle">Мои слова</h3><p id="efWordsCount">Личный словарь</p></div>
+            <div class="ef-words-actions">
+              <button type="button" data-words-section="training">Начать тренировку</button>
+              <button type="button" data-words-section="add">Добавить слово</button>
+              <button type="button" data-words-section="words">Открыть словарь</button>
+            </div>
+          </section>
+          <section class="stage-card" id="efStages" tabindex="-1" aria-label="Этапы словарного запаса">
             <div class="stage-current">
               <p class="section-label">Большой путь</p>
               <div class="stage-title-row">
@@ -237,10 +236,18 @@
               </div>
 
               <div class="card-actions">
-                <button class="primary-button" id="revealButton" type="button">Показать перевод</button>
+                <div class="card-translation-actions">
+                  <button class="primary-button" id="revealButton" type="button">Показать перевод</button>
+                  <button class="card-dictionary-button" id="cardDictionaryButton" type="button" aria-label="Добавить в «Мои слова»" title="Добавить в «Мои слова»">
+                    <svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-book"/></svg>
+                    <svg class="card-dictionary-check" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 6 2.5 2.5L10 3"/></svg>
+                  </button>
+                </div>
                 <button class="ghost-button" id="unknownButton" type="button">Не знал</button>
                 <button class="success-button" id="knownButton" type="button">Знал</button>
               </div>
+              <p class="card-dictionary-status" id="cardDictionaryStatus" role="status" hidden></p>
+              <button class="ghost-button" id="cardDictionaryAccess" type="button" data-words-section="words" hidden>Открыть «Мои слова»</button>
             </article>
 
             <aside class="study-panel">
@@ -467,16 +474,26 @@
             </article>
           </div>
         </section>
+        <section class="view" id="myWordsView" aria-label="Личный словарь">
+          <iframe id="efWordsFrame" title="Мои слова" allow="microphone 'self'"></iframe>
+        </section>
       </main>
     </div>
 
-    <nav class="mobile-nav" aria-label="Мобильная навигация">
-      <button class="nav-item active" data-view="home" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10.67 3.34a2 2 0 0 1 2.66 0l7.35 6.55a1.27 1.27 0 0 1-.85 2.22h-.93v6.1a2.1 2.1 0 0 1-2.1 2.1H14.6v-4.1a1 1 0 0 0-1-1h-3.2a1 1 0 0 0-1 1v4.1H7.2a2.1 2.1 0 0 1-2.1-2.1v-6.1h-.93a1.27 1.27 0 0 1-.85-2.22z"/></svg><span class="nav-label">Домой</span></button>
+    <dialog class="ef-menu" id="efMenu" aria-labelledby="efMenuTitle">
+      <div class="ef-menu-top"><div id="efMenuTitle" tabindex="-1" autofocus><span class="ef-brand-lockup" role="img" aria-label="EnglishFlow"><img class="ef-brand-light" src="icons/brand/horizontal-light.svg" alt="" /><img class="ef-brand-dark" src="icons/brand/horizontal-dark.svg" alt="" /></span></div><button class="ef-menu-button" id="efMenuClose" type="button" aria-label="Закрыть меню"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-close"/></svg></button></div>
+      <nav class="ef-menu-links" aria-label="Мобильная навигация">
+      <p>Обучение</p>
+      <button class="nav-item active" data-view="home" type="button" aria-current="page"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10.67 3.34a2 2 0 0 1 2.66 0l7.35 6.55a1.27 1.27 0 0 1-.85 2.22h-.93v6.1a2.1 2.1 0 0 1-2.1 2.1H14.6v-4.1a1 1 0 0 0-1-1h-3.2a1 1 0 0 0-1 1v4.1H7.2a2.1 2.1 0 0 1-2.1-2.1v-6.1h-.93a1.27 1.27 0 0 1-.85-2.22z"/></svg><span class="nav-label">Главная</span></button>
       <button class="nav-item" data-view="cards" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 9.5 12 5l9.2 4.5-9.2 4.4-9.2-4.4Zm4 2v4.6c2.8 2.7 7.6 2.7 10.4 0v-4.6m4-2v5"/></svg><span class="nav-label">Учить</span></button>
       <button class="nav-item" data-view="games" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7.1 6.6h9.8c1.9 0 3.3 1.3 3.8 3.3l1 4.8c.6 2.8-1.6 4.2-3.4 2.6l-2.3-2H8l-2.3 2c-1.8 1.6-4 .2-3.4-2.6l1-4.8c.5-2 1.9-3.3 3.8-3.3Zm-.5 4.1h4m-2-2v4"/><circle cx="15.9" cy="10.9" r="1" fill="currentColor" stroke="none"/><circle cx="18.2" cy="12.8" r="1" fill="currentColor" stroke="none"/></svg><span class="nav-label">Игры</span></button>
       <button class="nav-item" data-view="dialogues" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M9.7 4.7c4 0 7 2.4 7 5.3s-3 5.3-7 5.3c-.8 0-1.5-.1-2.2-.3l-3.4 1.6.7-2.8c-1.3-1-2-2.3-2-3.8 0-2.9 3-5.3 6.9-5.3Z"/><path d="M18.8 8.5c1.7.9 2.7 2.4 2.7 4.2 0 1.5-.8 2.8-2 3.8l.6 2.7-3.2-1.5c-.6.2-1.3.2-2 .2-1.1 0-2.2-.2-3.1-.6"/></svg><span class="nav-label">Диалоги</span></button>
       <button class="nav-item" data-view="progress" type="button"><svg class="nav-glyph" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18.5v-4.4m7 4.4V9.8m7 8.7V5.3" stroke-width="3.3"/></svg><span class="nav-label">Прогресс</span></button>
-    </nav>
+      <p>Мои слова</p><button class="nav-item" type="button" data-words-section="words"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-book"/></svg><span class="nav-label">Словарь</span></button><button class="nav-item" type="button" data-words-section="training"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-training"/></svg><span class="nav-label">Тренировка</span></button><button class="nav-item" type="button" data-words-section="add"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-plus"/></svg><span class="nav-label">Добавить слово</span></button><button class="nav-item" type="button" data-words-section="stats"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-chart"/></svg><span class="nav-label">Статистика</span></button>
+      <p>Приложение</p>
+      <button class="nav-item" id="efMenuSettings" type="button"><svg class="ef-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#ef-settings"/></svg><span class="nav-label">Настройки</span></button>
+      </nav>
+    </dialog>
 
     <div class="stage-celebration" id="stageCelebration" hidden>
       <div class="confetti-field" aria-hidden="true">
@@ -546,6 +563,7 @@
         </section>
 
         <section class="profile-section" data-profile-panel="theme">
+          <button type="button" class="secondary-button" data-words-section="settings">Настройки словаря и аккаунта</button>
           <p class="voice-note">Dark mode подготовлен как режим интерфейса. Выбор сохраняется в профиле.</p>
           <div class="voice-mode" aria-label="Тема приложения">
             <button class="theme-mode-button active" data-theme-mode="light" type="button">Светлая</button>
@@ -581,6 +599,6 @@
     </div>
 
     <script src="config.js?v=20"></script>
-    <script src="app.js?v=34"></script>
+    <script src="app.js?v=38"></script>
   </body>
 </html>

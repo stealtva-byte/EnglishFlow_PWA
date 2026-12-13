@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "englishflow-v";
-const CACHE_VERSION = 37;
+const CACHE_VERSION = 42;
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 const QA_SCOPE = "";
 if (QA_SCOPE && new URL(self.registration.scope).pathname !== QA_SCOPE) {
@@ -8,10 +8,11 @@ if (QA_SCOPE && new URL(self.registration.scope).pathname !== QA_SCOPE) {
 const ASSETS = [
   "./",
   "./index.html",
-  "./style.css?v=37",
-  "./app.js?v=34",
+  "./style.css?v=41",
+  "./app.js?v=38",
   "./config.js?v=20",
   "./manifest.json",
+  "./manifest.json?v=brand-1",
   "./data/words.json",
   "./data/phrases.json",
   "./data/dialogues.json",
@@ -20,13 +21,22 @@ const ASSETS = [
   "./data/pairs.json",
   "./data/blanks.json",
   "./licenses/CMUdict.txt",
-  "./icons/icon.svg",
-  "./icons/englishflow-logo.png",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./favicon.ico?v=22",
-  "./icons/apple-touch-icon.png?v=21",
-  "./icons/favicon-32.png?v=22",
+  "./icons/study-books-3d.png",
+  "./words/index.html",
+  "./words/style.css",
+  "./words/app.js?v=release-1",
+  "./icons/brand/horizontal-light.svg",
+  "./icons/brand/horizontal-dark.svg",
+  "./icons/brand/vertical-light.svg",
+  "./icons/brand/vertical-dark.svg",
+  "./icons/brand/favicon.svg",
+  "./icons/brand/favicon-32.png",
+  "./icons/brand/favicon-16.png",
+  "./icons/brand/apple-touch-icon.png",
+  "./icons/brand/app-icon-192.png",
+  "./icons/brand/app-icon-512.png",
+  "./icons/brand/app-icon-maskable-512.png",
+  "./favicon.ico?v=brand-1",
 ];
 
 self.addEventListener("install", (event) => {
@@ -39,7 +49,7 @@ self.addEventListener("activate", (event) => {
     caches
       .keys()
       .then((keys) => Promise.all(keys
-        .filter((key) => key.startsWith(CACHE_PREFIX) && /^\d+$/.test(key.slice(CACHE_PREFIX.length)) && key !== CACHE_NAME)
+        .filter((key) => key.startsWith(CACHE_PREFIX) && /^\d+$/.test(key.slice(CACHE_PREFIX.length)) && key.startsWith("englishflow-") && key !== CACHE_NAME)
         .map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
   );
@@ -59,7 +69,9 @@ self.addEventListener("fetch", (event) => {
   }).catch(() => {}));
   event.respondWith(
     network.catch(async () => (await (await cache).match(request))
-        || (request.mode === "navigate" ? await (await cache).match("./index.html") : undefined)
+        || (request.mode === "navigate" ? await (await cache).match(
+          url.pathname.endsWith("/words/index.html") ? "./words/index.html" : "./index.html",
+        ) : undefined)
         || Response.error()),
   );
 });
