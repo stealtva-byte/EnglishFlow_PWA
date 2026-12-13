@@ -235,11 +235,21 @@ button:active {
   overflow: hidden;
 }
 
+.avatar-button,
+.profile-avatar-large {
+  position: relative;
+  padding: 0;
+}
+
 .avatar-button img,
 .profile-avatar-large img {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
 .profile-popover {
@@ -1631,7 +1641,7 @@ button:active {
   font-size: 2.2rem;
   background: #ffffff;
   border: 1px solid var(--line);
-  border-radius: 28px;
+  border-radius: 50%;
   box-shadow: var(--shadow-soft);
 }
 
@@ -2006,17 +2016,6 @@ body.dark-theme .word-build-card {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .profile-modal {
-    padding: 10px;
-    align-items: end;
-  }
-
-  .profile-modal-card {
-    max-height: calc(100vh - 20px);
-    padding: 18px;
-    border-radius: 28px 28px 0 0;
-  }
-
   .profile-card-large,
   .profile-stat-grid,
   .stats-expanded,
@@ -2130,6 +2129,45 @@ html:has(.ef-menu[open]) { overflow:hidden; }
 @media (min-width:981px) {
   .ef-mobile-brand { display:flex; flex:none; }
   .ef-mobile-brand > img, .ef-mobile-brand > strong { display:none; }
+}
+
+@media (max-width: 680px), (max-width: 980px) and (hover: none) and (orientation: landscape) {
+  .profile-modal {
+    --profile-safe-top: env(safe-area-inset-top, 0px);
+    --profile-safe-bottom: env(safe-area-inset-bottom, 0px);
+    --profile-top-gap: calc(10px + var(--profile-safe-top));
+    --profile-bottom-gap: calc(10px + var(--profile-safe-bottom));
+    padding: var(--profile-top-gap) max(10px, env(safe-area-inset-right, 0px))
+      var(--profile-bottom-gap) max(10px, env(safe-area-inset-left, 0px));
+    align-items: end;
+  }
+
+  .profile-modal-card {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - var(--profile-top-gap) - var(--profile-bottom-gap));
+    max-height: calc(100dvh - var(--profile-top-gap) - var(--profile-bottom-gap));
+    overflow: hidden;
+    padding: 18px;
+    border-radius: 28px 28px 0 0;
+  }
+
+  .profile-modal-head {
+    flex: none;
+  }
+
+  #profileModalClose {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+
+  .profile-modal-body {
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
 }
 
 /* EnglishFlow brand: independent from the editorial 3D illustration. */

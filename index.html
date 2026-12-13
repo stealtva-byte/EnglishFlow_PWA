@@ -21,7 +21,7 @@
     <link rel="icon" href="icons/brand/favicon-16.png" sizes="16x16" type="image/png" />
     <link rel="shortcut icon" href="favicon.ico?v=brand-1" type="image/x-icon" />
     <link rel="apple-touch-icon" href="icons/brand/apple-touch-icon.png" sizes="180x180" />
-    <link rel="stylesheet" href="style.css?v=41" />
+    <link rel="stylesheet" href="style.css?v=43" />
   </head>
   <body>
     <svg class="ef-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="ef-menu-glyph" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol><symbol id="ef-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5-10-5Zm4 2v6c3 3 9 3 12 0v-6m4-2v7"/></symbol><symbol id="ef-tent" viewBox="0 0 24 24"><path d="m2 19 10-15 10 15H2Zm7 0 3-7 3 7"/></symbol><symbol id="ef-plane" viewBox="0 0 24 24"><path d="M21 3c-1-1-3-.5-4 1l-4 4-8-2-2 2 7 4-3 3-3-1-2 2 4 2 2 4 2-2-1-3 3-3 4 7 2-2-2-8 4-4c1-1 2-3 1-4Z"/></symbol><symbol id="ef-chat" viewBox="0 0 24 24"><path d="M21 11a9 8 0 0 1-9 8H8l-5 3 1-6a8 8 0 1 1 17-5Z"/><path d="M8 11h.1m3.9 0h.1m3.9 0h.1"/></symbol><symbol id="ef-rocket" viewBox="0 0 24 24"><path d="M8 16c-1-1-1-3 0-5 3-5 7-7 13-8-1 6-3 10-8 13-2 1-4 1-5 0ZM8 10H5l-3 4 5 1m7 1-1 6 4-3v-4M7 18l-3 3m12-11h.1"/></symbol><symbol id="ef-star" viewBox="0 0 24 24"><path d="m12 2 3 3 4 1 1 4 2 2-2 3-1 4-4 1-3 2-3-2-4-1-1-4-2-3 2-2 1-4 4-1 3-3Z"/><path d="m12 7 1.5 3 3.5.5-2.5 2.4.6 3.5-3.1-1.6-3.1 1.6.6-3.5L7 10.5l3.5-.5L12 7Z"/></symbol><symbol id="ef-flame" viewBox="0 0 24 24"><path d="M12 2c2 6-3 7-2 11 2 0 4-2 5-5 4 3 5 7 3 11-2 4-9 4-12 0-3-5 0-9 6-17Z"/></symbol><symbol id="ef-goal" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="m11 13 9-9m-4 0h4v4"/></symbol><symbol id="ef-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1v15"/></symbol><symbol id="ef-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol><symbol id="ef-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.1"/></symbol><symbol id="ef-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m9 3 6 0 1 3 3 1 2 5-2 5-3 1-1 3H9l-1-3-3-1-2-5 2-5 3-1 1-3Z"/></symbol><symbol id="ef-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol><symbol id="ef-training" viewBox="0 0 24 24"><path d="M7 4h10M7 20h10M12 4v4l-4 4 4 4v4m0-12 4 4-4 4"/></symbol><symbol id="ef-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8m-4-4h8"/></symbol><symbol id="ef-chart" viewBox="0 0 24 24"><path d="M4 20v-6m5 6V9m5 11v-8m5 8V5M2 9l7-5 5 3 6-5"/></symbol></svg>
@@ -518,83 +518,85 @@
           <button class="icon-button" id="profileModalClose" type="button" aria-label="Закрыть">×</button>
         </div>
 
-        <div class="profile-tabs" aria-label="Разделы профиля">
-          <button class="active" data-profile-tab="profile" type="button">👤 Профиль</button>
-          <button data-profile-tab="voice" type="button">🎤 Голос</button>
-          <button data-profile-tab="theme" type="button">🎨 Тема</button>
-          <button data-profile-tab="stats" type="button">📊 Статистика</button>
-          <button data-profile-tab="backup" type="button">☁️ Бэкап</button>
-          <button data-profile-tab="reset" type="button">🔄 Сброс</button>
+        <div class="profile-modal-body">
+          <div class="profile-tabs" aria-label="Разделы профиля">
+            <button class="active" data-profile-tab="profile" type="button">👤 Профиль</button>
+            <button data-profile-tab="voice" type="button">🎤 Голос</button>
+            <button data-profile-tab="theme" type="button">🎨 Тема</button>
+            <button data-profile-tab="stats" type="button">📊 Статистика</button>
+            <button data-profile-tab="backup" type="button">☁️ Бэкап</button>
+            <button data-profile-tab="reset" type="button">🔄 Сброс</button>
+          </div>
+
+          <section class="profile-section active" data-profile-panel="profile">
+            <div class="profile-card-large">
+              <button class="profile-avatar-large" id="profileAvatarButton" type="button">🙂</button>
+              <input id="avatarFileInput" type="file" accept="image/*" hidden />
+              <label>
+                Имя
+                <input class="profile-input" id="profileNameInput" type="text" maxlength="32" />
+              </label>
+              <label>
+                Текущий профиль
+                <select class="voice-select" id="profileSelect"></select>
+              </label>
+              <button class="ghost-button" id="createProfileButton" type="button">Создать профиль</button>
+            </div>
+            <div class="profile-stat-grid">
+              <div><span>Этап</span><strong id="profileStageValue">Этап 1</strong></div>
+              <div><span>Уровень</span><strong id="profileLevelValue">1</strong></div>
+              <div><span>XP</span><strong id="profileXpValue">0</strong></div>
+            </div>
+          </section>
+
+          <section class="profile-section" data-profile-panel="voice">
+            <p class="voice-note">Голос сохраняется отдельно для текущего профиля.</p>
+            <div class="voice-mode" aria-label="Голос профиля">
+              <button class="voice-mode-button active" data-voice-mode="male" type="button">Мужской</button>
+              <button class="voice-mode-button" data-voice-mode="female" type="button">Женский</button>
+            </div>
+            <label class="voice-select-label" for="modalVoiceSelect" hidden>Голос устройства</label>
+            <select id="modalVoiceSelect" class="voice-select" hidden>
+              <option value="">Загрузка голосов...</option>
+            </select>
+            <button class="ghost-button voice-test-button" id="modalVoiceTestButton" type="button">Проверить голос</button>
+            <p class="voice-note" id="modalVoiceNote">Голоса зависят от устройства и браузера.</p>
+          </section>
+
+          <section class="profile-section" data-profile-panel="theme">
+            <button type="button" class="secondary-button" data-words-section="settings">Настройки словаря и аккаунта</button>
+            <p class="voice-note">Dark mode подготовлен как режим интерфейса. Выбор сохраняется в профиле.</p>
+            <div class="voice-mode" aria-label="Тема приложения">
+              <button class="theme-mode-button active" data-theme-mode="light" type="button">Светлая</button>
+              <button class="theme-mode-button" data-theme-mode="dark" type="button">Тёмная</button>
+              <button class="theme-mode-button" data-theme-mode="auto" type="button">Авто</button>
+            </div>
+          </section>
+
+          <section class="profile-section" data-profile-panel="stats">
+            <div class="profile-stat-grid stats-expanded">
+              <div><span>Всего изучено слов</span><strong id="statsKnownWords">0</strong></div>
+              <div><span>Лучший стрик</span><strong id="statsBestStreak">0</strong></div>
+              <div><span>Карточек пройдено</span><strong id="statsTotalReviews">0</strong></div>
+              <div><span>Игр сыграно</span><strong id="statsGamesPlayed">0</strong></div>
+              <div><span>Любимая тема</span><strong id="statsFavoriteTheme">—</strong></div>
+            </div>
+          </section>
+
+          <section class="profile-section" data-profile-panel="backup">
+            <p class="voice-note">Экспорт сохраняет текущий профиль, прогресс, голос и настройки в JSON-файл.</p>
+            <div class="profile-actions-row">
+              <button class="primary-button" id="exportBackupButton" type="button">Экспортировать JSON</button>
+              <button class="ghost-button" id="importBackupButton" type="button">Импортировать JSON</button>
+              <input id="backupFileInput" type="file" accept="application/json,.json" hidden />
+            </div>
+          </section>
+
+          <section class="profile-section" data-profile-panel="reset">
+            <p class="voice-note">Сброс очищает прогресс только текущего профиля. Другие профили не затрагиваются.</p>
+            <button class="ghost-button danger-button" id="resetProgressButton" type="button">Сбросить прогресс профиля</button>
+          </section>
         </div>
-
-        <section class="profile-section active" data-profile-panel="profile">
-          <div class="profile-card-large">
-            <button class="profile-avatar-large" id="profileAvatarButton" type="button">🙂</button>
-            <input id="avatarFileInput" type="file" accept="image/*" hidden />
-            <label>
-              Имя
-              <input class="profile-input" id="profileNameInput" type="text" maxlength="32" />
-            </label>
-            <label>
-              Текущий профиль
-              <select class="voice-select" id="profileSelect"></select>
-            </label>
-            <button class="ghost-button" id="createProfileButton" type="button">Создать профиль</button>
-          </div>
-          <div class="profile-stat-grid">
-            <div><span>Этап</span><strong id="profileStageValue">Этап 1</strong></div>
-            <div><span>Уровень</span><strong id="profileLevelValue">1</strong></div>
-            <div><span>XP</span><strong id="profileXpValue">0</strong></div>
-          </div>
-        </section>
-
-        <section class="profile-section" data-profile-panel="voice">
-          <p class="voice-note">Голос сохраняется отдельно для текущего профиля.</p>
-          <div class="voice-mode" aria-label="Голос профиля">
-            <button class="voice-mode-button active" data-voice-mode="male" type="button">Мужской</button>
-            <button class="voice-mode-button" data-voice-mode="female" type="button">Женский</button>
-          </div>
-          <label class="voice-select-label" for="modalVoiceSelect" hidden>Голос устройства</label>
-          <select id="modalVoiceSelect" class="voice-select" hidden>
-            <option value="">Загрузка голосов...</option>
-          </select>
-          <button class="ghost-button voice-test-button" id="modalVoiceTestButton" type="button">Проверить голос</button>
-          <p class="voice-note" id="modalVoiceNote">Голоса зависят от устройства и браузера.</p>
-        </section>
-
-        <section class="profile-section" data-profile-panel="theme">
-          <button type="button" class="secondary-button" data-words-section="settings">Настройки словаря и аккаунта</button>
-          <p class="voice-note">Dark mode подготовлен как режим интерфейса. Выбор сохраняется в профиле.</p>
-          <div class="voice-mode" aria-label="Тема приложения">
-            <button class="theme-mode-button active" data-theme-mode="light" type="button">Светлая</button>
-            <button class="theme-mode-button" data-theme-mode="dark" type="button">Тёмная</button>
-            <button class="theme-mode-button" data-theme-mode="auto" type="button">Авто</button>
-          </div>
-        </section>
-
-        <section class="profile-section" data-profile-panel="stats">
-          <div class="profile-stat-grid stats-expanded">
-            <div><span>Всего изучено слов</span><strong id="statsKnownWords">0</strong></div>
-            <div><span>Лучший стрик</span><strong id="statsBestStreak">0</strong></div>
-            <div><span>Карточек пройдено</span><strong id="statsTotalReviews">0</strong></div>
-            <div><span>Игр сыграно</span><strong id="statsGamesPlayed">0</strong></div>
-            <div><span>Любимая тема</span><strong id="statsFavoriteTheme">—</strong></div>
-          </div>
-        </section>
-
-        <section class="profile-section" data-profile-panel="backup">
-          <p class="voice-note">Экспорт сохраняет текущий профиль, прогресс, голос и настройки в JSON-файл.</p>
-          <div class="profile-actions-row">
-            <button class="primary-button" id="exportBackupButton" type="button">Экспортировать JSON</button>
-            <button class="ghost-button" id="importBackupButton" type="button">Импортировать JSON</button>
-            <input id="backupFileInput" type="file" accept="application/json,.json" hidden />
-          </div>
-        </section>
-
-        <section class="profile-section" data-profile-panel="reset">
-          <p class="voice-note">Сброс очищает прогресс только текущего профиля. Другие профили не затрагиваются.</p>
-          <button class="ghost-button danger-button" id="resetProgressButton" type="button">Сбросить прогресс профиля</button>
-        </section>
       </div>
     </div>
 
