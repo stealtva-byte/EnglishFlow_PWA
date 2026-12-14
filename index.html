@@ -530,8 +530,9 @@
 
           <section class="profile-section active" data-profile-panel="profile">
             <div class="profile-card-large">
-              <button class="profile-avatar-large" id="profileAvatarButton" type="button">🙂</button>
+              <button class="profile-avatar-large" id="profileAvatarButton" type="button" aria-label="Загрузить фото профиля" aria-describedby="profileAvatarStatus">🙂</button>
               <input id="avatarFileInput" type="file" accept="image/*" hidden />
+              <p class="voice-note" id="profileAvatarStatus" role="status"></p>
               <label>
                 Имя
                 <input class="profile-input" id="profileNameInput" type="text" maxlength="32" />
@@ -601,6 +602,6 @@
     </div>
 
     <script src="config.js?v=20"></script>
-    <script src="app.js?v=38"></script>
+    <script src="app.js?v=44"></script>
   </body>
 </html>

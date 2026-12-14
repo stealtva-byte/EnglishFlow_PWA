@@ -907,16 +907,62 @@ function renderAvatarElement(element, avatar, isImage) {
   }
 }
 
-function handleAvatarUpload() {
+// Save a compact square instead of putting the original camera file in localStorage.
+let avatarUploadSequence = 0;
+async function handleAvatarUpload() {
   const file = els.avatarFileInput.files?.[0];
+  els.avatarFileInput.value = "";
   if (!file) return;
-  const reader = new FileReader();
-  reader.addEventListener("load", () => {
-    state.profile.avatar = String(reader.result);
-    saveCurrentProfile();
-    renderProfile();
-  });
-  reader.readAsDataURL(file);
+  const profileId = state.profile.id;
+  const sequence = ++avatarUploadSequence;
+  const status = document.getElementById("profileAvatarStatus");
+  const isCurrent = () => sequence === avatarUploadSequence && state.profile.id === profileId;
+  status.textContent = "Сохраняем фото…";
+  const url = URL.createObjectURL(file);
+  try {
+    const image = new Image();
+    await new Promise((resolve, reject) => {
+      image.onload = resolve;
+      image.onerror = reject;
+      image.src = url;
+    });
+    if (!isCurrent()) return;
+    const { naturalWidth: width, naturalHeight: height } = image;
+    const side = Math.min(width, height);
+    if (!side) throw new Error("Unreadable image");
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d", { alpha: false });
+    if (!ctx) throw new Error("Canvas unavailable");
+    for (const [limit, quality] of [[256, .84], [160, .72], [96, .65]]) {
+      const size = Math.min(limit, side);
+      canvas.width = canvas.height = size;
+      ctx.fillStyle = "#182033";
+      ctx.fillRect(0, 0, size, size);
+      ctx.drawImage(image, (width - side) / 2, (height - side) / 2, side, side, 0, 0, size, size);
+      const avatar = canvas.toDataURL("image/jpeg", quality);
+      if (!avatar.startsWith("data:image/jpeg;")) throw new Error("Avatar encoding failed");
+      const profiles = loadProfiles();
+      const index = profiles.findIndex((profile) => profile.id === profileId);
+      if (index < 0) throw new Error("Profile unavailable");
+      profiles[index] = { ...profiles[index], avatar };
+      try {
+        saveProfiles(profiles);
+      } catch (error) {
+        if (error?.name === "QuotaExceededError") continue;
+        status.textContent = "Не удалось сохранить фото на этом устройстве.";
+        return;
+      }
+      state.profile.avatar = avatar;
+      renderProfile();
+      status.textContent = "Фото сохранено на этом устройстве.";
+      return;
+    }
+    status.textContent = "Не хватило места для фото. Прежнее фото не изменилось.";
+  } catch {
+    if (isCurrent()) status.textContent = "Не удалось открыть фото. Попробуйте JPEG или PNG.";
+  } finally {
+    URL.revokeObjectURL(url);
+  }
 }
 
 function createProfile() {
@@ -931,6 +977,8 @@ function createProfile() {
 
 function switchProfile(profileId, force = false) {
   if (profileId === state.profile.id && !force) return;
+  avatarUploadSequence += 1;
+  document.getElementById("profileAvatarStatus").textContent = "";
   if (!force) saveCurrentProfile();
   localStorage.setItem(ACTIVE_PROFILE_KEY, profileId);
   const profile = loadProfiles().find((item) => item.id === profileId);
