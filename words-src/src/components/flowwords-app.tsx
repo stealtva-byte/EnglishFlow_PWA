@@ -20,7 +20,7 @@ import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import { authFailureMessageKey } from "@/lib/supabase/auth-errors";
 import {
   archiveCloudItem, createCloudAttempt, createCloudItem, importLocalSnapshot,
-  loadCloudSnapshot, saveCloudSettings, updateCloudItem,
+  loadCloudActiveWords, loadCloudSnapshot, saveCloudSettings, updateCloudItem,
 } from "@/lib/supabase/cloud-store";
 
 type View = "home" | "words" | "settings" | "train" | "summary" | "stats";
@@ -28,10 +28,14 @@ type AuthMode = "loading" | "signed-out" | "local" | "cloud" | "cloud-error";
 type Feedback = { correct: boolean; expected: string; answer: string } | null;
 type IllustrationKind = "auth" | "training" | "empty";
 
+const lookupOnly = parent !== window && new URLSearchParams(location.search).get("lookup") === "1";
+const wordKey = (text: string) => text.trim().normalize("NFC").toLowerCase();
+
 const emptySnapshot: AppSnapshot = { settings: defaultSettings, items: [], attempts: [] };
 
 export function FlowWordsApp() {
   const [snapshot, setSnapshot] = useState<AppSnapshot>(emptySnapshot);
+  const [cloudWords, setCloudWords] = useState<string[]>([]);
   const [authMode, setAuthMode] = useState<AuthMode>("loading");
   const [user, setUser] = useState<User | null>(null);
   const [view, setView] = useState<View>("home");
@@ -54,6 +58,12 @@ export function FlowWordsApp() {
       setError(null);
       const local = loadLocalSnapshot();
       try {
+        if (lookupOnly) {
+          setCloudWords(await loadCloudActiveWords(supabase, nextUser.id));
+          setUser(nextUser);
+          setAuthMode("cloud");
+          return;
+        }
         const cloud = await loadCloudSnapshot(supabase, nextUser.id);
         const shouldImport = hasLocalContent(local) && !wasLocalSnapshotSynced(nextUser.id, local);
         const nextSnapshot = shouldImport
@@ -126,8 +136,13 @@ export function FlowWordsApp() {
     let refreshTimer: number | null = null;
     const refresh = async () => {
       try {
-        const next = await loadCloudSnapshot(client, user.id);
-        if (active) setSnapshot(next);
+        if (lookupOnly) {
+          const next = await loadCloudActiveWords(client, user.id);
+          if (active) setCloudWords(next);
+        } else {
+          const next = await loadCloudSnapshot(client, user.id);
+          if (active) setSnapshot(next);
+        }
       } catch {
         if (active) setError(t("syncError"));
       }
@@ -138,10 +153,12 @@ export function FlowWordsApp() {
     };
     const channel = client
       .channel(`flowwords-sync-${user.id}`)
-      .on("postgres_changes", { event: "*", schema: "public", table: "profiles", filter: `id=eq.${user.id}` }, scheduleRefresh)
-      .on("postgres_changes", { event: "*", schema: "public", table: "vocabulary_items", filter: `user_id=eq.${user.id}` }, scheduleRefresh)
-      .on("postgres_changes", { event: "*", schema: "public", table: "training_attempts", filter: `user_id=eq.${user.id}` }, scheduleRefresh)
-      .subscribe();
+      .on("postgres_changes", { event: "*", schema: "public", table: "vocabulary_items", filter: `user_id=eq.${user.id}` }, scheduleRefresh);
+    if (!lookupOnly) {
+      channel.on("postgres_changes", { event: "*", schema: "public", table: "profiles", filter: `id=eq.${user.id}` }, scheduleRefresh)
+        .on("postgres_changes", { event: "*", schema: "public", table: "training_attempts", filter: `user_id=eq.${user.id}` }, scheduleRefresh);
+    }
+    channel.subscribe();
     const refreshWhenVisible = () => {
       if (document.visibilityState === "visible") scheduleRefresh();
     };
@@ -157,7 +174,7 @@ export function FlowWordsApp() {
   }, [authMode, client, t, user]);
 
   useEffect(() => {
-    if (authMode === "local") saveLocalSnapshot(snapshot);
+    if (!lookupOnly && authMode === "local") saveLocalSnapshot(snapshot);
   }, [authMode, snapshot]);
 
   useEffect(() => {
@@ -229,13 +246,13 @@ export function FlowWordsApp() {
   const respondToQuickSave = (requestId:number,result:string) =>
     parent.postMessage({type:"englishflow:words:save-card-result",requestId,result},location.origin);
   const saveCard = async ({requestId, english, russian}: {requestId:number; english:string; russian:string}) => {
+    if (lookupOnly) return;
     if (authMode === "loading") { queuedQuickSave.current={requestId,english,russian}; return; }
     if (authMode !== "local" && authMode !== "cloud" && !(authMode === "signed-out" && !client)) {
       respondToQuickSave(requestId,"access"); return;
     }
     const base = authMode === "cloud" ? snapshot : loadLocalSnapshot();
-    const compare = (value:string) => value.trim().normalize("NFC").toLowerCase();
-    if (base.items.some(item => !item.archivedAt && compare(item.english) === compare(english) && compare(item.russian) === compare(russian))) {
+    if (base.items.some(item => !item.archivedAt && wordKey(item.english) === wordKey(english))) {
       respondToQuickSave(requestId,"duplicate"); return;
     }
     try {
@@ -311,7 +328,7 @@ export function FlowWordsApp() {
         void quickSave.current?.({requestId:data.requestId,english:data.english.trim(),russian:data.russian.trim()});
     };
     addEventListener("message", receive);
-    parent.postMessage({type:"englishflow:words:ready"}, location.origin);
+    parent.postMessage({type:"englishflow:words:ready", lookupOnly}, location.origin);
     return () => removeEventListener("message", receive);
   }, [openSection]);
 
@@ -320,9 +337,27 @@ export function FlowWordsApp() {
   }, [authMode, openSection]);
 
   useEffect(() => {
-    if (authMode !== "local" && authMode !== "cloud") return;
+    if (lookupOnly || (authMode !== "local" && authMode !== "cloud")) return;
     parent.postMessage({type:"englishflow:words:count", count:snapshot.items.filter(item=>!item.archivedAt).length}, location.origin);
   }, [authMode, snapshot.items]);
+
+  useEffect(() => {
+    if (parent === window || authMode === "loading") return;
+    const publish = () => {
+      const items = authMode === "cloud" ? snapshot.items :
+        authMode === "local" ? loadLocalSnapshot().items : [];
+      const english = lookupOnly && authMode === "cloud" ? cloudWords :
+        items.filter(item => !item.archivedAt).map(item => item.english);
+      const words = [...new Set(english.map(wordKey))];
+      parent.postMessage({type:"englishflow:words:membership", lookupOnly, words}, location.origin);
+    };
+    publish();
+    const refresh = (event: StorageEvent) => {
+      if (authMode === "local" && event.key === "englishflow.personalWords.v1") publish();
+    };
+    window.addEventListener("storage", refresh);
+    return () => window.removeEventListener("storage", refresh);
+  }, [authMode, snapshot.items, cloudWords]);
 
   const exportWords = () => {
     const url = URL.createObjectURL(new Blob([encodeBackup(snapshot)], {type:"application/json"}));
@@ -335,6 +370,7 @@ export function FlowWordsApp() {
     saveLocalSnapshot(next);
     setSnapshot(next);
   };
+  if (lookupOnly) return null;
   if (authMode === "loading") return <LoadingScreen label={t("loading")} />;
   if (authMode === "signed-out") return <AuthScreen locale={snapshot.settings.locale} client={client} localItemCount={loadLocalSnapshot().items.filter((item) => !item.archivedAt).length} initialError={error} onLocal={startLocal} onLocale={(locale) => setSnapshot((current) => ({ ...current, settings: { ...current.settings, locale } }))} />;
   if (authMode === "cloud-error") return <CloudErrorScreen t={t} message={error ?? t("syncError")} onRetry={() => { if (client && user) void bootstrapCloud(client, user); }} onLocal={() => { if (client) void client.auth.signOut().finally(startLocal); else startLocal(); }} onSignOut={signOut} />;
