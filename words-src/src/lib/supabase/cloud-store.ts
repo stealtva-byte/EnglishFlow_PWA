@@ -59,6 +59,19 @@ export function buildLocalImportPlan(local: AppSnapshot, cloud: AppSnapshot): Lo
   return { items, attempts };
 }
 
+export async function loadCloudActiveWords(client: SupabaseClient, userId: string): Promise<string[]> {
+  const words: string[] = [];
+  const size = 200;
+  for (let from = 0; ; from += size) {
+    const { data, error } = await client.from("vocabulary_items").select("english").eq("user_id", userId)
+      .is("archived_at", null).order("id").range(from, from + size - 1);
+    if (error) throw error;
+    const batch = (data ?? []) as { english: string }[];
+    words.push(...batch.map(({ english }) => english));
+    if (batch.length < size) return words;
+  }
+}
+
 export async function loadCloudSnapshot(client: SupabaseClient, userId: string): Promise<AppSnapshot> {
   const allRows = async <T,>(table: string, columns: string) => {
     const rows: T[] = [];
