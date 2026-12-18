@@ -546,21 +546,24 @@ function bindNavigation() {
   });
 }
 
-const cardDictionary = { pending: null, requestId: 0, states: new Map() };
+const cardDictionary = { pending: null, requestId: 0, states: new Map(), savedWords: null, prepare: null };
+const dictionaryWordKey = (word) => word.trim().normalize("NFC").toLowerCase();
 
 function renderCardDictionary(word = currentWord()) {
   const button = document.getElementById("cardDictionaryButton");
   const status = document.getElementById("cardDictionaryStatus");
   const access = document.getElementById("cardDictionaryAccess");
-  const result = cardDictionary.states.get(word?.id);
+  const lastResult = cardDictionary.states.get(word?.id);
   const saving = cardDictionary.pending?.wordId === word?.id && !!word;
-  const saved = result === "saved" || result === "duplicate";
-  button.disabled = !word || !!cardDictionary.pending || saved;
+  const saved = !!word && !!cardDictionary.savedWords?.has(dictionaryWordKey(word.word));
+  const result = ["saved", "duplicate"].includes(lastResult) && !saved ? undefined : lastResult;
+  const checking = !!word && cardDictionary.savedWords === null;
+  button.disabled = !word || checking || !!cardDictionary.pending || saved;
   button.dataset.saved = String(saved);
-  const label = saved ? "Уже в «Моих словах»" : "Добавить в «Мои слова»";
+  const label = saved ? "Уже в «Моих словах»" : checking ? "Проверяю словарь…" : "Добавить в «Мои слова»";
   button.setAttribute("aria-label", label);
   button.title = label;
-  const notices = { saved:"Слово и перевод сохранены", duplicate:"Эта пара уже есть в словаре", access:"Сначала войди в «Мои слова» или выбери локальный режим", error:"Не удалось сохранить. Попробуй ещё раз" };
+  const notices = { saved:"Слово и перевод сохранены", duplicate:"Слово уже есть в словаре", access:"Сначала войди в «Мои слова» или выбери локальный режим", error:"Не удалось сохранить. Попробуй ещё раз" };
   status.textContent = saving ? "Сохраняю…" : notices[result] || "";
   status.hidden = !status.textContent;
   access.hidden = result !== "access";
@@ -572,15 +575,32 @@ function bindPersonalWords() {
   const labels = { words: "Мои слова", training: "Тренировка", add: "Добавить слово", stats: "Статистика словаря", settings: "Настройки словаря" };
   let section = "words";
   let ready = false;
+  let mode = "";
+  let showSection = false;
+  let lookupTimer;
+  const startFrame = (next, query = "") => {
+    mode = next;
+    ready = false;
+    frame.src = "words/index.html?v=45" + query;
+  };
+  cardDictionary.prepare = () => {
+    if (mode) return;
+    startFrame("lookup", "&lookup=1");
+    lookupTimer = setTimeout(() => {
+      if (cardDictionary.savedWords !== null) return;
+      cardDictionary.savedWords = new Set();
+      renderCardDictionary();
+    }, 5000);
+  };
   const sendPending = () => {
     const pending = cardDictionary.pending;
-    if (!ready || !pending || pending.sent) return;
+    if (mode !== "active" || !ready || !pending || pending.sent) return;
     pending.sent = true;
     frame.contentWindow.postMessage({type:"englishflow:words:save-card", requestId:pending.requestId, english:pending.english, russian:pending.russian}, location.origin);
   };
   document.getElementById("cardDictionaryButton").addEventListener("click", () => {
     const word = currentWord();
-    if (!word || cardDictionary.pending) return;
+    if (!word || cardDictionary.pending || cardDictionary.savedWords?.has(dictionaryWordKey(word.word))) return;
     const requestId = ++cardDictionary.requestId;
     const timer = setTimeout(() => {
       if (cardDictionary.pending?.requestId !== requestId) return;
@@ -590,13 +610,14 @@ function bindPersonalWords() {
     }, 14000);
     cardDictionary.pending = {requestId, wordId:word.id, english:word.word, russian:word.translation, timer, sent:false};
     renderCardDictionary(word);
-    if (!frame.hasAttribute("src")) frame.src = "words/index.html";
+    if (mode !== "active") startFrame("active");
     sendPending();
   });
   const send = () => frame.contentWindow.postMessage({ type: "englishflow:words:navigate", section }, location.origin);
   document.querySelectorAll("[data-words-section]").forEach((button) => {
     button.addEventListener("click", () => {
       section = button.dataset.wordsSection;
+      showSection = true;
       if (menu.open) menu.close();
       if (!els.profileModal.hidden) closeProfileModal();
       setView("myWords");
@@ -604,20 +625,35 @@ function bindPersonalWords() {
       document.querySelectorAll(".nav-item[data-words-section]").forEach(item => {
         if(item.dataset.wordsSection === section) item.setAttribute("aria-current", "page");
       });
-      if (!frame.hasAttribute("src")) frame.src = "words/index.html?view=" + encodeURIComponent(section);
+      if (mode !== "active") startFrame("active", "&view=" + encodeURIComponent(section));
       else if (ready) send();
       window.scrollTo(0, 0);
     });
   });
   window.addEventListener("message", (event) => {
     if (event.origin !== location.origin || event.source !== frame.contentWindow) return;
-    if (event.data?.type === "englishflow:words:ready") { ready = true; send(); sendPending(); }
+    const expectedMode = mode === "lookup";
+    if (event.data?.type === "englishflow:words:ready" && event.data.lookupOnly === expectedMode) {
+      ready = true;
+      if (showSection && mode === "active") send();
+      sendPending();
+    }
+    if (event.data?.type === "englishflow:words:membership" && event.data.lookupOnly === expectedMode && Array.isArray(event.data.words) &&
+        event.data.words.every((word) => typeof word === "string")) {
+      clearTimeout(lookupTimer);
+      cardDictionary.savedWords = new Set(event.data.words);
+      renderCardDictionary();
+    }
     const pending = cardDictionary.pending;
     if (pending && event.data?.type === "englishflow:words:save-card-result" && event.data.requestId === pending.requestId &&
         ["saved", "duplicate", "access", "error"].includes(event.data.result)) {
       clearTimeout(pending.timer);
       cardDictionary.pending = null;
       cardDictionary.states.set(pending.wordId, event.data.result);
+      if (["saved", "duplicate"].includes(event.data.result)) {
+        cardDictionary.savedWords ??= new Set();
+        cardDictionary.savedWords.add(dictionaryWordKey(pending.english));
+      }
       renderCardDictionary();
     }
     if (event.data?.type === "englishflow:words:theme" && ["light", "dark", "system"].includes(event.data.theme)) {
@@ -830,7 +866,14 @@ function setView(viewName) {
   els.profilePopover.hidden = true;
   els.avatarButton.setAttribute("aria-expanded", "false");
   els.viewTitle.textContent = viewTitles[viewName] || "EnglishFlow";
-  if (viewName === "cards") fitCardHeading(els.wordText);
+  if (viewName === "cards") {
+    cardDictionary.prepare?.();
+    renderCardDictionary();
+    fitCardHeading(els.wordText);
+  } else {
+    for (const [id, result] of cardDictionary.states)
+      if (result === "saved" || result === "duplicate") cardDictionary.states.delete(id);
+  }
   if (viewName === "games") fitCardHeading(els.quizWord);
   renderStats();
 }

@@ -8,7 +8,14 @@ const words=JSON.parse(fs.readFileSync(path.resolve(__dirname,"../../data/words.
   const b=await engine.launch();
   const t=await b.newPage(options);
   const errors=[];t.on("pageerror", e=>errors.push(e.message));
-  await t.addInitScript(()=>{ if(window===top) Math.random=()=>0; });
+  await t.addInitScript(()=>{
+    if(window!==top)return;
+    Math.random=()=>0;
+    localStorage.setItem("englishflow.personalWords.localSession.v1","active");
+    if (!localStorage.getItem("englishflow.personalWords.v1")) localStorage.setItem("englishflow.personalWords.v1",JSON.stringify({
+      settings:{locale:"ru",theme:"light",difficulty:"easy",timezone:"Europe/Moscow"},items:[],attempts:[]
+    }));
+  });
   const button=t.locator("#cardDictionaryButton");
   const inCards=async()=>{
     await t.goto("http://127.0.0.1:4187/");
@@ -44,8 +51,8 @@ const words=JSON.parse(fs.readFileSync(path.resolve(__dirname,"../../data/words.
   await t.frameLocator("#efWordsFrame").getByText(translated,{exact:true}).waitFor();
   await inCards();
   assert.equal(await t.locator("#wordText").textContent(),title);
-  await button.click();
-  await t.getByText("Эта пара уже есть в словаре",{exact:true}).waitFor();
+  await t.waitForFunction(()=>document.querySelector("#cardDictionaryButton").dataset.saved==="true");
+  assert(await button.isDisabled());
   assert.equal((await records()).length,1);
   assert.deepEqual(errors,[]);
   console.log(engine.name(),"save without switching cards or exposing translation, persistence, duplicate protection, dictionary row");
