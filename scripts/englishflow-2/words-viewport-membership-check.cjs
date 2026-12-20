@@ -50,7 +50,7 @@ const seed = {
       await enter();
       await saved();
       assert.deepEqual(await records(),seed);
-      assert.equal(await t.locator("#efWordsFrame").getAttribute("src"),"words/index.html?v=45&lookup=1");
+      assert.equal(await t.locator("#efWordsFrame").getAttribute("src"),"words/index.html?v=46&lookup=1");
       const progress=await t.evaluate(()=>localStorage.getItem("englishflow.progress.v1"));
       await t.locator("#revealButton").click();
       await saved();
