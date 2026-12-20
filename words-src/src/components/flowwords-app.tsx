@@ -359,6 +359,14 @@ export function FlowWordsApp() {
     return () => window.removeEventListener("storage", refresh);
   }, [authMode, snapshot.items, cloudWords]);
 
+  useEffect(() => {
+    if (lookupOnly || parent === window) return;
+    parent.postMessage({
+      type:"englishflow:words:training-layout",
+      active:view === "train" && (authMode === "local" || authMode === "cloud"),
+    }, location.origin);
+  }, [authMode, view]);
+
   const exportWords = () => {
     const url = URL.createObjectURL(new Blob([encodeBackup(snapshot)], {type:"application/json"}));
     const a = document.createElement("a"); a.href=url; a.download="FlowWords_Backup.json"; a.click();
@@ -515,12 +523,14 @@ function TrainingScreen({ items, attempts, direction, difficulty, t, onAttempt, 
   const [options, setOptions] = useState<string[]>(() => current ? generateOptions(current, items, direction) : []);
   const [answer, setAnswer] = useState(""); const [feedback, setFeedback] = useState<Feedback>(null); const [count, setCount] = useState(0); const [listening, setListening] = useState(false);
   const [retryQueue, setRetryQueue] = useState<{ id: string; remaining: number }[]>([]);
+  const questionScroll = useRef<HTMLElement>(null);
   const chooseNext = () => {
     const decremented = retryQueue.map((entry) => ({ ...entry, remaining: entry.remaining - 1 }));
     const due = decremented.find((entry) => entry.remaining <= 0);
     const next = due ? items.find((item) => item.id === due.id) ?? null : pickWeightedItem(items, attempts, current?.id, direction);
     setRetryQueue(due ? decremented.filter((entry) => entry !== due) : decremented);
     setCurrent(next); setOptions(next ? generateOptions(next, items, direction) : []); setAnswer(""); setFeedback(null);
+    questionScroll.current?.scrollTo(0, 0);
   };
   const submit = (value: string) => {
     if (!current || feedback) return;
@@ -539,8 +549,53 @@ function TrainingScreen({ items, attempts, direction, difficulty, t, onAttempt, 
   };
   if (!current) return <LoadingScreen label={t("loading")} />;
   const prompt = difficulty === "easy" ? (direction === "ru-en" ? t("translateToEnglish") : t("translateToRussian")) : (direction === "ru-en" ? t("typeEnglish") : t("typeRussian"));
+  const questionText = sourceFor(current, direction);
   const voiceAvailable = typeof window !== "undefined" && ("SpeechRecognition" in window || "webkitSpeechRecognition" in window);
-  return <main className="entrance mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col px-4 py-5 sm:px-8 sm:py-8"><header className="flex items-center justify-between"><button className="icon-button" aria-label={t("finish")} onClick={onFinish}><X size={22} /></button><span className="mono-label text-muted">{direction === "ru-en" ? t("ruEn") : t("enRu")}</span><span className="mono-label min-w-11 text-right tabular-nums text-muted">{count}</span></header><section className="flex flex-1 flex-col justify-center py-8"><p className="mono-label text-center text-muted">{prompt}</p><h1 className="mx-auto mt-5 max-w-2xl text-center text-4xl font-medium leading-[1.04] tracking-[-.045em] sm:text-6xl">{sourceFor(current, direction)}</h1>{difficulty === "easy" ? <div className="mx-auto mt-10 grid w-full max-w-xl gap-3 sm:grid-cols-2">{options.map((option) => { const isExpected = feedback && isAnswerCorrect(option, feedback.expected); const isChosenWrong = feedback && option === feedback.answer && !feedback.correct; return <button key={option} disabled={Boolean(feedback)} onClick={() => { setAnswer(option); submit(option); }} className={`min-h-16 rounded-[18px] border px-5 text-left font-semibold transition hover:-translate-y-0.5 active:translate-y-0 ${isExpected ? "border-success bg-accent-soft text-success" : isChosenWrong ? "border-danger bg-danger-soft text-danger" : "border-border bg-surface hover:border-accent"}`}>{option}</button>; })}</div> : <form className="mx-auto mt-10 w-full max-w-xl" onSubmit={(event) => { event.preventDefault(); submit(answer); }}><input className="input h-16 text-center text-lg" autoFocus value={answer} disabled={Boolean(feedback)} onChange={(event) => setAnswer(event.target.value)} placeholder={prompt} /><div className="mt-3 flex gap-3"><button className="secondary-button flex-1" type="button" disabled={!voiceAvailable || Boolean(feedback)} onClick={startVoice}><Microphone size={19} />{listening ? t("listening") : t("listen")}</button><button className="primary-button flex-1" type="submit" disabled={!answer.trim() || Boolean(feedback)}>{t("check")}</button></div>{!voiceAvailable && <p className="mt-3 text-center text-xs text-muted">{t("speechUnavailable")}</p>}</form>}{feedback && <div className={`dashboard-card mx-auto mt-8 w-full max-w-xl px-5 py-4 ${feedback.correct ? "text-success" : "danger-card text-danger"}`}><p className="flex items-center gap-2 font-semibold">{feedback.correct ? <><Check size={19} weight="bold" />{t("correctAnswer")}</> : <>{t("wrongAnswer")} <span>{feedback.expected}</span></>}</p></div>}</section><footer className="flex items-center justify-between gap-3"><button className="secondary-button" onClick={onFinish}>{t("finish")}</button><button className="primary-button" disabled={!feedback} onClick={chooseNext}>{t("next")}<ArrowRight size={18} weight="bold" /></button></footer></main>;
+  return (
+    <main className="words-quiz entrance mx-auto flex min-h-[100dvh] w-full max-w-3xl flex-col px-4 py-5 sm:px-8 sm:py-8" data-embedded={parent !== window}>
+      <header className="words-quiz-head flex items-center justify-between">
+        <button className="icon-button" aria-label={t("finish")} onClick={onFinish}><X size={22} /></button>
+        <span className="mono-label text-muted">{direction === "ru-en" ? t("ruEn") : t("enRu")}</span>
+        <span className="mono-label min-w-11 text-right tabular-nums text-muted">{count}</span>
+      </header>
+      <section ref={questionScroll} className="words-quiz-scroll flex flex-1 flex-col justify-center py-8">
+        <div className="words-quiz-question">
+          <p className="mono-label text-center text-muted">{prompt}</p>
+          <h1 data-long={questionText.length > 32} className="words-quiz-prompt mx-auto mt-5 max-w-2xl text-center text-4xl font-medium leading-[1.04] tracking-[-.045em] sm:text-6xl">{questionText}</h1>
+          {difficulty === "easy" ? (
+            <div className="words-quiz-answers mx-auto mt-10 grid w-full max-w-xl gap-3 sm:grid-cols-2">
+              {options.map((option) => {
+                const isExpected = feedback && isAnswerCorrect(option, feedback.expected);
+                const isChosenWrong = feedback && option === feedback.answer && !feedback.correct;
+                return <button key={option} disabled={Boolean(feedback)} onClick={() => { setAnswer(option); submit(option); }}
+                  className={`min-h-16 rounded-[18px] border px-5 text-left font-semibold transition hover:-translate-y-0.5 active:translate-y-0 ${isExpected ? "border-success bg-accent-soft text-success" : isChosenWrong ? "border-danger bg-danger-soft text-danger" : "border-border bg-surface hover:border-accent"}`}>{option}</button>;
+              })}
+            </div>
+          ) : (
+            <form className="words-quiz-entry mx-auto mt-10 w-full max-w-xl" onSubmit={(event) => { event.preventDefault(); submit(answer); }}>
+              <input className="input h-16 text-center text-lg" autoFocus value={answer} disabled={Boolean(feedback)} onChange={(event) => setAnswer(event.target.value)} placeholder={prompt} aria-label={prompt} />
+              <div className="mt-3 flex gap-3">
+                <button className="secondary-button flex-1" type="button" disabled={!voiceAvailable || Boolean(feedback)} onClick={startVoice}><Microphone size={19} />{listening ? t("listening") : t("listen")}</button>
+                <button className="primary-button flex-1" type="submit" disabled={!answer.trim() || Boolean(feedback)}>{t("check")}</button>
+              </div>
+              {!voiceAvailable && <p className="mt-3 text-center text-xs text-muted">{t("speechUnavailable")}</p>}
+            </form>
+          )}
+          <div className="words-quiz-feedback" role="status" aria-live="polite">
+            {feedback && (
+              <div className={`dashboard-card mx-auto mt-8 w-full max-w-xl px-5 py-4 ${feedback.correct ? "text-success" : "danger-card text-danger"}`}>
+                <p className="font-semibold">{feedback.correct ? <><Check className="mr-2 inline align-text-bottom" size={19} weight="bold" />{t("correctAnswer")}</> : <>{t("incorrectAnswer")} · {t("wrongAnswer")} <span>{feedback.expected}</span></>}</p>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+      <footer className="words-quiz-actions flex items-center justify-between gap-3">
+        <button className="secondary-button" onClick={onFinish}>{t("finish")}</button>
+        <button className="primary-button" disabled={!feedback} onClick={chooseNext}>{t("next")}<ArrowRight size={18} weight="bold" /></button>
+      </footer>
+    </main>
+  );
 }
 
 function SummaryScreen({ attempts, t, onAgain, onHome }: { attempts: TrainingAttempt[]; t: (key: MessageKey) => string; onAgain: () => void; onHome: () => void }) { const correct = attempts.filter((attempt) => attempt.isCorrect).length; const accuracy = attempts.length ? Math.round(correct / attempts.length * 100) : 0; return <main className="entrance grid min-h-[100dvh] place-items-center px-4 py-10"><section className="dashboard-card w-full max-w-lg p-6 text-center sm:p-10"><span className="mx-auto grid size-16 place-items-center rounded-[18px] bg-accent text-[#111827]"><Check size={32} weight="bold" /></span><h1 className="mt-6 text-3xl font-medium tracking-[-.04em]">{t("sessionComplete")}</h1>{attempts.length === 0 ? <p className="mt-3 text-muted">{t("sessionEmpty")}</p> : <div className="mt-8 grid grid-cols-3 gap-2"><Stat value={attempts.length} label={t("attempts")} /><Stat value={correct} label={t("correct")} /><Stat value={`${accuracy}%`} label={t("accuracy")} /></div>}<div className="mt-8 grid gap-3 sm:grid-cols-2"><button className="secondary-button justify-center" onClick={onHome}><ArrowLeft size={18} />{t("backHome")}</button><button className="primary-button justify-center" onClick={onAgain}>{t("trainAgain")}<ArrowRight size={18} /></button></div></section></main>; }
