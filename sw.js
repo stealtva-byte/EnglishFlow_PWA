@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "englishflow-v";
-const CACHE_VERSION = 45;
+const CACHE_VERSION = 46;
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 const QA_SCOPE = "";
 if (QA_SCOPE && new URL(self.registration.scope).pathname !== QA_SCOPE) {
@@ -8,8 +8,8 @@ if (QA_SCOPE && new URL(self.registration.scope).pathname !== QA_SCOPE) {
 const ASSETS = [
   "./",
   "./index.html",
-  "./style.css?v=45",
-  "./app.js?v=45",
+  "./style.css?v=46",
+  "./app.js?v=46",
   "./config.js?v=20",
   "./manifest.json",
   "./manifest.json?v=brand-1",
@@ -23,8 +23,8 @@ const ASSETS = [
   "./licenses/CMUdict.txt",
   "./icons/study-books-3d.png",
   "./words/index.html",
-  "./words/style.css",
-  "./words/app.js?v=release-2",
+  "./words/style.css?v=46",
+  "./words/app.js?v=46",
   "./icons/brand/horizontal-light.svg",
   "./icons/brand/horizontal-dark.svg",
   "./icons/brand/vertical-light.svg",
