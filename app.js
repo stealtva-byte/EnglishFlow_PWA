@@ -569,6 +569,24 @@ function renderCardDictionary(word = currentWord()) {
   access.hidden = result !== "access";
 }
 
+// The outer document owns iOS safe areas; the same-origin frame owns the quiz flow.
+const wordsTrainingMedia = matchMedia("(max-width: 680px), (max-width: 980px) and (hover: none)");
+let wordsTrainingOpen = false;
+function updateWordsTrainingLayout() {
+  const full = wordsTrainingOpen && wordsTrainingMedia.matches && document.body.classList.contains("words-active");
+  document.documentElement.classList.toggle("words-training-active", full);
+  const viewport = window.visualViewport;
+  const rootStyle = document.documentElement.style;
+  // iOS shrinks the visual viewport, not necessarily dvh, for its software keyboard.
+  if (full && viewport && Math.abs(viewport.scale - 1) < 0.01 && innerHeight - viewport.height > 64) {
+    rootStyle.setProperty("--words-training-height", viewport.height + "px");
+    rootStyle.setProperty("--words-training-top", viewport.offsetTop + "px");
+    rootStyle.setProperty("--words-training-safe-bottom", "0px");
+  } else {
+    ["--words-training-height", "--words-training-top", "--words-training-safe-bottom"].forEach(name => rootStyle.removeProperty(name));
+  }
+}
+
 function bindPersonalWords() {
   const menu = document.getElementById("efMenu");
   const frame = document.getElementById("efWordsFrame");
@@ -578,10 +596,15 @@ function bindPersonalWords() {
   let mode = "";
   let showSection = false;
   let lookupTimer;
+  wordsTrainingMedia.addEventListener("change", updateWordsTrainingLayout);
+  window.visualViewport?.addEventListener("resize", updateWordsTrainingLayout);
+  window.visualViewport?.addEventListener("scroll", updateWordsTrainingLayout);
   const startFrame = (next, query = "") => {
     mode = next;
     ready = false;
-    frame.src = "words/index.html?v=45" + query;
+    wordsTrainingOpen = false;
+    updateWordsTrainingLayout();
+    frame.src = "words/index.html?v=46" + query;
   };
   cardDictionary.prepare = () => {
     if (mode) return;
@@ -632,6 +655,12 @@ function bindPersonalWords() {
   });
   window.addEventListener("message", (event) => {
     if (event.origin !== location.origin || event.source !== frame.contentWindow) return;
+    if (mode === "active" && event.data?.type === "englishflow:words:training-layout" &&
+        typeof event.data.active === "boolean") {
+      wordsTrainingOpen = event.data.active && document.body.classList.contains("words-active");
+      updateWordsTrainingLayout();
+      if (wordsTrainingOpen) window.scrollTo(0, 0);
+    }
     const expectedMode = mode === "lookup";
     if (event.data?.type === "englishflow:words:ready" && event.data.lookupOnly === expectedMode) {
       ready = true;
@@ -863,6 +892,8 @@ function setView(viewName) {
   document.querySelectorAll(".nav-item[data-words-section]").forEach(item => item.removeAttribute("aria-current"));
   document.body.classList.toggle("home-active", viewName === "home");
   document.body.classList.toggle("words-active", viewName === "myWords");
+  if (viewName !== "myWords") wordsTrainingOpen = false;
+  updateWordsTrainingLayout();
   els.profilePopover.hidden = true;
   els.avatarButton.setAttribute("aria-expanded", "false");
   els.viewTitle.textContent = viewTitles[viewName] || "EnglishFlow";
