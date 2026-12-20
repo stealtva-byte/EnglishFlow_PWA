@@ -199,3 +199,66 @@ button:disabled { cursor: not-allowed; }
 .words-brand .words-brand-dark, [data-theme="dark"] .words-brand .words-brand-light { display:none; }
 [data-theme="dark"] .words-brand .words-brand-dark { display:block; }
 .auth-panel img.words-brand-light { filter: drop-shadow(0 1px 5px #fff4); }
+
+/* Only the question can scroll in a short/zoomed viewport; actions are always reachable. */
+@media (max-width:680px), (max-width:980px) and (hover:none) {
+  .words-quiz {
+    --quiz-gap:clamp(8px, 1.65dvh, 14px);
+    min-height:0;
+    height:100vh;
+    height:100dvh;
+    padding:clamp(5px, 1.2dvh, 12px) 16px clamp(8px, 1.4dvh, 14px);
+    gap:clamp(4px, 1.4dvh, 12px);
+    animation:none;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+  }
+
+  .words-quiz[data-embedded="false"] {
+    padding-top:calc(clamp(5px, 1.2dvh, 12px) + env(safe-area-inset-top, 0px));
+    padding-right:max(16px, env(safe-area-inset-right, 0px));
+    padding-bottom:calc(clamp(8px, 1.4dvh, 14px) + env(safe-area-inset-bottom, 0px));
+    padding-left:max(16px, env(safe-area-inset-left, 0px));
+  }
+
+  .words-quiz-head, .words-quiz-actions { flex:none; }
+  .words-quiz-scroll {
+    min-height:0;
+    justify-content:flex-start;
+    overflow-y:auto;
+    overscroll-behavior-y:contain;
+    padding:0;
+  }
+  .words-quiz-question { flex:none; min-width:0; margin-block:auto; padding-block:4px; }
+  .words-quiz-prompt {
+    margin-top:var(--quiz-gap);
+    font-size:clamp(1.5rem, 4.7dvh, 2.4rem);
+    line-height:1.08;
+    overflow-wrap:anywhere;
+  }
+  .words-quiz-prompt[data-long="true"] { font-size:clamp(1.25rem, 3.5dvh, 1.6rem); line-height:1.16; }
+  .words-quiz-answers, .words-quiz-entry { margin-top:clamp(12px, 3.3dvh, 32px); }
+  .words-quiz-answers { gap:var(--quiz-gap); }
+  .words-quiz-answers button {
+    min-width:0;
+    min-height:clamp(44px, 8.3dvh, 64px);
+    padding:8px 18px;
+    line-height:1.25;
+    overflow-wrap:anywhere;
+  }
+  .words-quiz-entry .input { height:clamp(44px, 8dvh, 64px); }
+  .words-quiz-feedback {
+    display:flex;
+    align-items:flex-start;
+    min-height:calc(16px + 4 * 1.25em);
+    margin-top:clamp(6px, 2.4dvh, 26px);
+    line-height:1.25;
+    overflow-wrap:anywhere;
+  }
+  .words-quiz-feedback .dashboard-card { margin-top:0; padding:8px 16px; }
+  .words-quiz-actions button { min-height:44px; }
+}
+/* A short landscape window has enough width for side-by-side choices. */
+@media (max-width:680px) and (orientation:landscape) {
+  .words-quiz-answers { grid-template-columns:repeat(2, minmax(0,1fr)); }
+}
