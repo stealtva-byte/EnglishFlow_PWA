@@ -604,7 +604,7 @@ function bindPersonalWords() {
     ready = false;
     wordsTrainingOpen = false;
     updateWordsTrainingLayout();
-    frame.src = "words/index.html?v=46" + query;
+    frame.src = "words/index.html?v=47" + query;
   };
   cardDictionary.prepare = () => {
     if (mode) return;
